@@ -195,9 +195,11 @@ https://cdntv.online/hls/49yuvb73c6/1033.m3u8
 
 #EXTINF:-1 catchup="shift" catchup-days="3" timeshift="3" group-title="Main", TLC
 
+#EXTINF:-1 tvg-id="MyZenTV.fr@SD" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Main",MyZen TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 
-#EXTINF:-1 group-title="Main", CGTN
-
+#EXTINF:-1 tvg-id="Home4K.ru@SD" tvg-logo="https://i.imgur.com/3UXk7JR.png" group-title="Main",Home 4K
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Main",Живи
 https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
