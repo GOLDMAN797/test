@@ -4,14 +4,6 @@
  
 http://cdntv.online/high/49yuvb73c6/1168.m3u8
 
-#EXTINF:60,Playboy TV
-http://qnh9pyox.russtv.net/iptv/BQG985S7RZNZCG/527/index.m3u8
-#EXTINF:0,Playboy LA
-http://qnh9pyox.russtv.net/iptv/BQG985S7RZNZCG/6280/index.m3u8
-#EXTINF:0,Playboy Plus
-http://qnh9pyox.russtv.net/iptv/BQG985S7RZNZCG/6242/index.m3u8
-#EXTINF:0,PLAYBOY TV
-http://qnh9pyox.russtv.net/iptv/BQG985S7RZNZCG/12135/index.m3u8
 
 
 #EXTINF:-1 tvg-id="1252" tvg-logo="http://epg.cdntv.online/img/1252.png" catchup="shift" catchup-days="3" timeshift="3"  group-title="Кинозал", Cartoons 90
