@@ -3096,8 +3096,7 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/CH5zeZS3hGe-S_J45CY8Ag/1797109150
 https://s3.mvzd.ru/content/sp/ec/Spectre_2015_x264_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/10/1d/101-Dalmatians-1996-featured_480x282.webp",101 далматинец (1996)
 https://s2.mvzd.ru/content/10/1t/101_-_Trim_1080p.m3u8
-#EXTINF:-1 Group-title="MOVIE-Фильмы",25-й час (2002)
-https://s4.mvzd.ru/content/25/ch/25_chas_1__1080p.m3u8
+
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/di/zb/zombi_720x406.webp",28 дней спустя (2002)
 https://s6.mvzd.ru/content/e2/1x/28_Days_Later_1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/9q/9t/nova-filepond-IWgx3R_720x406.webp",28 лет спустя (2025)
@@ -3960,8 +3959,7 @@ https://s4.mvzd.ru/content/pr/os/Prostaya_formalnost_1994_BDRip_720p_1080p.m3u8
 https://s5.mvzd.ru/content/p3/d2/3x01_Bey_ili_begi_Fight_or_Flight__1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/15/52/1552904433_image_720x406.webp",Профессионал (1981)
 https://s4.mvzd.ru/content/pr/of/Proffesional_1981_x264_BDRip_720p-kinozal_tv__1080p.m3u8
-#EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/51/b1/3256_JPG_720x406.webp",Прочь (2017)
-https://s4.mvzd.ru/content/ch/td/Get_Out_2017_BDRip_1080_ExKinoRay_1080p.m3u8
+\
 #EXTINF:-1 Group-title="MOVIE-Фильмы",Прощай оружие! (1932)
 https://s1.mvzd.ru/content/af/ar/A_Farewell_to_Arms_1932_bdrip_1_46__1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/5h/g2/c723c3dff4337b233c6c8b1fc6800044_720x406.webp",Прыгуны (2026)
@@ -4312,12 +4310,10 @@ https://s1.mvzd.ru/content/fu/ll/Full_Metal_Jacket_1987_BDRip_1__1080p.m3u8
 https://s4.mvzd.ru/content/th/ec/The_Circus_1928_Criterion_BluRay_Remux_1080p_1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы",Чарли-Пуля (2023)
 https://s2.mvzd.ru/content/fa/st/Fast_Charlie_2023_WEB-DL_1080p_seleZen_1080p.m3u8
-#EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/75/25/7525826_JPG_720x406.webp",Человек дождя (1988)
-https://s4.mvzd.ru/content/ch/el/CHelovek_dozhdya_1080p.m3u8
+
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/ci/89/IMG_2025_720x406.webp",Человек с запада (1958)
 https://s6.mvzd.ru/content/1c/g2/chelovek_s_zapada_1_46_rutracker_by_bm11_1080p.m3u8
-#EXTINF:-1 Group-title="MOVIE-Фильмы",Человек-муравей (2015)
-https://s1.mvzd.ru/content/ch/el/CHelovek-muravei_-_Ant-Man_2015__1080p.m3u8
+
 #EXTINF:-1 Group-title="MOVIE-Фильмы",Человек-муравей и Оса: Квантомания (2023)
 https://s2.mvzd.ru/content/an/tm/Ant_Man_and_the_Wasp_Quantumania_2023_1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/mv/5b/MV5BMjQ5MjlkMGUtNzYwYy00YWI2LTliNmQtNzcwNDYwOWZkNTRhXkEyXkFqcGc_V1__720x406.webp",Челюсти (1975)
@@ -4342,17 +4338,15 @@ https://s5.mvzd.ru/content/yo/qa/Chingachguk_Bolshoi_Zmei_1967_XviD_DVDRip-Kinoz
 https://s5.mvzd.ru/content/b4/nw/CHto_glozhet_1__1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/1l/i6/9625_JPG_720x406.webp",Что могло быть хуже? (2001)
 https://s5.mvzd.ru/content/h0/go/Chto_moglo_byt_huzhe_2001_BDRip_1080p_MediaClub_1080p.m3u8
-#EXTINF:-1 Group-title="MOVIE-Фильмы",Чудо (2004)
-https://s4.mvzd.ru/content/ch/ud/CHudo_2004_Miracle__1080p.m3u8
+
 #EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/01/15/011547_1280x720_494841_011_720x406.webp",Чудо (2017)
 https://s4.mvzd.ru/content/wo/nd/Wonder_2017_BDRip_1080p_ExKinoRay_1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы",Чудо-женщина (2017)
 https://s1.mvzd.ru/content/wo/nd/Wonder_Woman_2017_1080p_BluRay_Rus_Ukr_Eng_DON_1__1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы",Чужие (1986)
 https://s1.mvzd.ru/content/al/ie/Aliens_1986_Special_Edition_Open_Matte_HybridRip_x264_seleZen_1080p.m3u8
-#EXTINF:-1 Group-title="MOVIE-Фильмы",Чужие деньги (1991)
-https://s2.mvzd.ru/content/ch/uz/chuzhie_-_Trim_1080p.m3u8
-#EXTINF:-1 Group-title="MOVIE-Фильмы",tvg-logo="https://1rus.ru/content/b8/6e/b86e945f57f4319ef963c64edd4a9e96_480x282.webp",Чужой (1979)
+
+#EXTINF:-1 Group-title="MOVIE-Фильмы" tvg-logo="https://1rus.ru/content/b8/6e/b86e945f57f4319ef963c64edd4a9e96_480x282.webp",Чужой (1979)
 https://s1.mvzd.ru/content/ch/uz/Chuzhoi_1979_Directors_Cut_DUAL_BDRip-AVC_AC3_-HRIME_1080p.m3u8
 #EXTINF:-1 Group-title="MOVIE-Фильмы",Чужой: Завет (2017)
 https://s1.mvzd.ru/content/al/ie/Alien_Covenant_2017_Hybrid_Open_Matte_1080p.m3u8
