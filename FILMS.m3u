@@ -5,7 +5,7 @@
 #EXTINF:-1 Group-title="MOVIE-Новинки кино", tvg-logo="https://pic.rtbcdn.ru/video/2026-11-30/ee/56/ee56d3ce42c208c642d15a1d8934cc75.jpg", Поймать обманщика (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 OPR/129.0.0.0
 https://river-4-405.rtbcdn.ru/hls-vod/pVRLvzByJ5Oleuv3zKyOag/1797173539/3272/0x5000c500e9ebff60/025026adf81e45fa995852f14186115d.mp4.m3u8?i=1920x1080_2676&streams=v1a1
-#EXTINF:-1 Group-title="MOVIE-Новинки кино", Group-title="MOVIE" tvg-logo="https://pic.rtbcdn.ru/video/2026-12-02/53/c8/53c8b406ab5e968e05f49720888c8718.jpg", Однажды на Ближнем Востоке (2026)
+#EXTINF:-1 Group-title="MOVIE-Новинки кино", tvg-logo="https://pic.rtbcdn.ru/video/2026-12-02/53/c8/53c8b406ab5e968e05f49720888c8718.jpg", Однажды на Ближнем Востоке (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/aOXzSRb8SYjylyUQsjFgPQ/1797173540/1895/0x5000c500e5355d6a/8d2d4feec44a4da4ab833366474414fa.mp4.m3u8?i=1920x1040_2451&streams=v1a1
 #EXTINF:-1 Group-title="MOVIE-Новинки кино", tvg-logo="https://pic.rtbcdn.ru/video/2026-12-05/c6/8d/c68d859bfdfef5fa030b9bba98db8b88.jpg", Галеристка (2026)
@@ -1540,7 +1540,7 @@ https://river-4-454.rtbcdn.ru/hls-vod/6Nrjokh6u4Wv0tIM49LanA/1797109623/2520/0x5
 
 
 
-#EXTINF:-1 Group-title="MOVIE-F4k",tvg-logo="https://pic.rtbcdn.ru/video/0f/58/0f58a32b6c547f4b2879b45ec4b1f7e9.jpg", Кунг-фу Панда 4 (2026)
+#EXTINF:-1 Group-title="MOVIE-F4k", Кунг-фу Панда 4 (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 https://salam-smf-mira-d160.rtbcdn.ru/dive/river-3-369.rtbcdn.ru/-G49ZellbqUT73Teps5VOg/hls-vod/Lf_PQWgEvxxlaZDbbUhzyA/1797173325/3586/0x5000c500fad6b199/bcc49bbfac6c435292d0180c0de3fe69.mp4.m3u8?i=3840x2160_5320&streams=v1a1
 #EXTINF:-1 Group-title="MOVIE-F4k",tvg-logo="https://pic.rtbcdn.ru/video/2026-05-19/3d/f8/3df811d37d1172e2711e01437894780a.jpg", Незваный гость (2019)
