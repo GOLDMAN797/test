@@ -1,511 +1,508 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg2.xml.gz"
+#EXTM3U url-tvg="http://epg.cdntv.online/full.xml.gz"
 
-#EXTINF:-1 group-title="Central" tvg-id="146" catchup="shift" catchup-days="3" timeshift="3",Первый канал
+#EXTINF:-1 group-title="Central" tvg-id="1" catchup="shift" catchup-days="3" timeshift="3",Первый канал
 https://cdntv.online/hls/49yuvb73c6/29.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="711" catchup="shift" catchup-days="3" timeshift="3",Россия 1
+#EXTINF:-1 group-title="Central" tvg-id="2" catchup="shift" catchup-days="3" timeshift="3",Россия 1
 https://cdntv.online/hls/49yuvb73c6/33.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="2051" catchup="shift" catchup-days="3" timeshift="3",Матч!
+#EXTINF:-1 group-title="Central" tvg-id="48" catchup="shift" catchup-days="3" timeshift="3",Матч!
 https://cdntv.online/hls/49yuvb73c6/48.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="162" catchup="shift" catchup-days="3" timeshift="3",НТВ
+#EXTINF:-1 group-title="Central" tvg-id="4" catchup="shift" catchup-days="3" timeshift="3",НТВ
 https://cdntv.online/hls/49yuvb73c6/360.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="427",Пятый канал
+#EXTINF:-1 group-title="Central" tvg-id="5",Пятый канал
 http://cdntv.online/high/49yuvb73c6/5.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="187" catchup="shift" catchup-days="3" timeshift="3",Россия Культура
+#EXTINF:-1 group-title="Central" tvg-id="6" catchup="shift" catchup-days="3" timeshift="3",Россия Культура
 http://cdntv.online/high/49yuvb73c6/6.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="1683" catchup="shift" catchup-days="3" timeshift="3",Россия 24
+#EXTINF:-1 group-title="News" tvg-id="7" catchup="shift" catchup-days="3" timeshift="3",Россия 24
 https://cdntv.online/hls/49yuvb73c6/7.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="79" catchup="shift" catchup-days="3" timeshift="3",СТС
+#EXTINF:-1 group-title="Central" tvg-id="13" catchup="shift" catchup-days="3" timeshift="3",СТС
 https://cdntv.online/hls/49yuvb73c6/1061.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="18" catchup="shift" catchup-days="3" timeshift="3",Рен ТВ
+#EXTINF:-1 group-title="Central" tvg-id="11" catchup="shift" catchup-days="3" timeshift="3",Рен ТВ
 https://cdntv.online/hls/49yuvb73c6/388.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="1003" catchup="shift" catchup-days="3" timeshift="3",Пятница!
+#EXTINF:-1 group-title="Central" tvg-id="16" catchup="shift" catchup-days="3" timeshift="3",Пятница!
 https://cdntv.online/hls/49yuvb73c6/35.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="353" catchup="shift" catchup-days="3" timeshift="3",ТНТ
+#EXTINF:-1 group-title="Central" tvg-id="19" catchup="shift" catchup-days="3" timeshift="3",ТНТ
 https://cdntv.online/hls/49yuvb73c6/390.m3u8
 
-#EXTINF:-1 group-title="Central" catchup="shift" catchup-days="3" timeshift="3",ТНТ4
+#EXTINF:-1 group-title="Central" tvg-id="476" catchup="shift" catchup-days="3" timeshift="3",ТНТ4
 https://cdntv.online/hls/49yuvb73c6/28.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="649" catchup="shift" catchup-days="3" timeshift="3",ТВ Центр
+#EXTINF:-1 group-title="Central" tvg-id="10" catchup="shift" catchup-days="3" timeshift="3",ТВ Центр
 https://cdntv.online/hls/49yuvb73c6/2076.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="405" catchup="shift" catchup-days="3" timeshift="3",Звезда
+#EXTINF:-1 group-title="Central" tvg-id="17" catchup="shift" catchup-days="3" timeshift="3",Звезда
 https://cdntv.online/hls/49yuvb73c6/1115.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="726" catchup="shift" catchup-days="3" timeshift="3",Мир
+#EXTINF:-1 group-title="Central" tvg-id="18" catchup="shift" catchup-days="3" timeshift="3",Мир
 https://cdntv.online/hls/49yuvb73c6/1352.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="1000" catchup="shift" catchup-days="3" timeshift="3",ОТР
+#EXTINF:-1 group-title="Central" tvg-id="9" catchup="shift" catchup-days="3" timeshift="3",ОТР
 https://cdntv.online/hls/49yuvb73c6/9.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="698" catchup="shift" catchup-days="3" timeshift="3",ТВ3
+#EXTINF:-1 group-title="Central" tvg-id="15" catchup="shift" catchup-days="3" timeshift="3",ТВ3
 https://cdntv.online/hls/49yuvb73c6/1036.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="325" catchup="shift" catchup-days="3" timeshift="3",Discovery
+#EXTINF:-1 group-title="Main" tvg-id="299" catchup="shift" catchup-days="3" timeshift="3",Discovery
 https://cdntv.online/hls/49yuvb73c6/300.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="1394" catchup="shift" catchup-days="3" timeshift="3",History
+#EXTINF:-1 group-title="Main" tvg-id="987" catchup="shift" catchup-days="3" timeshift="3",History
 https://cdntv.online/hls/49yuvb73c6/443.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2356" catchup="shift" catchup-days="3" timeshift="3",H2
+#EXTINF:-1 group-title="Main" tvg-id="986" catchup="shift" catchup-days="3" timeshift="3",H2
 https://cdntv.online/hls/49yuvb73c6/367.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="365" catchup="shift" catchup-days="3" timeshift="3",Animal Planet
+#EXTINF:-1 group-title="Main" tvg-id="295" catchup="shift" catchup-days="3" timeshift="3",Animal Planet
 https://cdntv.online/hls/49yuvb73c6/296.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="223" catchup="shift" catchup-days="3" timeshift="3",Nat Geo Wild
+#EXTINF:-1 group-title="Main" tvg-id="307" catchup="shift" catchup-days="3" timeshift="3",Nat Geo Wild
 https://cdntv.online/hls/49yuvb73c6/308.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="102" catchup="shift" catchup-days="3" timeshift="3",National Geographic
+#EXTINF:-1 group-title="Main" tvg-id="309" catchup="shift" catchup-days="3" timeshift="3",National Geographic
 https://cdntv.online/hls/49yuvb73c6/310.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2280" catchup="shift" catchup-days="3" timeshift="3",RTG
+#EXTINF:-1 group-title="Main" tvg-id="311" catchup="shift" catchup-days="3" timeshift="3",RTG
 https://cdntv.online/hls/49yuvb73c6/311.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="1035" catchup="shift" catchup-days="3" timeshift="3",Travel+Adventure
+#EXTINF:-1 group-title="Main" tvg-id="315" catchup="shift" catchup-days="3" timeshift="3",Travel+Adventure
 https://cdntv.online/hls/49yuvb73c6/315.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2428" catchup="shift" catchup-days="3" timeshift="3",Nano TV
+#EXTINF:-1 group-title="Main" tvg-id="370" catchup="shift" catchup-days="3" timeshift="3",Nano TV
 https://cdntv.online/hls/49yuvb73c6/370.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="521" catchup="shift" catchup-days="3" timeshift="3",Viju Explore
+#EXTINF:-1 group-title="Main" tvg-id="317" catchup="shift" catchup-days="3" timeshift="3",Viju Explore
 https://cdntv.online/hls/49yuvb73c6/373.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="277" catchup="shift" catchup-days="3" timeshift="3",Viju History
+#EXTINF:-1 group-title="Main" tvg-id="318" catchup="shift" catchup-days="3" timeshift="3",Viju History
 https://cdntv.online/hls/49yuvb73c6/374.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2012" catchup="shift" catchup-days="3" timeshift="3",Viju+ Planet
+#EXTINF:-1 group-title="Main" tvg-id="375" catchup="shift" catchup-days="3" timeshift="3",Viju+ Planet
 https://cdntv.online/hls/49yuvb73c6/375.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="675" catchup="shift" catchup-days="3" timeshift="3",Моя Планета
+#EXTINF:-1 group-title="Main" tvg-id="339" catchup="shift" catchup-days="3" timeshift="3",Моя Планета
 https://cdntv.online/hls/49yuvb73c6/378.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="55",Океан
+#EXTINF:-1 group-title="Main" tvg-id="954",Океан
 https://cdntv.online/hls/49yuvb73c6/954.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2310" catchup="shift" catchup-days="3" timeshift="3",Первый космический
+#EXTINF:-1 group-title="Main" tvg-id="1062" catchup="shift" catchup-days="3" timeshift="3",Первый космический
 https://cdntv.online/hls/49yuvb73c6/1062.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2418" catchup="shift" catchup-days="3" timeshift="3",Galaxy TV
+#EXTINF:-1 group-title="Main" tvg-id="366" catchup="shift" catchup-days="3" timeshift="3",Galaxy TV
 https://cdntv.online/hls/49yuvb73c6/366.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="323" catchup="shift" catchup-days="3" timeshift="3",2x2
+#EXTINF:-1 group-title="Main" tvg-id="466" catchup="shift" catchup-days="3" timeshift="3",2x2
 https://cdntv.online/hls/49yuvb73c6/466.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="334",Москва 24
+#EXTINF:-1 group-title="News" tvg-id="581",Москва 24
 https://cdntv.online/hls/49yuvb73c6/581.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="2308",Москва. Доверие
+#EXTINF:-1 group-title="News" tvg-id="582",Москва. Доверие
 https://cdntv.online/hls/49yuvb73c6/582.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="2265" catchup="shift" catchup-days="3" timeshift="3",360
+#EXTINF:-1 group-title="News" tvg-id="275" catchup="shift" catchup-days="3" timeshift="3",360
 https://cdntv.online/hls/49yuvb73c6/363.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="2078" catchup="shift" catchup-days="3" timeshift="3",Мир 24
+#EXTINF:-1 group-title="News" tvg-id="287" catchup="shift" catchup-days="3" timeshift="3",Мир 24
 https://cdntv.online/hls/49yuvb73c6/288.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="2271" catchup="shift" catchup-days="3" timeshift="3",Известия
+#EXTINF:-1 group-title="News" tvg-id="286" catchup="shift" catchup-days="3" timeshift="3",Известия
 https://cdntv.online/hls/49yuvb73c6/361.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="743" catchup="shift" catchup-days="3" timeshift="3",РБК
+#EXTINF:-1 group-title="News" tvg-id="291" catchup="shift" catchup-days="3" timeshift="3",РБК
 https://cdntv.online/hls/49yuvb73c6/291.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="2157",ТАСС
+#EXTINF:-1 group-title="News",ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="6039",RedBull TV
+#EXTINF:-1 group-title="Main" tvg-id="1470",RedBull TV
 http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
 
-#EXTINF:-1 group-title="Fashion" tvg-id="2491",Fashion TV
+#EXTINF:-1 group-title="Fashion" tvg-id="428",Fashion TV
 https://stream8.cinerama.uz/1053/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Fashion" tvg-id="2242",World Fashion Channel ru
+#EXTINF:-1 group-title="Fashion",World Fashion Channel ru
 http://cdn.wfc.tv/cdn/stream-rus-1080p.m3u8
 
-#EXTINF:-1 group-title="Fashion" tvg-id="2491",Fashion TV HD
+#EXTINF:-1 group-title="Fashion" tvg-id="428",Fashion TV HD
 https://cdntv.online/hls/49yuvb73c6/428.m3u8
 
-#EXTINF:-1 group-title="Fashion" tvg-id="2242",World Fashion Channel En
+#EXTINF:-1 group-title="Fashion",World Fashion Channel En
 http://cdn.wfc.tv/cdn/stream-eng-1080p.m3u8
 
-#EXTINF:-1 group-title="Fashion" tvg-id="8053",Global Fashion Channel
+#EXTINF:-1 group-title="Fashion",Global Fashion Channel
 https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
 
-#EXTINF:-1 group-title="Fashion" tvg-id="8053",FashionTV Paris L'Original
-https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-
-#EXTINF:-1 group-title="Fashion" tvg-id="8053",FashionTV Secrets
+#EXTINF:-1 group-title="Fashion",FashionTV Secrets
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
 
-#EXTINF:-1 group-title="Main" tvg-id="690",Санкт-Петербург
+#EXTINF:-1 group-title="Main" tvg-id="225",Санкт-Петербург
 https://cdntv.online/hls/49yuvb73c6/225.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2400" catchup="shift" catchup-days="3" timeshift="3",Центральное телевидение
+#EXTINF:-1 group-title="Main" tvg-id="359" catchup="shift" catchup-days="3" timeshift="3",Центральное телевидение
 https://cdntv.online/hls/49yuvb73c6/359.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2417" catchup="shift" catchup-days="3" timeshift="3",Большая Азия
+#EXTINF:-1 group-title="Main" tvg-id="323" catchup="shift" catchup-days="3" timeshift="3",Большая Азия
 http://cdntv.online/high/49yuvb73c6/323.m3u8
 
-#EXTINF:-1 group-title="Main",TV BRICS
+#EXTINF:-1 group-title="Main" tvg-id="447",TV BRICS
 http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/index.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2377" catchup="shift" catchup-days="3" timeshift="3",HGTV
+#EXTINF:-1 group-title="Main" tvg-id="1033" catchup="shift" catchup-days="3" timeshift="3",HGTV
 https://cdntv.online/hls/49yuvb73c6/1033.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2802",MyZen TV
+#EXTINF:-1 group-title="Main",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2745",Home 4K
+#EXTINF:-1 group-title="Main",Home 4K
 http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="113",Живи
+#EXTINF:-1 group-title="Main",Живи
 https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="415",Точка РФ
+#EXTINF:-1 group-title="Main" tvg-id="305",Точка РФ
 https://stream8.cinerama.uz/1222/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Main" catchup="shift" catchup-days="3" timeshift="3",Наука 2.0
+#EXTINF:-1 group-title="Main" tvg-id="343" catchup="shift" catchup-days="3" timeshift="3",Наука 2.0
 https://cdntv.online/hls/49yuvb73c6/343.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="5979" catchup="shift" catchup-days="3" timeshift="3",Глазами туриста
+#EXTINF:-1 group-title="Main" tvg-id="448" catchup="shift" catchup-days="3" timeshift="3",Глазами туриста
 https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2311" catchup="shift" catchup-days="3" timeshift="3",Приключения HD
+#EXTINF:-1 group-title="Main" tvg-id="347" catchup="shift" catchup-days="3" timeshift="3",Приключения HD
 https://cdntv.online/hls/49yuvb73c6/347.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="1036",История
+#EXTINF:-1 group-title="Main" tvg-id="334",История
 https://cdntv.online/hls/49yuvb73c6/334.m3u8
 
-#EXTINF:-1 tvg-id="2423" catchup="shift" catchup-days="3" timeshift="3",365 Дней
+#EXTINF:-1 tvg-id="294" catchup="shift" catchup-days="3" timeshift="3",365 Дней
 https://cdntv.online/hls/49yuvb73c6/294.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2298" catchup="shift" catchup-days="3" timeshift="3",Загородная жизнь
+#EXTINF:-1 group-title="Main" tvg-id="331" catchup="shift" catchup-days="3" timeshift="3",Загородная жизнь
 https://cdntv.online/hls/49yuvb73c6/331.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2026" catchup="shift" catchup-days="3" timeshift="3",Бобёр
+#EXTINF:-1 group-title="Main" tvg-id="322" catchup="shift" catchup-days="3" timeshift="3",Бобёр
 https://cdntv.online/hls/49yuvb73c6/322.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="669" catchup-days="3" timeshift="3",Время
+#EXTINF:-1 group-title="Main" tvg-id="325" catchup-days="3" timeshift="3",Время
 https://cdntv.online/hls/49yuvb73c6/325.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2471",РЖД ТВ HD
+#EXTINF:-1 group-title="Main" tvg-id="962",РЖД ТВ HD
 https://cdntv.online/hls/49yuvb73c6/962.m3u8
 
-#EXTINF:-1 tvg-id="614" catchup="shift" catchup-days="3" timeshift="3",Кухня ТВ
+#EXTINF:-1 tvg-id="336" catchup="shift" catchup-days="3" timeshift="3",Кухня ТВ
 https://cdntv.online/hls/49yuvb73c6/336.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2741" catchup="shift" catchup-days="3" timeshift="3",Food Network
+#EXTINF:-1 group-title="Main" tvg-id="517" catchup="shift" catchup-days="3" timeshift="3",Food Network
 https://cdntv.online/hls/49yuvb73c6/427.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="7614" catchup="shift" catchup-days="3" timeshift="3",Еда
+#EXTINF:-1 group-title="Main" tvg-id="518" catchup="shift" catchup-days="3" timeshift="3",Еда
 https://cdntv.online/hls/49yuvb73c6/518.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="7635" catchup="shift" catchup-days="3" timeshift="3",FoodTime
+#EXTINF:-1 group-title="Main" tvg-id="519" catchup="shift" catchup-days="3" timeshift="3",FoodTime
 https://cdntv.online/hls/49yuvb73c6/519.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="1755" catchup="shift" catchup-days="3" timeshift="3",НТВ Стиль
+#EXTINF:-1 group-title="Main" tvg-id="1108" catchup="shift" catchup-days="3" timeshift="3",НТВ Стиль
 https://cdntv.online/hls/49yuvb73c6/1108.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2768" catchup="shift" catchup-days="3" timeshift="3",Арсенал
+#EXTINF:-1 group-title="Main" tvg-id="1032" catchup="shift" catchup-days="3" timeshift="3",Арсенал
 https://cdntv.online/hls/49yuvb73c6/1032.m3u8
 
-#EXTINF:-1 group-title="Main" catchup="shift" catchup-days="3" timeshift="3",Техно 24
+#EXTINF:-1 group-title="Main" tvg-id="354" catchup="shift" catchup-days="3" timeshift="3",Техно 24
 http://cdntv.online/high/49yuvb73c6/354.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="153" catchup="shift" catchup-days="3" timeshift="3",Авто плюс
+#EXTINF:-1 group-title="Main" tvg-id="266" catchup="shift" catchup-days="3" timeshift="3",Авто плюс
 https://cdntv.online/hls/49yuvb73c6/266.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2444" catchup="shift" catchup-days="3" timeshift="3",Мужской
+#EXTINF:-1 group-title="Main" tvg-id="269" catchup="shift" catchup-days="3" timeshift="3",Мужской
 https://cdntv.online/hls/49yuvb73c6/269.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2430" catchup="shift" catchup-days="3" timeshift="3",Оружие
+#EXTINF:-1 group-title="Main" tvg-id="271" catchup="shift" catchup-days="3" timeshift="3",Оружие
 https://cdntv.online/hls/49yuvb73c6/271.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="1681" catchup="shift" catchup-days="3" timeshift="3",Охотник и рыболов
+#EXTINF:-1 group-title="Main" tvg-id="273" catchup="shift" catchup-days="3" timeshift="3",Охотник и рыболов
 https://cdntv.online/hls/49yuvb73c6/274.m3u8
 
-#EXTINF:-1 group-title="Main" tvg-id="2451",Вопросы и ответы
+#EXTINF:-1 group-title="Main" tvg-id="996",Вопросы и ответы
 https://cdntv.online/hls/49yuvb73c6/996.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2044" catchup="shift" catchup-days="3" timeshift="3",Матч! Футбол 1
+#EXTINF:-1 group-title="Sport" tvg-id="981" catchup="shift" catchup-days="3" timeshift="3",Матч! Футбол 1
 https://cdntv.online/hls/49yuvb73c6/55.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="1042" catchup="shift" catchup-days="3" timeshift="3",Матч! Футбол 2
+#EXTINF:-1 group-title="Sport" tvg-id="982" catchup="shift" catchup-days="3" timeshift="3",Матч! Футбол 2
 https://cdntv.online/hls/49yuvb73c6/56.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2005" catchup="shift" catchup-days="3" timeshift="3",Матч! Футбол 3
+#EXTINF:-1 group-title="Sport" tvg-id="983" catchup="shift" catchup-days="3" timeshift="3",Матч! Футбол 3
 https://cdntv.online/hls/49yuvb73c6/57.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="7517" catchup="shift" catchup-days="3" timeshift="3",Setanta Sports 1
+#EXTINF:-1 group-title="Sport" tvg-id="1823" catchup="shift" catchup-days="3" timeshift="3",Setanta Sports 1
 https://cdntv.online/hls/49yuvb73c6/1021.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2363" catchup="shift" catchup-days="3" timeshift="3",Setanta Sports 2
+#EXTINF:-1 group-title="Sport" tvg-id="1824" catchup="shift" catchup-days="3" timeshift="3",Setanta Sports 2
 https://cdntv.online/hls/49yuvb73c6/1022.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2052" catchup="shift" catchup-days="3" timeshift="3",Eurosport 1
+#EXTINF:-1 group-title="Sport" tvg-id="37" catchup="shift" catchup-days="3" timeshift="3",Eurosport 1
 https://cdntv.online/hls/49yuvb73c6/38.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="8052" catchup="shift" catchup-days="3" timeshift="3",Eurosport 2
+#EXTINF:-1 group-title="Sport" tvg-id="39" catchup="shift" catchup-days="3" timeshift="3",Eurosport 2
 https://cdntv.online/hls/49yuvb73c6/40.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2803" catchup="shift" catchup-days="3" timeshift="3",Русский Экстрим
+#EXTINF:-1 group-title="Sport" tvg-id="175" catchup="shift" catchup-days="3" timeshift="3",Русский Экстрим
 https://cdntv.online/hls/49yuvb73c6/175.m3u8
 
-#EXTINF:-1 group-title="Sport" catchup="shift" catchup-days="3" timeshift="3",Viju Sport
+#EXTINF:-1 group-title="Sport" tvg-id="43" catchup="shift" catchup-days="3" timeshift="3",Viju Sport
 https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2003" catchup="shift" catchup-days="3" timeshift="3",МАТЧ! Арена
+#EXTINF:-1 group-title="Sport" tvg-id="49" catchup="shift" catchup-days="3" timeshift="3",МАТЧ! Арена
 https://cdntv.online/hls/49yuvb73c6/47.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2050" catchup="shift" catchup-days="3" timeshift="3",Матч! Игра
+#EXTINF:-1 group-title="Sport" tvg-id="51" catchup="shift" catchup-days="3" timeshift="3",Матч! Игра
 https://cdntv.online/hls/49yuvb73c6/383.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2042" catchup="shift" catchup-days="3" timeshift="3",Матч! Страна
+#EXTINF:-1 group-title="Sport" tvg-id="54" catchup="shift" catchup-days="3" timeshift="3",Матч! Страна
 https://cdntv.online/hls/49yuvb73c6/54.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2250" catchup="shift" catchup-days="3" timeshift="3",Матч! Премьер
+#EXTINF:-1 group-title="Sport" tvg-id="52" catchup="shift" catchup-days="3" timeshift="3",Матч! Премьер
 https://cdntv.online/hls/49yuvb73c6/53.m3u8
 
-#EXTINF:-1 group-title="Sport" tvg-id="2530" catchup="shift" catchup-days="3" timeshift="3",Старт
+#EXTINF:-1 group-title="Sport" tvg-id="58" catchup="shift" catchup-days="3" timeshift="3",Старт
 https://cdntv.online/hls/49yuvb73c6/464.m3u8
 
-#EXTINF:-1 group-title="Sport",КХЛ Prime
+#EXTINF:-1 group-title="Sport" tvg-id="46",КХЛ Prime
 https://cdntv.online/hls/49yuvb73c6/46.m3u8
 
-#EXTINF:-1 group-title="Music" tvg-id="681",Europa Plus
+#EXTINF:-1 group-title="Music" tvg-id="67",Europa Plus
 https://cdntv.online/hls/49yuvb73c6/2289.m3u8
 
-#EXTINF:-1 group-title="Music" tvg-id="680",FON Music
+#EXTINF:-1 group-title="Music" tvg-id="85",FON Music
 https://cdntv.online/hls/49yuvb73c6/2290.m3u8
 
-#EXTINF:-1 group-title="Music" tvg-id="897",Муз ТВ
+#EXTINF:-1 group-title="Music" tvg-id="20",Муз ТВ
 https://cdntv.online/hls/49yuvb73c6/20.m3u8
 
-#EXTINF:-1 group-title="Music" tvg-id="575",Mezzo
+#EXTINF:-1 group-title="Music" tvg-id="491",Mezzo
 https://cdntv.online/hls/49yuvb73c6/491.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2754" catchup="shift" catchup-days="3" timeshift="3",CINEMA
+#EXTINF:-1 group-title="Cinema" tvg-id="89" catchup="shift" catchup-days="3" timeshift="3",CINEMA
 https://cdntv.online/hls/49yuvb73c6/89.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="608",Hollywood
+#EXTINF:-1 group-title="Cinema" tvg-id="502",Hollywood
 https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="352",Еврокино
+#EXTINF:-1 group-title="Cinema" tvg-id="113",Еврокино
 https://cdntv.online/hls/49yuvb73c6/113.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="834" catchup="shift" catchup-days="3" timeshift="3",Дом Кино
+#EXTINF:-1 group-title="Cinema" tvg-id="111" catchup="shift" catchup-days="3" timeshift="3",Дом Кино
 https://cdntv.online/hls/49yuvb73c6/111.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2020" catchup="shift" catchup-days="3" timeshift="3",Дом кино Премиум HD
+#EXTINF:-1 group-title="Cinema" tvg-id="112" catchup="shift" catchup-days="3" timeshift="3",Дом кино Премиум HD
 https://cdntv.online/hls/49yuvb73c6/112.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="3357" catchup="shift" catchup-days="3" timeshift="3",Мосфильм. Золотая коллекция
+#EXTINF:-1 group-title="Cinema" tvg-id="1095" catchup="shift" catchup-days="3" timeshift="3",Мосфильм. Золотая коллекция
 https://cdntv.online/hls/49yuvb73c6/1095.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1011" catchup="shift" catchup-days="3" timeshift="3",Viju+ comedy HD
+#EXTINF:-1 group-title="Cinema" tvg-id="104" catchup="shift" catchup-days="3" timeshift="3",Viju+ comedy HD
 https://cdntv.online/hls/49yuvb73c6/104.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1012" catchup="shift" catchup-days="3" timeshift="3",Viju+ megahit HD
+#EXTINF:-1 group-title="Cinema" tvg-id="105" catchup="shift" catchup-days="3" timeshift="3",Viju+ megahit HD
 https://cdntv.online/hls/49yuvb73c6/105.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1013" catchup="shift" catchup-days="3" timeshift="3",Viju+ premiere HD
+#EXTINF:-1 group-title="Cinema" tvg-id="106" catchup="shift" catchup-days="3" timeshift="3",Viju+ premiere HD
 https://cdntv.online/hls/49yuvb73c6/106.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2838" catchup="shift" catchup-days="3" timeshift="3",Viju+ serial HD
+#EXTINF:-1 group-title="Cinema" tvg-id="107" catchup="shift" catchup-days="3" timeshift="3",Viju+ serial HD
 https://cdntv.online/hls/49yuvb73c6/107.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="125" catchup="shift" catchup-days="3" timeshift="3",Viju TV1000 Action
+#EXTINF:-1 group-title="Cinema" tvg-id="101" catchup="shift" catchup-days="3" timeshift="3",Viju TV1000 Action
 https://cdntv.online/hls/49yuvb73c6/101.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="267" catchup="shift" catchup-days="3" timeshift="3",Viju TV1000 Русское
+#EXTINF:-1 group-title="Cinema" tvg-id="102" catchup="shift" catchup-days="3" timeshift="3",Viju TV1000 Русское
 https://cdntv.online/hls/49yuvb73c6/102.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="127" catchup="shift" catchup-days="3" timeshift="3",Viju TV1000
+#EXTINF:-1 group-title="Cinema" tvg-id="103" catchup="shift" catchup-days="3" timeshift="3",Viju TV1000
 https://cdntv.online/hls/49yuvb73c6/103.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="542" catchup="shift" catchup-days="3" timeshift="3",Кинохит
+#EXTINF:-1 group-title="Cinema" tvg-id="118" catchup="shift" catchup-days="3" timeshift="3",Кинохит
 https://cdntv.online/hls/49yuvb73c6/118.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="821" catchup="shift" catchup-days="3" timeshift="3",Кинокомедия
+#EXTINF:-1 group-title="Cinema" tvg-id="119" catchup="shift" catchup-days="3" timeshift="3",Кинокомедия
 https://cdntv.online/hls/49yuvb73c6/119.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="462" catchup="shift" catchup-days="3" timeshift="3",Киносвидание
+#EXTINF:-1 group-title="Cinema" tvg-id="122" catchup="shift" catchup-days="3" timeshift="3",Киносвидание
 https://cdntv.online/hls/49yuvb73c6/122.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="987" catchup="shift" catchup-days="3" timeshift="3",Киносемья
+#EXTINF:-1 group-title="Cinema" tvg-id="123" catchup="shift" catchup-days="3" timeshift="3",Киносемья
 https://cdntv.online/hls/49yuvb73c6/123.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="485" catchup="shift" catchup-days="3" timeshift="3",Наше новое кино
+#EXTINF:-1 group-title="Cinema" tvg-id="132" catchup="shift" catchup-days="3" timeshift="3",Наше новое кино
 https://cdntv.online/hls/49yuvb73c6/132.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="799",Киносерия
+#EXTINF:-1 group-title="Cinema" tvg-id="1490",Киносерия
 https://cdntv.online/hls/49yuvb73c6/1490.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1584" catchup="shift" catchup-days="3" timeshift="3",Мужское Кино
+#EXTINF:-1 group-title="Cinema" tvg-id="128" catchup="shift" catchup-days="3" timeshift="3",Мужское Кино
 https://cdntv.online/hls/49yuvb73c6/128.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="12" catchup="shift" catchup-days="3" timeshift="3",Родное кино
+#EXTINF:-1 group-title="Cinema" tvg-id="514" catchup="shift" catchup-days="3" timeshift="3",Родное кино
 https://cdntv.online/hls/49yuvb73c6/514.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="309" catchup="shift" catchup-days="3" timeshift="3",ТВ 21
+#EXTINF:-1 group-title="Cinema" tvg-id="100" catchup="shift" catchup-days="3" timeshift="3",ТВ 21
 https://cdntv.online/hls/49yuvb73c6/100.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1620" catchup="shift" catchup-days="3" timeshift="3",Комедия
+#EXTINF:-1 group-title="Cinema" tvg-id="510" catchup="shift" catchup-days="3" timeshift="3",Комедия
 https://cdntv.online/hls/49yuvb73c6/510.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2359" catchup="shift" catchup-days="3" timeshift="3",FAN HD
+#EXTINF:-1 group-title="Cinema" tvg-id="404" catchup="shift" catchup-days="3" timeshift="3",FAN HD
 https://cdntv.online/hls/49yuvb73c6/404.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1371" catchup="shift" catchup-days="3" timeshift="3",A1
+#EXTINF:-1 group-title="Cinema" tvg-id="109" catchup="shift" catchup-days="3" timeshift="3",A1
 https://cdntv.online/hls/49yuvb73c6/109.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="3961" catchup="shift" catchup-days="3" timeshift="3",A2 HD
+#EXTINF:-1 group-title="Cinema" tvg-id="402" catchup="shift" catchup-days="3" timeshift="3",A2 HD
 https://cdntv.online/hls/49yuvb73c6/402.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2007" catchup="shift" catchup-days="3" timeshift="3",AMEDIA HIT HD
+#EXTINF:-1 group-title="Cinema" tvg-id="87" catchup="shift" catchup-days="3" timeshift="3",AMEDIA HIT HD
 https://cdntv.online/hls/49yuvb73c6/87.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1372" catchup="shift" catchup-days="3" timeshift="3",Amedia Premium HD
+#EXTINF:-1 group-title="Cinema" tvg-id="88" catchup="shift" catchup-days="3" timeshift="3",Amedia Premium HD
 https://cdntv.online/hls/49yuvb73c6/88.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="516" catchup="shift" catchup-days="3" timeshift="3",.Sci-Fi
+#EXTINF:-1 group-title="Cinema" tvg-id="99" catchup="shift" catchup-days="3" timeshift="3",.Sci-Fi
 https://cdntv.online/hls/49yuvb73c6/99.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="6241" catchup="shift" catchup-days="3" timeshift="3",START Air
+#EXTINF:-1 group-title="Cinema" tvg-id="1641" catchup="shift" catchup-days="3" timeshift="3",START Air
 https://cdntv.online/hls/49yuvb73c6/1641.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="6240",Start World HD
+#EXTINF:-1 group-title="Cinema" tvg-id="2067",Start World HD
 https://cdntv.online/hls/49yuvb73c6/2067.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1031" catchup="shift" catchup-days="3" timeshift="3",FX
+#EXTINF:-1 group-title="Cinema" tvg-id="92" catchup="shift" catchup-days="3" timeshift="3",FX
 https://cdntv.online/hls/49yuvb73c6/92.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="615" catchup="shift" catchup-days="3" timeshift="3",FX Life
+#EXTINF:-1 group-title="Cinema" tvg-id="93" catchup="shift" catchup-days="3" timeshift="3",FX Life
 https://cdntv.online/hls/49yuvb73c6/93.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="9002" catchup="shift" catchup-days="3" timeshift="3",Советская киноклассика
+#EXTINF:-1 group-title="Cinema" tvg-id="1590" catchup="shift" catchup-days="3" timeshift="3",Советская киноклассика
 https://cdntv.online/hls/49yuvb73c6/1590.m3u8
 
-#EXTINF:-1 group-title="Cinema" catchup="shift" catchup-days="3" timeshift="3",Советское кино
+#EXTINF:-1 group-title="Cinema" tvg-id="139" catchup="shift" catchup-days="3" timeshift="3",Советское кино
 https://cdntv.online/hls/49yuvb73c6/139.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2403" catchup="shift" catchup-days="3" timeshift="3",Иллюзион+
+#EXTINF:-1 group-title="Cinema" tvg-id="114" catchup="shift" catchup-days="3" timeshift="3",Иллюзион+
 https://cdntv.online/hls/49yuvb73c6/114.m3u8
 
-#EXTINF:-1 group-title="Cinema" catchup="shift" catchup-days="3" timeshift="3",Феникс + кино
+#EXTINF:-1 group-title="Cinema" tvg-id="515" catchup="shift" catchup-days="3" timeshift="3",Феникс + кино
 https://cdntv.online/hls/49yuvb73c6/515.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1037" catchup="shift" catchup-days="3" timeshift="3",Кино ТВ
+#EXTINF:-1 group-title="Cinema" tvg-id="117" catchup="shift" catchup-days="3" timeshift="3",Кино ТВ
 https://cdntv.online/hls/49yuvb73c6/117.m3u8
 
-#EXTINF:-1 group-title="Cinema" catchup="shift" catchup-days="3" timeshift="3",Классика Кино HD
+#EXTINF:-1 group-title="Cinema" tvg-id="124" catchup="shift" catchup-days="3" timeshift="3",Классика Кино HD
 https://cdntv.online/hls/49yuvb73c6/124.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="7844" catchup="shift" catchup-days="3" timeshift="3",Криминальное HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1507" catchup="shift" catchup-days="3" timeshift="3",Криминальное HD
 https://cdntv.online/hls/49yuvb73c6/1507.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2833" catchup="shift" catchup-days="3" timeshift="3",Хит HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1025" catchup="shift" catchup-days="3" timeshift="3",Хит HD
 https://cdntv.online/hls/49yuvb73c6/1025.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2732" catchup="shift" catchup-days="3" timeshift="3",Премиальное HD
+#EXTINF:-1 group-title="Cinema" tvg-id="901" catchup="shift" catchup-days="3" timeshift="3",Премиальное HD
 https://cdntv.online/hls/49yuvb73c6/901.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1588" catchup="shift" catchup-days="3" timeshift="3",Остросюжетное HD
+#EXTINF:-1 group-title="Cinema" tvg-id="902" catchup="shift" catchup-days="3" timeshift="3",Остросюжетное HD
 https://cdntv.online/hls/49yuvb73c6/902.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2834" catchup="shift" catchup-days="3" timeshift="3",Кинопоказ HD
+#EXTINF:-1 group-title="Cinema" tvg-id="904" catchup="shift" catchup-days="3" timeshift="3",Кинопоказ HD
 https://cdntv.online/hls/49yuvb73c6/904.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="138" catchup="shift" catchup-days="3" timeshift="3",Комедийное HD
+#EXTINF:-1 group-title="Cinema" tvg-id="906" catchup="shift" catchup-days="3" timeshift="3",Комедийное HD
 https://cdntv.online/hls/49yuvb73c6/906.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2772" catchup="shift" catchup-days="3" timeshift="3",Романтичное HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1028" catchup="shift" catchup-days="3" timeshift="3",Романтичное HD
 https://cdntv.online/hls/49yuvb73c6/1028.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2835" catchup="shift" catchup-days="3" timeshift="3",Наше Мужское HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1029" catchup="shift" catchup-days="3" timeshift="3",Наше Мужское HD
 https://cdntv.online/hls/49yuvb73c6/1029.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2018" catchup="shift" catchup-days="3" timeshift="3",Наше крутое HD
+#EXTINF:-1 group-title="Cinema" tvg-id="900" catchup="shift" catchup-days="3" timeshift="3",Наше крутое HD
 https://cdntv.online/hls/49yuvb73c6/900.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2407" catchup="shift" catchup-days="3" timeshift="3",Киносат
+#EXTINF:-1 group-title="Cinema" tvg-id="1030" catchup="shift" catchup-days="3" timeshift="3",Киносат
 https://cdntv.online/hls/49yuvb73c6/1030.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2832" catchup="shift" catchup-days="3" timeshift="3",Блокбастер HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1031" catchup="shift" catchup-days="3" timeshift="3",Блокбастер HD
 https://cdntv.online/hls/49yuvb73c6/1031.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="3361" catchup="shift" catchup-days="3" timeshift="3",Trash HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1098" catchup="shift" catchup-days="3" timeshift="3",Trash HD
 https://cdntv.online/hls/49yuvb73c6/1098.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2829" catchup="shift" catchup-days="3" timeshift="3",Про любовь HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1099" catchup="shift" catchup-days="3" timeshift="3",Про любовь HD
 https://cdntv.online/hls/49yuvb73c6/1099.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2836" catchup="shift" catchup-days="3" timeshift="3",Камеди HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1100" catchup="shift" catchup-days="3" timeshift="3",Камеди HD
 https://cdntv.online/hls/49yuvb73c6/1100.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2509" catchup="shift" catchup-days="3" timeshift="3",Любимое HD
+#EXTINF:-1 group-title="Cinema" tvg-id="1149" catchup="shift" catchup-days="3" timeshift="3",Любимое HD
 https://cdntv.online/hls/49yuvb73c6/1149.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2275" catchup="shift" catchup-days="3" timeshift="3",Мир сериала
+#EXTINF:-1 group-title="Cinema" tvg-id="127" catchup="shift" catchup-days="3" timeshift="3",Мир сериала
 https://cdntv.online/hls/49yuvb73c6/127.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2857" catchup="shift" catchup-days="3" timeshift="3",Настоящее страшное ТВ
+#EXTINF:-1 group-title="Cinema" catchup="shift" catchup-days="3" timeshift="3",Настоящее страшное ТВ
 https://cdntv.online/hls/49yuvb73c6/131.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="994" catchup="shift" catchup-days="3" timeshift="3",Русский Бестселлер
+#EXTINF:-1 group-title="Cinema" tvg-id="135" catchup="shift" catchup-days="3" timeshift="3",Русский Бестселлер
 https://cdntv.online/hls/49yuvb73c6/135.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="401" catchup="shift" catchup-days="3" timeshift="3",Русский Роман
+#EXTINF:-1 group-title="Cinema" tvg-id="136" catchup="shift" catchup-days="3" timeshift="3",Русский Роман
 https://cdntv.online/hls/49yuvb73c6/136.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1570" catchup="shift" catchup-days="3" timeshift="3",Русский детектив
+#EXTINF:-1 group-title="Cinema" tvg-id="137" catchup="shift" catchup-days="3" timeshift="3",Русский детектив
 https://cdntv.online/hls/49yuvb73c6/137.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="53" catchup="shift" catchup-days="3" timeshift="3",Русский иллюзион
+#EXTINF:-1 group-title="Cinema" tvg-id="138" catchup="shift" catchup-days="3" timeshift="3",Русский иллюзион
 https://cdntv.online/hls/49yuvb73c6/138.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="2447" catchup="shift" catchup-days="3" timeshift="3",Победа HD
+#EXTINF:-1 group-title="Cinema" tvg-id="379" catchup="shift" catchup-days="3" timeshift="3",Победа HD
 https://cdntv.online/hls/49yuvb73c6/379.m3u8
 
-#EXTINF:-1 group-title="Cinema" tvg-id="1111" catchup="shift" catchup-days="3" timeshift="3",Советские мультфильмы
+#EXTINF:-1 group-title="Cinema" tvg-id="165" catchup="shift" catchup-days="3" timeshift="3",Советские мультфильмы
 http://cdntv.online/high/49yuvb73c6/165.m3u8
 
 #EXTINF:-1 group-title="Cinema",Чип и Дейл
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 
-#EXTINF:-1 group-title="News",Euronews
+#EXTINF:-1 group-title="News" tvg-id="285",Euronews
 https://cdntv.online/hls/49yuvb73c6/285.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="11754",Deutsche Welle
+#EXTINF:-1 group-title="News" tvg-id="439",Deutsche Welle
 https://cdntv.online/hls/49yuvb73c6/439.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="8038",CNN International
+#EXTINF:-1 group-title="News" tvg-id="438",CNN International
 https://cdntv.online/hls/49yuvb73c6/438.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="828",BBC World News
+#EXTINF:-1 group-title="News" tvg-id="437",BBC World News
 https://cdntv.online/hls/49yuvb73c6/437.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="2269",RT News HD
+#EXTINF:-1 group-title="News" tvg-id="1354",RT News HD
 https://cdntv.online/hls/49yuvb73c6/1354.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="2133",France 24 HD
+#EXTINF:-1 group-title="News" tvg-id="362",France 24 HD
 https://cdntv.online/hls/49yuvb73c6/362.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="2666",Power Turk
+#EXTINF:-1 group-title="News" tvg-id="1282",Power Turk
 https://cdntv.online/hls/49yuvb73c6/1282.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="3974",TRT Haber
+#EXTINF:-1 group-title="News" tvg-id="1054",TRT Haber
 http://cdntv.online/high/49yuvb73c6/1449.m3u8
 
-#EXTINF:-1 group-title="News" tvg-id="3924",TRT MUZiK
+#EXTINF:-1 group-title="News" tvg-id="1278",TRT MUZiK
 http://cdntv.online/high/49yuvb73c6/1794.m3u8
