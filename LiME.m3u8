@@ -240,6 +240,9 @@ https://cdntv.online/hls/49yuvb73c6/274.m3u8
 #EXTINF:-1 group-title="Main" tvg-id="996",Вопросы и ответы
 https://cdntv.online/hls/49yuvb73c6/996.m3u8
 
+#EXTINF:-1 group-title="Sport" 	tvg-id="inter-it" tvg-logo="https://www.pngplay.com/wp-content/uploads/13/Inter-Milan-PNG-HD-Quality.png", InterTV
+https://ilglobotv-live.akamaized.net/channels/InterTV/Live.m3u8
+
 #EXTINF:-1 group-title="Sport" tvg-id="981" catchup="shift" catchup-days="3" timeshift="3",Матч! Футбол 1
 https://cdntv.online/hls/49yuvb73c6/55.m3u8
 
