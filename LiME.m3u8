@@ -6,7 +6,7 @@ https://cdntv.online/hls/49yuvb73c6/29.m3u8
 #EXTINF:-1 group-title="Central" tvg-id="2" catchup="shift" catchup-days="3" timeshift="3",Россия 1
 https://cdntv.online/hls/49yuvb73c6/33.m3u8
 
-#EXTINF:-1 group-title="Central" tvg-id="48" catchup="shift" catchup-days="3" timeshift="3",Матч!
+#EXTINF:-1 group-title="Central" tvg-id="3" catchup="shift" catchup-days="3" timeshift="3",Матч!
 https://cdntv.online/hls/49yuvb73c6/48.m3u8
 
 #EXTINF:-1 group-title="Central" tvg-id="4" catchup="shift" catchup-days="3" timeshift="3",НТВ
