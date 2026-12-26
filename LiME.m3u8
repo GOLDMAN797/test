@@ -127,13 +127,10 @@ https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 http://cdntv.online/hls/49yuvb73c6/1470.m3u8
 
 #EXTINF:-1 group-title="Fashion" tvg-id="428",Fashion TV
-https://stream8.cinerama.uz/1053/tracks-v1a1/mono.m3u8
+http://cdntv.online/hls/49yuvb73c6/428.m3u8
 
 #EXTINF:-1 group-title="Fashion",World Fashion Channel ru
 http://cdn.wfc.tv/cdn/stream-rus-1080p.m3u8
-
-#EXTINF:-1 group-title="Fashion" tvg-id="428",Fashion TV HD
-https://cdntv.online/hls/49yuvb73c6/428.m3u8
 
 #EXTINF:-1 group-title="Fashion",World Fashion Channel En
 http://cdn.wfc.tv/cdn/stream-eng-1080p.m3u8
@@ -147,8 +144,8 @@ https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07a
 #EXTINF:-1 group-title="Fashion",FashionBox 
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Fashion",Code Fashion TV
-https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
+#EXTINF:-1 group-title="Fashion", Fashion TV
+http://cdntv.online/hls/49yuvb73c6/520.m3u8
 
 #EXTINF:-1 group-title="Main" tvg-id="225",Санкт-Петербург
 https://cdntv.online/hls/49yuvb73c6/225.m3u8
