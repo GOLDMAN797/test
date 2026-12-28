@@ -36,7 +36,7 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/dQ8p5aYLenk0VZbWMuRxrA/1798913805
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1773293",Сквозь километры к Рождеству (2026)
 https://river-4-421.rtbcdn.ru/hls-vod/Vu39vSuAj11OwWwZKpSlMw/1798913805/3548/0x5000c500fae40307/7036dcd792944eee8e190eb371fa91ff.mp4.m3u8?i=1920x960_3277&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="9416861",Призрачный солдат (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1562642",Призрачный солдат (2026)
 https://river-3-360.rtbcdn.ru/hls-vod/s4w9CJtOac5iyloG99v_rQ/1798913812/3338/0x5000c500e9ebc384/fd7f8d8ac48d44759a74bd2fcf619c59.mp4.m3u8?i=1920x800_3549&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1733866",Рождество в Кентербери (2026)
@@ -105,7 +105,7 @@ https://river-6-601.rtbcdn.ru/hls-vod/LIjhm0nZrYmzEJJJ0HZvBg/1798913833/2592/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="964849",Дитя ночи (2026)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/2rLKxfLUNe6RD4zykFFxFg/1798913833/3314/0x5000c500e599ca25/105cdd42ed394b8590eb67f411f79986.mp4.m3u8?i=1920x1080_1359&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="11888204",Игра гения (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1249589",Игра гения (2026)
 https://river-3-317.rtbcdn.ru/hls-vod/s3DSdJ086V0DrjNijKyS8Q/1798913836/3412/0x5000c500fa9155f0/07d2a0df81b643ba9902a79ad46f406c.mp4.m3u8?i=1920x1080_2172&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1697911",Барабанщик (2026)
@@ -135,7 +135,7 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/Yv4T-6CHwmcW3yswgCSV6w/1798913844
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1643567",Призраки: Одержимость Баттон-Хауса (2026)
 https://river-4-454.rtbcdn.ru/hls-vod/tUsmbt2gs1TDnR3be42VxQ/1798913846/3582/0x5000c500fae0adc2/8b3e7df240fd49e289e1d8c79646363b.mp4.m3u8?i=1920x960_8115&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="8958690",Кит: Во тьме глубин (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1255833",Кит: Во тьме глубин (2026)
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/2CMAPAcFSQk0nza7IljD6Q/1798913846/3546/0x5000c500fadfb1aa/77a67a4274b84a679aa98885c0ea09cb.mp4.m3u8?i=1920x1040_3436&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1588626",Бесконечные праздники (2026)
@@ -147,7 +147,7 @@ https://river-6-606.rtbcdn.ru/hls-vod/6Y2S-7685RBslC-tfptzXQ/1798913847/2634/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1137888",Человек с мешком (2026)
 https://river-3-3124.rtbcdn.ru/hls-vod/E0fNS-tmntqB7Mh2gcqjrA/1798913848/2506/0x5000039ce8383889/f0962f4f684949ca9be962f4a19afaa1.mp4.m3u8?i=1920x800_2650&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="13228806",Сводные сестры (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1595124",Сводные сестры (2026)
 https://river-4-478.rtbcdn.ru/hls-vod/GWnvmtm0b2f19x8V601n6A/1798913849/3480/0x5000c500fadfa0a5/abd11ff985844b3d9fad7b822fe49c17.mp4.m3u8?i=1920x1080_4028&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1165369",Де Голль Часть 2 Свобода (2026)
@@ -198,6 +198,9 @@ https://salam-smf-crel-d133.rtbcdn.ru/dive/river-3-344.rtbcdn.ru/SL_Zw-StGucBr7X
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1577911",Вечеринка одноклассников 4: Друзья на всю жизнь (2026)
 https://river-4-425.rtbcdn.ru/hls-vod/XeQTKOfGS8mhPUHOpI_6rw/1798913862/3476/0x5000c500fae0b10b/42ddad24580c4ebc864d13ec6b2bebfb.mp4.m3u8?i=848x352_786&streams=v1a1
 
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1506401",Мальчик (2026)
+https://river-4-424.rtbcdn.ru/hls-vod/vqNBqTe_s559wkBhwW37ww/1798913866/2600/0x5000039ce869f465/dfd2237e24c94211828abe2f4e37d100.mp4.m3u8?i=1920x1080_3001&streams=v1a1
+
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1404604",Терапия Камино: Найди свой путь (2026)
 https://river-4-473.rtbcdn.ru/hls-vod/2acEAgHa1KMAh9FuGBeLtQ/1798913864/2608/0x5000039ce8382ead/85706ff721b7419dab9f7ed056ca3966.mp4.m3u8?i=848x476_885&streams=v1a1
 
@@ -225,7 +228,7 @@ https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/Q1LRANvb4y6oVp45V-HK6Q/1798913871
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1559980",Евангелие Рождества (2026)
 https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/GXd-0us4Pih4M1-2fWP_rw/1798913871/2562/0x5000039ce83a1271/2319f307d1444f859a878ecbe12dd9d4.mp4.m3u8?i=1920x1080_2668&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="1287545",Шаги (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1595124",Шаги (2026)
 https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/KCklWTQ3lsMJ1Evcf0KhIA/1798913872/3486/0x5000c500fad315fa/e22c67b1a25346b6a202e17fe86392d4.mp4.m3u8?i=1920x1080_4028&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1483525",Возможная любовь (2026)
@@ -270,7 +273,7 @@ https://river-4-440.rtbcdn.ru/hls-vod/AKYCPriaDasCD6mZI_jQUg/1798913882/3484/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1727734",Али Джи: Кто я? (2026)
 https://river-4-457.rtbcdn.ru/hls-vod/E2456RUagu2wdYywJXCNow/1798913883/3492/0x5000c500fad8d531/3fb8e919d4f44a079c72c5ef5dcb9f34.mp4.m3u8?i=1920x1080_2606&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="11179609",Висящие на тросе (документальный фильм) (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1480856",Висящие на тросе (документальный фильм) (2026)
 https://river-4-411.rtbcdn.ru/hls-vod/RrwFAFrGd6MYC3s2pcehZQ/1798913883/3332/0x5000c500e9cfafd7/041667b302294b6687dbb51d4f5f90c2.mp4.m3u8?i=1920x1040_7135&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1596275",Драйв - Притворщики (2026)
@@ -303,7 +306,7 @@ https://river-4-472.rtbcdn.ru/hls-vod/nl1GGxDZHCVPCdIerR1NRg/1798913889/3582/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1751950",Тараканы (2026)
 https://river-4-438.rtbcdn.ru/hls-vod/rwibRS48ssmeH4dQ1CiWUw/1798913889/3552/0x5000c500fae14167/519fc02068fd409fbf62e179ca451f1a.mp4.m3u8?i=1920x1080_3517&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="6955070",Любыми средствами (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1380417",Любыми средствами (2026)
 https://river-4-422.rtbcdn.ru/hls-vod/xuyieOR1j5Jblf-P7Xfoug/1798913892/3556/0x5000c500faed74a7/2e6502e671bb454287572ef6895f4556.mp4.m3u8?i=1920x800_3059&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1629051",Демонолог (2026)
@@ -360,7 +363,7 @@ https://river-6-601.rtbcdn.ru/hls-vod/OXMxMhGE6uOCc8kSU1zwYQ/1798913918/2596/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино",Де Голль: Железный век (2026)
 https://river-4-478.rtbcdn.ru/hls-vod/s6ExcwIJrRKvZIQaZUlcZw/1798913920/2225/0x5000c500e828cf68/1e5e02d0dc3c424f8dae7bfe05282069.mp4.m3u8?i=1920x800_2470&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="11352708",Жёлтые письма (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1315657",Жёлтые письма (2026)
 https://river-4-435.rtbcdn.ru/hls-vod/ELmPErN-9m50jOmsVrreRA/1798913920/2074/0x5000c500f1dc4055/04dd5f5cb77e4baa8acc5ee51f80ff4e.mp4.m3u8?i=848x354_805&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1423253",Корейский Канакараджу (2026)
@@ -450,7 +453,7 @@ https://river-3-342.rtbcdn.ru/hls-vod/BQ_ODTzwkziI0vNH2ACp8g/1798913953/3542/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1620996",Синяя коробка (2026)
 https://river-4-478.rtbcdn.ru/hls-vod/aBZd875lELVDZjKlzOjsUg/1798913954/3556/0x5000c500faed33f9/1801ec39fc0645b3912a83b22e9e76d8.mp4.m3u8?i=1920x1080_1509&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="309163" tmdb-type="tv",Не те девушки (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1226699",Не те девушки (2026)
 https://river-4-483.rtbcdn.ru/hls-vod/7McNnnKjswjgO0txKKpRVA/1798913958/3484/0x5000c500faecd30b/f906b4fe9c2e48a9a34a1304ac8a7894.mp4.m3u8?i=1920x1040_3510&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1567203",МиниМаркет (2026)
@@ -462,7 +465,7 @@ https://river-4-411.rtbcdn.ru/hls-vod/QZ5qVbHMteGi9SInXfFjFQ/1798913960/2468/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1553969",Барашек в ящике (2026)
 https://river-4-440.rtbcdn.ru/hls-vod/RPFO-fUxqdVofVEmT5ib7Q/1798913961/3312/0x5000c500e9d37473/d59626bcc8ee403aa696d708e52a3b9b.mp4.m3u8?i=848x386_510&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="12282957",Вперед команда! (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="10779" tmdb-type="tv",Вперед команда! (2026)
 https://river-4-479.rtbcdn.ru/hls-vod/6dLpXANmXQdC7JIS0xozLg/1798913962/2074/0x5000c500f1e5bcb3/5dcda34641784ec6b78645a981e640cd.mp4.m3u8?i=848x362_769&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1418901",Материнская гордость (2026)
@@ -492,7 +495,7 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/74MkNJj23Hlzy8KbKPF0mg/1798913973
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1364401",Пойдём со мной (2026)
 https://river-4-427.rtbcdn.ru/hls-vod/AyftcyphiQrcFQnS4dxQXw/1798913973/1889/0x5000c500e700e42e/9442185aa4094c85a09ef5aea12488d7.mp4.m3u8?i=1920x800_1559&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="11385598",Свадьба (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1552172",Свадьба (2026)
 https://river-4-477.rtbcdn.ru/hls-vod/qccRyIZP-uMbOJRVheq_UA/1798913974/3552/0x5000c500fada2859/466808f351934ff7878def8e5f70d1e8.mp4.m3u8?i=848x356_943&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="949536",Капкан времени (2026)
@@ -570,7 +573,7 @@ https://river-4-417.rtbcdn.ru/hls-vod/HM4H-Rmy_mND6-KJ4l1LtQ/1798913998/2470/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="860508",Шепот за окном (2026)
 https://salam-smf-crel-d133.rtbcdn.ru/dive/river-3-355.rtbcdn.ru/lDPlJQsYIW8nDrpLniDDWQ/hls-vod/fEEfmdRDiE6yfjmnvt2lqg/1798914003/3562/0x5000c500fa7838a9/a3e88e95cba1462ba65ff99a2f31d0fa.mp4.m3u8?i=1920x1080_2170&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="6374024",Подрезка кустов роз (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1130948",Подрезка кустов роз (2026)
 https://river-4-435.rtbcdn.ru/hls-vod/jP44x0sUXL-_bDTSaCX4HA/1798914007/2602/0x5000039ce83a1cb9/d0b70a8530de460cb617141be878b891.mp4.m3u8?i=1920x1080_2103&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1476682",Гейл Дотри и карт-бланш на измену (2026)
@@ -600,7 +603,7 @@ https://river-4-452.rtbcdn.ru/hls-vod/qf0FGojnISruovm-j0S3_Q/1798914020/2201/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1646960",Приглашение (2026)
 https://river-3-317.rtbcdn.ru/hls-vod/bIHyTzuF_xdznsF7u8ENlw/1798914023/3504/0x5000c500fae0ae0e/cf7946d2c6214cf3855afcff54e6da8f.mp4.m3u8?i=3840x2072_2581&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="10523867",Трубы прорвало (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1537690",Трубы прорвало (2026)
 https://river-4-473.rtbcdn.ru/hls-vod/aJ_0P8ettqp461DifSdkjg/1798914026/3586/0x5000c500faded43d/6473d3e06d614ba486eca229ae2aadbf.mp4.m3u8?i=848x458_1222&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1530510",Мексика-86 (2026)
@@ -630,7 +633,7 @@ https://river-4-425.rtbcdn.ru/hls-vod/d7YJLCZcEuStTMESXU_xPw/1798914037/3482/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1352384",Река крови (2026)
 https://river-4-453.rtbcdn.ru/hls-vod/s5ws2dPuMpKrnIlPNGCRnQ/1798914039/3548/0x5000c500fac8e374/76d46a0063ac4a63a0988344b45b6a96.mp4.m3u8?i=1920x1080_3423&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="5926041",СОУЛМ8ЙТ (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1307118",СОУЛМ8ЙТ (2026)
 https://river-4-451.rtbcdn.ru/hls-vod/MSOuhfQBW_25dWHHR9yxhg/1798914085/2201/0x5000c5007446d3dc/2b70fc0c91e1487fbc38afdcab38b686.mp4.m3u8?i=1920x800_1773
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1251900",Святилище (2026)
@@ -639,13 +642,13 @@ https://river-4-439.rtbcdn.ru/hls-vod/WEGkULaSipAOzZaRVwFJjw/1798914042/3476/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1630409",Коллектор (2026)
 https://river-4-473.rtbcdn.ru/hls-vod/0Q6T4I0GZnQvNOVPyfimQQ/1798914046/3342/0x5000c500e9ed6502/ee2be6deec044e8ca79d51a16cc296a5.mp4.m3u8?i=1920x1080_4352&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="13430156",Токсичная история любви (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1723460",Токсичная история любви (2026)
 https://river-4-475.rtbcdn.ru/hls-vod/Djm1NJMriLC7stYKC0VPAg/1798914048/2462/0x5000c500e882d0bf/7d3550a06d954d01bc0d7f0b91cff2d9.mp4.m3u8?i=1920x1080_3797&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1481343",Пасть дьявола (2026)
 https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/2cGiasHPRYgGTkb4bjEA0Q/1798914048/3490/0x5000c500fade7020/f0f48a7e33194d58b26776c268945d89.mp4.m3u8?i=1920x800_1788&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="6065232",Агентура (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1268127",Агентура (2026)
 https://river-4-424.rtbcdn.ru/hls-vod/CpB-nsECdYxMykQzAPDApA/1798914050/3554/0x5000c500e9ed16f7/c966db0bbfa7453ebba0faaa9405157f.mp4.m3u8?i=1920x1080_4361&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1654715",Видения Хлои Кейн (2026)
@@ -684,13 +687,13 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/YBwEiFnBXZ8-RwUCthNslA/1798914071
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1228710",Мандалорец и Грогу (2026)
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/XX7h2c9-cpvt339dGRfLqw/1798914068/3560/0x5000c500fadf8368/789a582545cd4e75966e8562d7573907.mp4.m3u8?i=3840x2160_5228&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="13458266",Шампанское (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="36054",Шампанское (2026)
 https://river-4-475.rtbcdn.ru/hls-vod/EtBpDccR8ww0fomLO6QIKA/1798914069/3582/0x5000c500fad7d098/0f515df7689e4e24927aaa8f5404f27d.mp4.m3u8?i=848x352_452&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1318621",Наследники: Злодейская Страна Чудес (2026)
 https://river-3-344.rtbcdn.ru/hls-vod/aAxhFPmnuI8WJNXhhR8Yhw/1798914072/3594/0x5000c500fa775a11/1284249e1dbd4befa1094a9ee9dc2515.mp4.m3u8?i=1920x1080_5718&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="6745041",Граница 2 (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1213898",Граница 2 (2026)
 https://river-4-478.rtbcdn.ru/hls-vod/0Lg1H5cOcslRJuvlyDHpOQ/1798914073/3490/0x5000c500fa77812b/5aa36f27c1a44adba59cb1141f5f3255.mp4.m3u8?i=1920x1080_1719&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1227241",Сокровище нашего дома (2026)
@@ -717,7 +720,7 @@ https://river-4-473.rtbcdn.ru/hls-vod/JzhC-akfy9hjk1Oi2xpJlw/1798914085/2333/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1057265",Педди (2026)
 https://river-4-422.rtbcdn.ru/hls-vod/VIILV81kyWJ3Rlxh4UpD0Q/1798914087/3582/0x5000c500fad7a180/a631cebf78f64bb5b684e0e0f7c08b7d.mp4.m3u8?i=1920x1080_4637&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="10435165",Дорогие родители (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="84621",Дорогие родители (2026)
 https://river-4-451.rtbcdn.ru/hls-vod/8hFIED5zVZxhWaX9ne5tWw/1798914088/2604/0x5000039ce8639341/2983b38393bf4916897718487aced68d.mp4.m3u8?i=848x352_561&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="696393",Зараза (2026)
@@ -894,7 +897,7 @@ https://river-4-427.rtbcdn.ru/hls-vod/Cy6wKTlx1GKaKjbZWD3Lmw/1798914151/3258/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1226863",Супер Марио: Галактическое кино (2026)
 https://river-4-455.rtbcdn.ru/hls-vod/77z4VObamAmMD-gr2G6IoQ/1798914152/3340/0x5000c500e986ecb4/736a17655f874d44b72b57c859bcd35e.mp4.m3u8?i=1920x800_4052&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="5029203",Легенда об Аанге: Последний маг воздуха (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="980431",Легенда об Аанге: Последний маг воздуха (2026)
 https://river-3-349.rtbcdn.ru/hls-vod/mMgxal7JXmVsfOBxed_lKA/1798914152/3310/0x5000c500e9ebbb12/eb640ef6095d4975902cb14b1ee059d6.mp4.m3u8?i=1920x1080_2128&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1418657",Йети (2026)
@@ -906,7 +909,7 @@ https://river-3-344.rtbcdn.ru/hls-vod/3RUZkCGbKc1zqRTdC-3qEQ/1798914155/3274/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1440049",Дошкольное образование (2026)
 https://river-4-439.rtbcdn.ru/hls-vod/UfhTxI-PD40iDWjGwdpIoA/1798914154/2652/0x5000039ce86983e1/62cb678fe35f4a128f0c1387ab2eddfc.mp4.m3u8?i=848x352_559&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="1382256",Проект Конец света (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="687163",Проект Конец света (2026)
 https://river-4-479.rtbcdn.ru/hls-vod/nyGv6tDbhizVR7gqHA--Eg/1798914156/2656/0x5000039ce83bb7d1/52e1e511b5ad48bf9eaf9daffb4924a1.mp4.m3u8?i=1920x1040_4200&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1662432",Мир Гарри Поттера: Мастерство стоящее за магией (2026)
@@ -918,7 +921,7 @@ https://river-4-419.rtbcdn.ru/hls-vod/4KrKDqJL_xqXBgyUZgoVCw/1798914158/1802/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1159831",Невеста (2026)
 https://river-4-425.rtbcdn.ru/hls-vod/mBjGVqeq02zjvE-sTeJdaQ/1798914158/2562/0x5000039ce8705901/d96efc62c6e34c498b9a1060df89a504.mp4.m3u8?i=1920x1080_1433&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="11534518",Звёзды между нами (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1608619",Звёзды между нами (2026)
 https://river-4-425.rtbcdn.ru/hls-vod/1haD8l4aVW7aZ_vEUCbisw/1798914159/1889/0x5000c500e4d52a59/d50e8eefb30d493894aea82a1799e5a3.mp4.m3u8?i=1920x1080_2804&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1628524",Корона для короля (2026)
@@ -945,7 +948,7 @@ https://river-4-424.rtbcdn.ru/hls-vod/prREq3UDE9r39bub5P4peg/1798914167/2562/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1635276",Ешь молись лай (2026)
 https://river-4-427.rtbcdn.ru/hls-vod/n2TngMTNDvMFd2CPnFC6vg/1798914168/2516/0x5000039ce8383181/4072e6bd298c41608b635915b177ab5e.mp4.m3u8?i=1920x1080_3219&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="11857507",Все за одного (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1561758",Все за одного (2026)
 https://river-4-455.rtbcdn.ru/hls-vod/OiW7pg6t9q2BbipN3y-xCQ/1798914169/3340/0x5000c500e9cf2d3a/faa75414bb6a4006b145d77928f75e2b.mp4.m3u8?i=1920x1080_3501&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="999136",Не входить (2026)
@@ -975,7 +978,7 @@ https://river-4-437.rtbcdn.ru/hls-vod/Al5D4Lby-SosfxDt5W-7tg/1798914175/2504/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1159559",Крик 7 (2026)
 https://river-6-606.rtbcdn.ru/hls-vod/--0PX8pEcsZMYi6q4FCvlg/1798914178/3380/0x5000c500fa6e42dd/6bffcd9cecff4b53b1cd527ce1df4f8f.mp4.m3u8?i=1920x1080_1600&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино" kp-id="5461947",Острые козырьки: Бессмертный человек (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="875828",Острые козырьки: Бессмертный человек (2026)
 https://river-6-601.rtbcdn.ru/hls-vod/x3jFGVeBvWOUPbnEaY7Gqg/1798914180/2181/0x5000c500e69274e5/08722fe0fd994498ba3546a2ee7c6797.mp4.m3u8?i=1920x1080_2045&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1422562",Момент (2026)
@@ -1062,13 +1065,13 @@ https://river-3-345.rtbcdn.ru/hls-vod/_YQrXNaZL6ESqWK6T2pBEg/1798913117/3486/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="442249",Судная ночь Начало (2018)
 https://river-3-345.rtbcdn.ru/hls-vod/7-d2efoJpMdof3XQVC2A-g/1798913118/3402/0x5000c500fa6e8d71/b539a5d872d540109b5b7178601c9976.mp4.m3u8?i=3840x2160_6550&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="6582",Звёздный путь 3: В поисках Спока (1984)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="157",Звёздный путь 3: В поисках Спока (1984)
 https://river-4-477.rtbcdn.ru/hls-vod/fwN2_NCxcWkk0LOlq__W-A/1798913122/2656/0x5000039ce87058cd/25a1387ad56744f7aa7a1d2aa10b67f2.mp4.m3u8?i=3840x2160_13820&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="172",Звёздный путь 5: Последний рубеж (1989)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/Dcaa-mB8vE-pH8Q74X4gpA/1798913124/2654/0x5000039ce82b87ed/2c03cc83fc2f4c089a8b4bc65e64b8b6.mp4.m3u8?i=3840x2160_8053&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="6460",Звёздный путь 6: Неоткрытая страна (1991)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="174",Звёздный путь 6: Неоткрытая страна (1991)
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/Mk16JbGLtlXsy0BbdNFxMg/1798913124/2235/0x5000c500e8151506/5f622b88e0d744f4a5bf258c78ac3e62.mp4.m3u8?i=3840x2160_6967&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="193",Звёздный путь 7: Поколения (1994)
@@ -1080,7 +1083,7 @@ https://river-3-317.rtbcdn.ru/hls-vod/IKNuughO1IFSITKWuD1JPg/1798913128/3492/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="200",Звёздный путь 9: Восстание (1998)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/zaHq1itAM_KqH1XOKtxo2g/1798913127/3350/0x5000c500e9ea3d72/015eb1dff17c43baa0029ca8ea016ac4.mp4.m3u8?i=3840x2160_7891&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="334",Доктор Стрейнджлав или Как я перестал бояться и полюбил бомбу (1964)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="935",Доктор Стрейнджлав или Как я перестал бояться и полюбил бомбу (1964)
 https://river-4-480.rtbcdn.ru/hls-vod/Bz09LxQlOGojBiVQny4leQ/1798913127/3546/0x5000c500fad8904a/afa302c6ea2d4e8da5d9e812211f224f.mp4.m3u8?i=3840x2160_28624&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="329",Парк юрского периода (1993)
@@ -1089,7 +1092,7 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/Yh0DXXBDHvDxSSqU6m2pOg/1798913129
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="330",Парк юрского периода 2: Затерянный мир (1997)
 https://river-6-601.rtbcdn.ru/hls-vod/QZ_eNe_jOyUPGkSAFFvC4Q/1798913130/2458/0x5000c500e8828c19/ee51aa6ef4a54db786e13212a0c1f0c6.mp4.m3u8?i=3840x2080_9519&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="924311",Мир юрского периода 2 (2018)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="351286",Мир юрского периода 2 (2018)
 https://river-3-317.rtbcdn.ru/hls-vod/PT0fyDYUdmAiKGHTiKPmSw/1798913129/2175/0x5000c500e751112b/f916be53c6bc4522b532bc6b2f1420ea.mp4.m3u8?i=3840x2160_4341&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1559982",Не жалей сахара (2026)
@@ -1154,9 +1157,6 @@ https://river-3-343.rtbcdn.ru/hls-vod/F73g6g7tw-tnhxYQsVXTqw/1798913150/2666/0x5
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="581726",Бесконечность (2021)
 https://river-3-351.rtbcdn.ru/hls-vod/qEgdtHpawjRnRwcA7DfxnQ/1798913151/3258/0x5000c500c7dc3273/2e58457d4e4b43239896c2bd7a837b38.mp4.m3u8?i=3840x1608_5858&streams=v1a1
-
-#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1506401",Мальчик (2026)
-https://river-4-453.rtbcdn.ru/hls-vod/vaBv2QIR649c7wGHisLNCg/1798913151/3270/0x5000c500e42a8d59/e02a9424877245bd8d02559c1f26e637.mp4.m3u8?i=3840x2160_5900&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="916605",Адская машина (2022)
 https://river-3-3122.rtbcdn.ru/hls-vod/nhHx5_fGf2vcy312-KIgaQ/1798913158/3258/0x5000c500dca9ed4c/c7f32656478045d1aafe1ef46e4486e6.mp4.m3u8?i=3840x1608_9048&streams=v1a1
@@ -1269,7 +1269,7 @@ https://river-4-472.rtbcdn.ru/hls-vod/v3lYSxMVowzw2V3N2bQV_Q/1798913207/2199/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="8697",Кто я? (1998)
 https://salam-smf-crel-d133.rtbcdn.ru/dive/river-3-378.rtbcdn.ru/Pi7LRHbccTDhOkLXWkKLbg/hls-vod/uuZRZIYmQ1OMYet2OCMveQ/1798913208/3596/0x5000c500fa77809b/0f6ce10b8b8341be91430eefbec8f623.mp4.m3u8?i=3840x1600_22536&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="262909",Компромат (2019)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="327331",Компромат (2019)
 https://river-4-427.rtbcdn.ru/hls-vod/0VQKk78GeVxxQh5e7JbhAw/1798913209/3582/0x5000c500faed3588/ab155a8809144c4b959b665919085ceb.mp4.m3u8?i=3840x1608_15711&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="980431",Аватар Аанг: Последний маг воздуха (2026)
@@ -1305,7 +1305,7 @@ https://river-3-349.rtbcdn.ru/hls-vod/NKmXPPWZ3A4iKtHB-8VMWg/1798913219/3554/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="619297",Малышка (2021)
 https://river-4-479.rtbcdn.ru/hls-vod/4kTFNpgjiXJO3vqQ5judpg/1798913220/3588/0x5000c500fada2295/f84a5e03f3fc4aa9961ffa73ce1a2bc0.mp4.m3u8?i=3840x2160_12614&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="4550508",Времени в обрез (2024)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="827931",Времени в обрез (2024)
 https://river-4-428.rtbcdn.ru/hls-vod/zovQ-AXFFoT-o8Fp2ihl4w/1798913221/2576/0x5000039ce839a3c5/7495189a01924b19bd7596316e0427ce.mp4.m3u8?i=2560x1280_2881&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1571955",Курс на столкновение (2026)
@@ -1332,7 +1332,7 @@ https://river-6-601.rtbcdn.ru/hls-vod/1wHiO0vXd7sVPAAqsUSE5g/1798913230/2580/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1302904",Практическая магия 2 (2026)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/OQ4OF-tkTHEIv2Oy04LyKg/1798913230/3322/0x5000c500e9cfaffc/4fb0cb7d15f9491aaabc7298622f4a2f.mp4.m3u8?i=3840x1600_5797&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="6601550",Matchbox Фильм (2026)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1148365",Matchbox Фильм (2026)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/ef8rKc6aPAySC2fIWNCcuA/1798913231/3352/0x5000c500e9ebd2b5/4725fe5367254f39a068718fc669e3ca.mp4.m3u8?i=3840x2160_4525&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1514026",Приятель (2026)
@@ -1377,7 +1377,7 @@ https://river-3-342.rtbcdn.ru/hls-vod/QUKGLXtm-kQGz8u5eghLQg/1798913240/3594/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1291595",Астрал 6: Они уже здесь (2026)
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/R_LMK6EDj4OODZgwbRNdeA/1798913243/1897/0x5000c500e53961f2/c688686a04404cdab0d5d5cbef84f5b0.mp4.m3u8?i=3840x1600_2769&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="13101960",Будем реалистами (2026)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1353926",Будем реалистами (2026)
 https://river-4-479.rtbcdn.ru/hls-vod/QHYe66x9vR-knZO-Scke8A/1798913243/2476/0x5000c500e8838463/247ce08056674c3794018e88d52077c5.mp4.m3u8?i=3840x1608_5928&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1514863",Лучшие из лучших (2026)
@@ -1407,7 +1407,7 @@ https://river-3-352.rtbcdn.ru/hls-vod/-5KnqtkoyrjcAYfO3mKnUw/1798913252/2588/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="253",Живи и дай умереть (1973)
 https://river-4-483.rtbcdn.ru/hls-vod/8QYi5cIbCiJyQBY90S36KA/1798913252/3346/0x5000c500e9ce2810/88ff26b37a674f60b90c8974b7f3b2bf.mp4.m3u8?i=3840x2160_15739&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="5674",Человек с золотым пистолетом (1974)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="682",Человек с золотым пистолетом (1974)
 https://river-4-477.rtbcdn.ru/hls-vod/ibU-E5PiQe5E0FybKR5RCw/1798913253/2680/0x5000039ce83b9d0d/69c1848737f245bc91164ee56a67b47f.mp4.m3u8?i=3840x2160_14899&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="691",Шпион который меня любил (1977)
@@ -1518,7 +1518,7 @@ https://river-3-347.rtbcdn.ru/hls-vod/iiZ1VJCgN3jT9WyqMR4LOA/1798913288/3308/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="100402",Первый мститель: Другая война (2014)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/E4YicUkmhlFt0jhz-DAvJA/1798913290/3478/0x5000c500faed75b4/030c10e122274e6cb051f8d033401e26.mp4.m3u8?i=3840x2160_5224&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="822708",Первый мститель: Противостояние (2016)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="271110",Первый мститель: Противостояние (2016)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/3LZ2hAqz5aK-yV7P3wyNpA/1798913292/2217/0x5000c500e74e839f/31698bd1a1f945239fecb91177628132.mp4.m3u8?i=3840x2160_21431&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="24428",Мстители (2012)
@@ -1536,7 +1536,7 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/8Bk5VxEeGKBDJqvUP_cP-w/1798913296
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="76338",Тор 2: Царство тьмы (2013)
 https://river-3-347.rtbcdn.ru/hls-vod/F0bjvvyFLhFTZo6OL516ig/1798913297/2456/0x5000c500e8833193/1046f51da1ce4919bf2a4a516be7c177.mp4.m3u8?i=3840x2160_4680&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="822709",Тор: Рагнарёк (2017)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="284053",Тор: Рагнарёк (2017)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/We39N_6RRIkWI2M5Ut1lgw/1798913298/2199/0x5000c500e74e8332/efeed181843d426baa173ea871e2a0ca.mp4.m3u8?i=3840x2160_8109&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="616037",Тор: Любовь и гром (2022)
@@ -1620,7 +1620,7 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/JCfK60BBLmcoNOzG0uT6Ug/1798913323
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="49026",Темный рыцарь: Возрождение легенды (2012)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/Uyyt40O_PuRsIUI3M-Zdaw/1798913323/3584/0x5000c500faed498f/a48258c55b1c46a6bb9312cbbc54858a.mp4.m3u8?i=3840x2160_8427&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="4374",Пираты Карибского моря: Проклятие Черной жемчужины (2003)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="22",Пираты Карибского моря: Проклятие Черной жемчужины (2003)
 https://salam-smf-crc-d132.rtbcdn.ru/dive/river-3-355.rtbcdn.ru/Z4m73Eb8knBlPo3-AEOmcg/hls-vod/OoRYpXwa-d91pW2UbFcTHQ/1798913327/3510/0x5000c500fa9148c4/ccdfabd888f9413c93a2ead9a9b5c1bb.mp4.m3u8?i=3840x2160_4710&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="58",Пираты Карибского моря: Сундук мертвеца (2006)
@@ -1680,10 +1680,10 @@ https://salam-smf-crc-d132.rtbcdn.ru/dive/river-3-355.rtbcdn.ru/Gr4VmBw8g9AUK7hj
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="196",Назад в будущее 3 (1990)
 https://salam-smf-crel-d133.rtbcdn.ru/dive/river-3-344.rtbcdn.ru/FLofhFndqkaKa9aK8IwWCQ/hls-vod/X4DVVw0Cy0IlFawn1Oqyqw/1798913343/2556/0x5000039ce8383851/c01a72cda3b1412aaca77626788d7b04.mp4.m3u8?i=3840x2160_9332&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="430",Шрэк (2001)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="808",Шрэк (2001)
 https://salam-smf-crel-d133.rtbcdn.ru/dive/river-3-3120.rtbcdn.ru/EndtNKPwT1xh5L4_PL9qyA/hls-vod/hFi4gTRG8_iA8yOTX_VhAA/1798913343/2872/0x5000c500e883558e/6b736cf8b9144230983107d6b10c29f3.mp4.m3u8?i=3840x2160_7328&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="5273",Шрэк 2 (2004)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="809",Шрэк 2 (2004)
 https://salam-smf-crel-d133.rtbcdn.ru/dive/river-3-3122.rtbcdn.ru/XL_zzmnxAEVBOyiuszynHw/hls-vod/2_Z_8Ydt3g9CNdEOlMLzcQ/1798913343/3266/0x5000c500e9ce28db/a09a5f343f3e4fc8ac888eecf955c895.mp4.m3u8?i=3840x2064_6972&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="810",Шрэк Третий (2007)
@@ -1695,7 +1695,7 @@ https://salam-smf-crc-d132.rtbcdn.ru/dive/river-3-343.rtbcdn.ru/wTVbotxc_Uw8Q_B5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1011477",Каратэ-пацан: Легенды (2025)
 https://salam-smf-crc-d132.rtbcdn.ru/dive/river-3-329.rtbcdn.ru/v-8OJ4hfU7YQrHFb3Ci9Gg/hls-vod/a9Bz-ULpj8eSfM55gwjhNg/1798913349/2722/0x5000039ce869835d/c80d34d5addf46f79932a3ee10b3a0ac.mp4.m3u8?i=3840x2072_9189&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="666",Форсаж (2001)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="9799",Форсаж (2001)
 https://salam-smf-mira-d160.rtbcdn.ru/dive/river-3-3121.rtbcdn.ru/BQ0bBenfcCiHGFef10F1Gw/hls-vod/80Ja4Qq1MCusJc9Oag2YzQ/1798913351/2690/0x5000039ce863a709/c36e6c5e5925493d8427cd67a6518739.mp4.m3u8?i=3840x2160_7086&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="584",Двойной форсаж (2003)
@@ -1740,7 +1740,7 @@ https://river-4-439.rtbcdn.ru/hls-vod/ho3pZdDnOWBIGvUVl_hycw/1798913365/2578/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="10131",Кошмар на улице Вязов 4: Повелитель снов (1988)
 https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/lCTgEJV8kk-lmsiOY6mfcg/1798913365/3546/0x5000c500fad90297/6285e32c81b64c859b5a81f8f0fab86f.mp4.m3u8?i=3840x2080_14190&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="17283",Кошмар на улице Вязов 6: Фредди мёртв (1991)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="11284",Кошмар на улице Вязов 6: Фредди мёртв (1991)
 https://river-6-606.rtbcdn.ru/hls-vod/WGL_spM4FH6wQ8uEaRgVTQ/1798913367/2191/0x5000c500e67dcdeb/ae0f78ee95e84d698f2ce095122a2dce.mp4.m3u8?i=3840x2080_11710&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1493859",Пицца Фильм (2026)
@@ -1788,7 +1788,7 @@ https://river-4-427.rtbcdn.ru/hls-vod/T39Icu61NiCWFgR1xn9bMA/1798913381/2215/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1081003",Супергёрл (2026)
 https://river-3-349.rtbcdn.ru/hls-vod/9AmvsvenUTtq8c7HjfuJTA/1798913381/2183/0x5000c500e75022fb/efdd8995f9ef4e5188ecedcaa8875fb0.mp4.m3u8?i=3840x1600_17945&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="6943935",Мелодия их мечты (2025)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1371185",Мелодия их мечты (2025)
 https://river-4-473.rtbcdn.ru/hls-vod/CDOBTYCiJYgLuDl0JfXUxQ/1798913382/3476/0x5000c500faed1762/b1235dd2376949d5bce5a33bac6af70e.mp4.m3u8?i=3840x2072_6036&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="949838",72 часа (2026)
@@ -1881,7 +1881,7 @@ https://salam-smf-crel-d133.rtbcdn.ru/dive/river-3-3119.rtbcdn.ru/VqDiLbQ7Cy5Wq1
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1380291",Джек Райан: Призрачная война (2026)
 https://river-3-353.rtbcdn.ru/hls-vod/PIENOyT1TvN2ZxW-pR-fHA/1798913430/2700/0x5000039ce869aca1/61028907958e476183eff5fb08007920.mp4.m3u8?i=3840x1600_3952&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="1254394",Ветераны зарубежных войн (2019)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="624779",Ветераны зарубежных войн (2019)
 https://river-4-423.rtbcdn.ru/hls-vod/iFabTAgpPDZTVHCRN8s5XA/1798913432/2616/0x5000039ce8403889/5fc4ce92ed4e49b5bf5fa100e84cc3f4.mp4.m3u8?i=3840x2160_24830&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="577922",Довод (2020)
@@ -1902,7 +1902,7 @@ https://river-4-478.rtbcdn.ru/hls-vod/vUtb62BV3we_KvfN02WRjg/1798913439/1895/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="374720",Дюнкерк (2017)
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/F3r4J4FIjAJoxbFRf7yflA/1798913441/3558/0x5000c500fada281c/004456c2ba5348408ab868f50b3829e6.mp4.m3u8?i=3840x2160_13111&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="37633",Актёры (2000)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="48328",Актёры (2000)
 https://river-4-422.rtbcdn.ru/hls-vod/nEr8VFH07D5PFG6XilUqig/1798913441/2516/0x5000039ce832fc9d/c28e872a0f28431eb2e900b07e7a2c7d.mp4.m3u8?i=3840x2160_7711&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1620551",Почувствуй мой голос (2026)
@@ -1962,7 +1962,7 @@ https://river-4-416.rtbcdn.ru/hls-vod/ILhCDA3LD0h0ysgGewxMgw/1798913470/2642/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1142921",Именем твоей любви (2025)
 https://river-4-479.rtbcdn.ru/hls-vod/VES-t0QuPYakkRFvAL7L6A/1798913470/2217/0x5000c500e74e82c1/1b39b9020f0b4e8ea3936049fefb4384.mp4.m3u8?i=3840x2160_5912&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="8808783",Хоровое общество (2025)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1262815",Хоровое общество (2025)
 https://river-4-419.rtbcdn.ru/hls-vod/1HFeyQapA9i3CjpN7CoXGA/1798913472/2474/0x5000c500e88352ed/dc9f50ded0a646e2876cb237481f5250.mp4.m3u8?i=3840x1920_3621&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1100795",Последнее дело Мистера Монка (2023)
@@ -1974,7 +1974,7 @@ https://river-4-440.rtbcdn.ru/hls-vod/QL7tjPr9-IsKaGPqRxYV5Q/1798913472/3384/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1059811",Флора и сын (2023)
 https://river-4-441.rtbcdn.ru/hls-vod/08e4CSL8MCpMgJDGUjEcug/1798913474/2700/0x5000039ce86942bd/d1ac2576f8f0474296204b36760e92a7.mp4.m3u8?i=3840x1600_4951&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="4909468",Сознание (2023)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1067820",Сознание (2023)
 https://river-4-454.rtbcdn.ru/hls-vod/bqNEo_FrVlzUFcF6RZL5SQ/1798913476/2560/0x5000039ce83a2415/8178fc958fcd48b0b5dbb3bdbd05686b.mp4.m3u8?i=3840x1600_3580&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1058662",В коже моей матери (2023)
@@ -2034,7 +2034,7 @@ https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/-8H8-cQQ2jyrbnNfFzf1gQ/1798913495
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="8649",Воскрешая мертвецов (1999)
 https://river-4-477.rtbcdn.ru/hls-vod/RKSyklZeGmWNgVup9fzsEA/1798913496/3586/0x5000c500fad6b225/577fe8e6f3cd4cb4898d9b3ee2298c55.mp4.m3u8?i=3840x2160_6206&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="3664",От колыбели до могилы (2003)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="10623",От колыбели до могилы (2003)
 https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/s0n-4evIGaczIxXnhbhtRQ/1798913497/2688/0x5000039ce86bfc65/7a3a2e16cc2942cc8fc5cd079fc4e76a.mp4.m3u8?i=2560x1440_6751&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="804095",Фабельманы (2022)
@@ -2058,7 +2058,7 @@ https://river-ntv-ihome-d486.rtbcdn.ru/hls-vod/-pCEj8GKDAG25CJLHk-4bw/1798913502
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1094836",Безудержные (2025)
 https://river-4-483.rtbcdn.ru/hls-vod/TEOeuZ36HAorDtkpQe8dGA/1798913503/2568/0x5000039ce8698339/4c14646ccceb4ac1b8e5ee8fc1e9f4c3.mp4.m3u8?i=3840x1632_3438&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="1348367",Лило и Стич (2025)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="552524",Лило и Стич (2025)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/WkYUtye2vt3aLhQI3QcpNA/1798913503/3484/0x5000c500faecd390/70ec32f26ab84ef5920dca796a093d58.mp4.m3u8?i=3840x1608_5686&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="986056",Громовержцы (2025)
@@ -2067,7 +2067,7 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/Rl79ppurOiJcBADxgo-N9g/1798913505
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1087192",Как приручить дракона (2025)
 https://salam-smf-crc-d132.rtbcdn.ru/dive/river-3-345.rtbcdn.ru/gCgenNdjVbkjG5Lqk_tbww/hls-vod/DTQnfnKgOxcipTRmXA4Qbw/1798913506/3558/0x5000c500fa77f68b/56f720024f2641a6a0e3fea40a8157fd.mp4.m3u8?i=3840x1600_8296&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="5248396",М3ГАН 2_0 (2025)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1071585",М3ГАН 2_0 (2025)
 https://river-3-3124.rtbcdn.ru/hls-vod/1wnkKk4cpONzttqBAzuxpA/1798913507/2450/0x5000c500e8832870/c0e7376b33ab498da37400174a53fd74.mp4.m3u8?i=3840x1600_8204&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1195518",Нечестивая троица (2024)
@@ -2256,7 +2256,7 @@ https://river-4-411.rtbcdn.ru/hls-vod/JJ-425d8vhHhF7rTOzcS5w/1798913574/2574/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="4105",Чёрный дождь (1989)
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/RThxiijgrPso0q9gW4fMgw/1798913574/3548/0x5000c500e9ecff40/0c7849bd410140189dee06fbfad37981.mp4.m3u8?i=2560x1440_4020&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="13328",Солдат (1998)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="9425",Солдат (1998)
 https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/PmrRgCo7sOqcObY_XzC2Kg/1798913575/2514/0x5000039ce868e9bd/09f9fdfd2ee44048913631ac31267736.mp4.m3u8?i=3840x2160_6422&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="2614",Внутреннее пространство (1987)
@@ -2268,7 +2268,7 @@ https://river-ntv-ihome-d487.rtbcdn.ru/hls-vod/WTJ7AmMPjc8uNW0wFjYWbw/1798913577
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="9340",Балбесы (1985)
 https://river-4-472.rtbcdn.ru/hls-vod/sNZuBXMqTB31ifylwwq66g/1798913579/3306/0x5000c5007447608d/671cdf896c244ad1924eb9aba1c6c1bf.mp4.m3u8?i=3840x2160_7535&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="9530",187 (1997)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="6072",187 (1997)
 https://river-4-453.rtbcdn.ru/hls-vod/ss_2oAav4aRQY42S35kC2A/1798913579/2620/0x5000039ce8625b4d/08b96247f5b045db92be60eefd48b064.mp4.m3u8?i=3840x2160_7623&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="790",Туман (1980)
@@ -2298,7 +2298,7 @@ https://river-4-411.rtbcdn.ru/hls-vod/fQUyjaRV6cCNYSdW2c8X_Q/1798913591/2235/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1362315",Рука качающая колыбель (2025)
 https://river-4-438.rtbcdn.ru/hls-vod/8MMdHLbMCFel_TNpGvuLoA/1798913593/2199/0x5000c500e7521a85/220a981c45b24a82bd2ad430d9f4a956.mp4.m3u8?i=3840x2160_8093&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="1161055",Возможно это навсегда (2019)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="513576",Возможно это навсегда (2019)
 https://river-4-444.rtbcdn.ru/hls-vod/2mjA_e2446gHOYdxdQsxKA/1798913593/2474/0x5000c500e883ebe1/6f38dbd6d6e44a7d97d2fd30487f9bf4.mp4.m3u8?i=3840x2160_6113&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1197137",Чёрный телефон 2 (2025)
@@ -2322,7 +2322,7 @@ https://river-6-603.rtbcdn.ru/hls-vod/4eEie0jXdfV1hweX-BJsqw/1798913598/2636/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="701387",Бугония (2025)
 https://river-4-418.rtbcdn.ru/hls-vod/Vu6P5q06DrXf36F-ah4t1A/1798913598/3256/0x5000c500e9ebfadb/651d64206757400f91f9db947df4df48.mp4.m3u8?i=3840x2160_26433&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="10368413",Мой тайный Санта (2025)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1441563",Мой тайный Санта (2025)
 https://river-4-438.rtbcdn.ru/hls-vod/nRPj6LblqXWtWmNgPEF58A/1798913601/2088/0x5000c500f1e58e4e/f86e66bfa94240feae7b0579101ea8a8.mp4.m3u8?i=3840x2160_7174&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1401778",Турбулентность (2025)
@@ -2346,7 +2346,7 @@ https://river-3-343.rtbcdn.ru/hls-vod/UXZfnVgVYbXdy6LuAUV3SQ/1798913605/3300/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1340076",Безымянная романтическая история о вторжении в дом (2025)
 https://river-4-424.rtbcdn.ru/hls-vod/X0yVUyWo6Ss8lPPpzJv6nA/1798913605/2520/0x5000039ce8694e05/e5cde18d9cd8465787adc22712cc84d3.mp4.m3u8?i=3840x1600_8082&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="10849381",Голландец (2025)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1180417",Голландец (2025)
 https://river-4-453.rtbcdn.ru/hls-vod/p4VgNU_hVy93g4u5ss-Kkg/1798913607/2646/0x5000039ce83bf1b1/683a22ddc13341cb821822072e7c9896.mp4.m3u8?i=3840x1600_7146&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1433842",Цели в отношениях (2025)
@@ -2370,7 +2370,7 @@ https://river-3-3110.rtbcdn.ru/hls-vod/cJ5312hQnjIGksgPI3kL0w/1798913610/2165/0x
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1088434",Адское пламя (2025)
 https://river-4-416.rtbcdn.ru/hls-vod/kJsstjk9WOBPM2lI5d-I1A/1798913611/2606/0x5000039ce868eaf9/e4660125a6ad4647822e7b3a6b2f463f.mp4.m3u8?i=3840x1920_13920&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="5453060",Казнить нельзя помиловать (2026)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1236153",Казнить нельзя помиловать (2026)
 https://salam-smf-crc-d132.rtbcdn.ru/dive/river-3-360.rtbcdn.ru/rEFsu-KCMns4Ubfo2qwtCA/hls-vod/EIP7XYOg6duhpGyJAGJl3Q/1798913611/2566/0x5000039ce833b281/9f8f7213abba418aa93782fd56d5b91e.mp4.m3u8?i=3840x1744_8745&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1439713",Наш мистер Шанкара Вара Прасад (2026)
@@ -2454,7 +2454,7 @@ https://river-4-484.rtbcdn.ru/hls-vod/ShxEnPkxu0vLV7mZYBj_ug/1798913641/2704/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1228246",Пять ночей с Фредди 2 (2025)
 https://river-3-345.rtbcdn.ru/hls-vod/x4cddd1y5JtbS43cvU996w/1798913642/1786/0x5000c500db164546/1430ca074bcd4a739889f2c24570524b.mp4.m3u8?i=3840x2160_4062&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="7026399",Мерв (2025)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1255775",Мерв (2025)
 https://river-4-411.rtbcdn.ru/hls-vod/ZTX19istVXyTgF1oOfpfUQ/1798913645/3300/0x5000c500e9d03968/8c5aadf8f09547b6b41a1b089145fe91.mp4.m3u8?i=3840x1744_3933&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1306845",Дерзкий (2025)
@@ -2463,7 +2463,7 @@ https://river-4-416.rtbcdn.ru/hls-vod/AjviafaruUhdkblF1GA1tg/1798913646/2213/0x5
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1069905",Джей Келли (2025)
 https://river-4-403.rtbcdn.ru/hls-vod/XYYIRRbe2fh-QjXDh-gp_Q/1798913647/2472/0x5000c500e882f033/89081d118b344d83925edbb39d7aadc3.mp4.m3u8?i=3840x2160_10851&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Films_4k" kp-id="7581655",Рождество с бывшим (2025)
+#EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1401318",Рождество с бывшим (2025)
 https://river-3-349.rtbcdn.ru/hls-vod/n_Dgt4nmxsNMkjawg9EUYw/1798913648/2700/0x5000039ce86981ed/302db4c7ba014be18df857f0698f546e.mp4.m3u8?i=3840x2160_7890&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="1238379",Как можно лучше (2025)
@@ -2532,7 +2532,7 @@ https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/KIAoPqXJc5PUjdW6m1ztPA/1798913669
 #EXTINF:-1 group-title="Movie: Films_4k" tmdb-id="2019",Трудная мишень (1993)
 https://river-ntv-ihome-d485.rtbcdn.ru/hls-vod/x5hmZKawXbySCQj8CnZobA/1798913669/2696/0x5000039ce83bb73d/b7d3fb062a4444fbb809e0557f7e79b0.mp4.m3u8?i=3840x2160_12572&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="678552",007: СПЕКТР (2015)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="206647",007: СПЕКТР (2015)
 https://s3.mvzd.ru/content/sp/ec/Spectre_2015_x264_BDRip_1080p_ExKinoRay_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="11674",101 далматинец (1996)
@@ -2553,7 +2553,7 @@ https://s5.mvzd.ru/content/fx/wx/Trista_spartantsev_1962_DivX_DVDRip_Kinozal_TV_
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="964980",Air: Большой прыжок (2023)
 https://s5.mvzd.ru/content/c1/ze/AIR_2023_BDRip_1080p_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="25404",Азбука футбола (1995)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="26441",Азбука футбола (1995)
 https://s2.mvzd.ru/content/az/bu/azbuka_-_Trim_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="42668",Александр Великий (1956)
@@ -2565,7 +2565,7 @@ https://s1.mvzd.ru/content/ni/gh/Nightmare_Alley_2021_WEB-DL_IVI_1080p-SOFCJ_108
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="194",Амели (2001)
 https://s4.mvzd.ru/content/am/el/Amelie_2001_BDRip_1080p_Rus_Fre_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="589167",Американская история ужасов (2011)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1413" tmdb-type="tv",Американская история ужасов (2011)
 https://s5.mvzd.ru/content/05/38/Amerikanskaya_istoriya_uzhasov_1_sezon_01_seriya_iz_12_2011_x264_WEB-D_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="915935",Анатомия падения (2023)
@@ -2604,7 +2604,7 @@ https://s1.mvzd.ru/content/be/ck/Becky_Sharp_1935_rus_VO_eng_rus_sub_eng_sub__10
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="779816",Белая птица: Новое чудо (2023)
 https://s4.mvzd.ru/content/wh/it/White_Bird_2023_BDRip_1080p_seleZen_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="1043230",Белград (2013)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="608851",Белград (2013)
 https://s4.mvzd.ru/content/be/lg/Belgrad_s_sabami_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="408",Белоснежка и семь гномов (1937)
@@ -2658,13 +2658,13 @@ https://s4.mvzd.ru/content/a6/46/Spotlight_2015_BDRip_1080p_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="557946",Вальдо (2021)
 https://s4.mvzd.ru/content/va/ld/Valdo_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="382731",Ван-Пис (1999)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="37854" tmdb-type="tv",Ван-Пис (1999)
 https://s5.mvzd.ru/content/02/r1/Van_Pis_001_serija_1999-2010_XviD_DVDRip_GSGroup_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="2110",Васаби (2001)
 https://s4.mvzd.ru/content/wa/sa/Wasabi_2001_x264_BDRip_1080p__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="760994",Ведьмина служба доставки (2014)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="252391",Ведьмина служба доставки (2014)
 https://s6.mvzd.ru/content/1m/st/Vedmina_sluzhba_dostavki_dorama_2014__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="914",Великий диктатор (1940)
@@ -2712,7 +2712,7 @@ https://s5.mvzd.ru/content/wo/qc/Eye_in_the_Sky_P_2015_BluRay_1080p_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы",Всегда вперёд: как убивали революцию (2013)
 https://s4.mvzd.ru/content/fo/rw/Forward_Ever_-_The_Killing_of_a_Revolution_2013__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="298538",Вторжение (2014)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="4858",Вторжение (2014)
 https://s4.mvzd.ru/content/in/va/Invasion_2014__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="534796",Второй шанс (2014)
@@ -2757,7 +2757,7 @@ https://s5.mvzd.ru/content/15/kh/Godzilla_1998_x264_BDRip_AVC_-NovaLan_1080p.m3u
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="9763",Гол! (2005)
 https://s4.mvzd.ru/content/go/l2/Gol_2005_x264_BDRip-Kinozal_tv_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="9579",Голубая бездна (1988)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="175",Голубая бездна (1988)
 https://s5.mvzd.ru/content/ep/c9/The_Big_Blue_1988_Dub_BDRip_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="37136",Голый пистолет (1988)
@@ -2787,10 +2787,10 @@ https://s2.mvzd.ru/content/go/ti/gotika_-_Trim_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы",Грамши 44 (2016)
 https://s4.mvzd.ru/content/gr/am/Gramshi_44_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="2110",Графиня из Гонконга (1967)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="2984",Графиня из Гонконга (1967)
 https://s4.mvzd.ru/content/ac/ou/A_Countess_From_Hong_Kong_1967_BDRip-ylnian_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="161101",Гриффины (1999)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1434" tmdb-type="tv",Гриффины (1999)
 https://s6.mvzd.ru/content/wn/nr/Family_Guy_1x01_Death_has_a_Shadow_1080p_WEB-DL_Rus_Eng_TeamHD_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="914215",Гуманный метод (2024)
@@ -2826,7 +2826,7 @@ https://s4.mvzd.ru/content/jo/hn/John_Wick_2014_BDRip_1080p_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="324552",Джон Уик 2 (2017)
 https://s4.mvzd.ru/content/jo/hn/John_Wick_Chapter_2_2017_Lic_BDRip_1080p_ExKinoRay_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="1009536",Джон Уик 3 (2019)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="458156",Джон Уик 3 (2019)
 https://s4.mvzd.ru/content/jo/hn/John_Wick_Chapter_3_2019_D_MVO_BDRip_1080p_seleZen_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="603692",Джон Уик 4 (2023)
@@ -2844,7 +2844,7 @@ https://s5.mvzd.ru/content/7h/7c/Dikaya_shtuchka_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="892516",Дикий (2023)
 https://s5.mvzd.ru/content/43/um/01_Dikiy_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="524",Дилижанс (1939)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="995",Дилижанс (1939)
 https://s6.mvzd.ru/content/nj/fc/Stagecoach_Criterion_BD-Remux_1__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="9665",Доблесть (1989)
@@ -2877,7 +2877,7 @@ https://s5.mvzd.ru/content/e7/d3/Dyedpul_2_Deadpool_2_2018__1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1226832",Екатерина Великая
 https://s5.mvzd.ru/content/x1/05/Catherine_The_Great_1995__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="18079",Елена Троянская (1956)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="42658",Елена Троянская (1956)
 https://s5.mvzd.ru/content/0h/7y/Helen_of_Troy_1956_dvdrip_1_46_teko__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="4518",Елизавета (1998)
@@ -2892,7 +2892,7 @@ https://s5.mvzd.ru/content/ox/1m/The_Story_of_Joan_of_Arc_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1726",Железный человек (2008)
 https://s4.mvzd.ru/content/zh/el/Zheleznij_Chelovek_2008_x264_BDRip_1080p__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="841617",Жёлтые птицы (2017)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="383585",Жёлтые птицы (2017)
 https://s5.mvzd.ru/content/g7/nf/ZHyoltye_pticy_film_2017__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="24657",Жертвоприношение (1986)
@@ -2904,7 +2904,7 @@ https://s4.mvzd.ru/content/th/el/The_Lives_of_Others_2006_BDRip_1080p_envy__1080
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="637",Жизнь прекрасна (1997)
 https://s5.mvzd.ru/content/gi/ez/Zixn_prekrasna_1997_x264_BDRip_1080p-kinozal_tv-HD_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="1044854",Завещание (2016)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="21259",Завещание (2016)
 https://s4.mvzd.ru/content/za/ve/Zavestanje_2016__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="4922",Загадочная история Бенджамина Баттона (2008)
@@ -2919,22 +2919,22 @@ https://s4.mvzd.ru/content/ya/ri/Kradushhiysya_tigr_zataivshiysya_drakon_Crouchi
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="2157",Затерянные в космосе (1998)
 https://s3.mvzd.ru/content/za/te/Zaterjannye_v_kosmose_1998_XviD_DVDRip_kinozal_tv_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="6695",Звёздные войны: – Скрытая угроза (1999) e1
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1893",Звёздные войны: Эпизод 1 – Скрытая угроза (1999)
 https://s5.mvzd.ru/content/02/kp/Zvezdnye_vojny_Jepizod_1_Skrytaja_ugroza_1999_x264_BDRip_1080p-Kinozal_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="844",Звёздные войны: – Атака клонов (2002) e2
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1894",Звёздные войны: Эпизод 2 – Атака клонов (2002)
 https://s5.mvzd.ru/content/a7/er/Zvezdnye_vojny_Jepizod_2_Ataka_klonov_2002_x264_BDRip_1080p-Kinozal_TV_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="5619",Звёздные войны: – Месть ситхов (2005) e3
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1895",Звёздные войны: Эпизод 3 – Месть ситхов (2005)
 https://s5.mvzd.ru/content/2a/u6/Star_Wars_Episode_III_-_Revenge_of_the_Sith_2005_UHDRip_1080p_HDR_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="4194" tmdb-type="tv",Звёздные войны: – Новая надежда (1977) e4
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="11",Звёздные войны: Эпизод 4 – Новая надежда (1977)
 https://s5.mvzd.ru/content/cc/sp/Star_Wars_Episode_IV_-_A_New_Hope_1977_UHDRip_1080p_HDR_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="338",Звёздные войны: – Империя наносит ответный удар (1980) e5
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1891",Звёздные войны: Эпизод 5 – Империя наносит ответный удар (1980)
 https://s5.mvzd.ru/content/ax/0u/Star_Wars_Episode_V_-_The_Empire_Strikes_Back_1980_UHDRip_1080p_HDR_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="447",Звёздные войны: – Возвращение Джедая (1983) e6
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1892",Звёздные войны: Эпизод 6 – Возвращение Джедая (1983)
 https://s5.mvzd.ru/content/zo/ze/Star_Wars_Episode_VI_-_Return_of_the_Jedi_1983_UHDRip_1080p_HDR_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="335797",Зверопой (2016)
@@ -2955,7 +2955,7 @@ https://s6.mvzd.ru/content/f9/rr/Zemlyanichnaya_polyana_Ingmar_Bergman_1957__108
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="25994",Зимний гость (1997)
 https://s5.mvzd.ru/content/hj/2z/Zimnii_gost_1997_XviD_DVDRip_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="94654",Змеиный полет (2006)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="326",Змеиный полет (2006)
 https://s3.mvzd.ru/content/zm/ei/Zmeinyi_polet_2006_XviD_DVDRip_HDRip_-Kinozal_TV_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="9096",Знахарь (1992)
@@ -3036,19 +3036,19 @@ https://s4.mvzd.ru/content/go/ne/Gone_Girl_2014_x264_BDRip_1080p_ExKinoRay_1080p
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="234",Кабинет доктора Калигари (1920)
 https://s6.mvzd.ru/content/hn/1e/_KABINET_DOKTORA_KALIGARI_1920__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="2494",Казино (1995)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="524",Казино (1995)
 https://s1.mvzd.ru/content/ca/si/Casino_720p_AC3_5_1_x264_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="451499",Как прогулять школу с пользой (2017)
 https://s4.mvzd.ru/content/le/co/LecolebuissonniereBDRip1080p_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="52136",Камо грядеши (2001)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="59219",Камо грядеши (2001)
 https://s5.mvzd.ru/content/4c/6o/Quo_Vadis_Nero_Der_Tyrann_Roms_2001_1080p_BDRip_x264_RUS_GER_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="11620",Камо грядеши? (1951)
 https://s5.mvzd.ru/content/8b/1m/Kamo_Gryadeshi_Quo_Vadis_HDRip_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="730024",Капитан Тома Санкара (2012)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="296664",Капитан Тома Санкара (2012)
 https://s4.mvzd.ru/content/ca/pi/Capitaine_Thomas_Sankara_2012__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="803796",Кейпоп-охотницы на демонов (2025)
@@ -3111,7 +3111,7 @@ https://s1.mvzd.ru/content/th/ek/The_King_of_Comedy_1982_-_Rutracker_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="10804",Король Ральф
 https://s4.mvzd.ru/content/ko/ro/Korol_Ralf_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="577951",Косово: Можете ли вы представить? (2009)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="230586",Косово: Можете ли вы представить? (2009)
 https://s4.mvzd.ru/content/ko/so/Kosovo_mozhete_li_vy_sebe_predstavit_saby_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="608838",Косово: момент в цивилизации (2017)
@@ -3153,7 +3153,7 @@ https://s4.mvzd.ru/content/cr/oc/Crocodile_Dundee_II_1988__1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="9290",Крокодил Данди в Лос-Анджелесе (2001)
 https://s4.mvzd.ru/content/cr/oc/Crocodile_Dundee_in_Los_Angeles_2001__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="383278",Крутой Уокер (1993)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="3772" tmdb-type="tv",Крутой Уокер (1993)
 https://s6.mvzd.ru/content/e6/1r/01_Badge_of_Honor_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="520" tmdb-type="tv",Кувалда (1986)
@@ -3186,7 +3186,7 @@ https://s6.mvzd.ru/content/9t/0s/Lednikovyy_period_Stolknovenie_neizbezhno_Ice_A
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="169881",Лекарь: Ученик Авиценны (2013)
 https://s4.mvzd.ru/content/th/ep/The_Physician_2013_BDRip_1080p-MediaClub_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="338",Ленин! (2003)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1552522",Ленин! (2003)
 https://s5.mvzd.ru/content/rf/sw/Good_Bye_Lenin_1__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="4196",Ленин. Поезд (1988)
@@ -3201,7 +3201,7 @@ https://s5.mvzd.ru/content/as/kb/Moon_44_1__1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="272548",Лунная афера (2015)
 https://s4.mvzd.ru/content/mo/on/Moonwalkers_2015_BDRip_1080p_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="271897",Львы для ягнят (2007)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="4515",Львы для ягнят (2007)
 https://s2.mvzd.ru/content/lv/yd/Lvy_dlja_jagnjat_2007_x264_BDRip_1080p_kinozal_tv_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="843",Любовное настроение (2000)
@@ -3234,7 +3234,7 @@ https://s6.mvzd.ru/content/pk/u1/Manchester_u_morya_Manchester_by_the_Sea_2016__
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1887",Мария-Антуанетта (2005)
 https://s1.mvzd.ru/content/ma/ri/Marie_Antoinette_2006_BDRip-AVC_Rus_Eng_1__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="6290547",Марти Великолепный (2025)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1317288",Марти Великолепный (2025)
 https://s5.mvzd.ru/content/yn/ng/Marty_Supreme_2025_1080p_AMZN_WEB-DL_DDP5_1_H_264_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="10316",Мартовские иды (2011)
@@ -3291,7 +3291,7 @@ https://s6.mvzd.ru/content/e8/dk/_FortunaTV_Tonari_no_Totoro_-_BDRip_1920x1080_x
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="900159",Мой сын Хантер (2022)
 https://s5.mvzd.ru/content/nb/of/My_Son_Hunter_2022_WEB-DL_1080p_seleZen_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="4395219",Мой Хатико (2023)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1107387",Мой Хатико (2023)
 https://s4.mvzd.ru/content/zh/on/Zhong_quan_ba_gong_2023_WEB-DL_1080p_AsiaOne-Kyle_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="18320",Молодая Виктория (2008)
@@ -3321,7 +3321,7 @@ https://s1.mvzd.ru/content/my/ss/Mys_straha_Cape_Fear_1991_BDRip_720p_-CtrlHD_10
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="117378" tmdb-type="tv",Мышь (2021)
 https://s5.mvzd.ru/content/ld/16/Mysh_1_seriya_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="4378",Мэверик (1994)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="9359",Мэверик (1994)
 https://s1.mvzd.ru/content/ma/ve/Maverick_1994_BDRip_1080_7xRus_Eng_1__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="213",На север через северо-запад (1959)
@@ -3381,7 +3381,7 @@ https://s4.mvzd.ru/content/ku/5h/1_Noch_v_muzee_2006_1080r__1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="18360",Ночь в музее 2 (2009)
 https://s4.mvzd.ru/content/pk/4n/2_Noch_v_muzee_2_2009_1080r__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="737543",Ночь в музее: Секрет гробницы (2014)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="181533",Ночь в музее: Секрет гробницы (2014)
 https://s4.mvzd.ru/content/0l/bp/3_Noch_v_muzee_Sekret_grobnicy_2014_1080r__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="58151",Ночь страха (2011)
@@ -3456,7 +3456,7 @@ https://s4.mvzd.ru/content/mi/ss/Miss_Sloane_2016_bdriP_108Op_werecut_PROD_1080p
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1168190",Опасный дуэт (2026)
 https://s5.mvzd.ru/content/bq/dd/The_Wrecking_Crew_2026_1080p_AMZN_SPARTA111_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="77439",Оружейный барон (2005)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1830",Оружейный барон (2005)
 https://s4.mvzd.ru/content/lo/rd/Lord_of_War_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="8909",Особо опасен (2008)
@@ -3471,7 +3471,7 @@ https://s4.mvzd.ru/content/6k/kr/Otvazhnye_2011_BDRip_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="416144",Отель Мумбаи: Противостояние (2018)
 https://s4.mvzd.ru/content/ho/te/Hotel_Mumbai_2018_BDRip_1080p_seleZen_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="1322678",Отель Хазбин (2019)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="94954" tmdb-type="tv",Отель Хазбин (2019)
 https://s6.mvzd.ru/content/0n/7m/Hazbin_Hotel_01_1__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="85350",Отрочество (2014)
@@ -3495,7 +3495,7 @@ https://s4.mvzd.ru/content/lo/nd/London_Has_Fallen_2016_BDRip_1080p_ExKinoRay_10
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="117263",Падение Олимпа (2013)
 https://s4.mvzd.ru/content/ol/ym/Olympus_Has_Fallen_2013_1080p_BluRay_x264_Rus_Eng_Subs-HDWinG_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="717557",Падение орлов (1974)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="13872" tmdb-type="tv",Падение орлов (1974)
 https://s5.mvzd.ru/content/8x/4f/Fall_of_Eagles_01_Death_Waltz_1974_DVD_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="17277",Падение Римской империи (1964)
@@ -3564,7 +3564,7 @@ https://s4.mvzd.ru/content/vi/ct/Victory_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="13785",Победители шоу (2000)
 https://s4.mvzd.ru/content/em/e4/Best_in_Show_2000_HDRip_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="467241",Побудь в моей шкуре (2013)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="97370",Побудь в моей шкуре (2013)
 https://s4.mvzd.ru/content/8e/ye/Under_the_Skin_2013_P_BDRip_1080p_ELEKTRI4KA_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="12162",Повелитель бури (2008)
@@ -3573,7 +3573,7 @@ https://s4.mvzd.ru/content/df/hq/The_Hurt_Locker_2008_BDRip-F_HD_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1241436",Под огнём (2025)
 https://s5.mvzd.ru/content/wb/kq/Warfare_2025_1080p_BluRay_x264_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1357633",Поднятие уровня в одиночку (2024)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="127532" tmdb-type="tv",Поднятие уровня в одиночку (2024)
 https://s6.mvzd.ru/content/dc/3u/_Xspitfire911_Ore_dake_Level_Up_na_Ken_01_BDRip_1080p_x265_FLAC__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="629",Подозрительные лица (1995)
@@ -3621,7 +3621,7 @@ https://s4.mvzd.ru/content/pa/dd/Paddington_2014_BDRip_1080p_ExKinoRay_1080p.m3u
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="346648",Приключения Паддингтона 2 (2017)
 https://s4.mvzd.ru/content/pa/dd/Paddington_2_2017_BDRip_1080p_ExKinoRay_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="1108571",Приключения Реми (2018)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="458302",Приключения Реми (2018)
 https://s4.mvzd.ru/content/re/mi/Remi_sans_famille_2018_BDRip_1080p_seleZen_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="10907",Приключения Робин Гуда (1938)
@@ -3633,7 +3633,7 @@ https://s4.mvzd.ru/content/pr/in/Princess_Mononoke_1997_BDRip_1080p_HEVC__1080p.
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="10880",Принцип Ноева ковчега (1984)
 https://s5.mvzd.ru/content/8d/zw/Princip_Noeva_kovchega_1984__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="470553",Прислуга (2011)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="50014",Прислуга (2011)
 https://s4.mvzd.ru/content/th/eh/The_Help_2011_720p_BluRay_DTS_Rus_Eng_HDCLUB_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="20944",Про Красную шапочку (1977)
@@ -3651,10 +3651,10 @@ https://s4.mvzd.ru/content/34/2y/Prorok_2009_XviD_DVDRip_HDRip_-Kinozal_TV_1080p
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="19223",Простая формальность (1993)
 https://s4.mvzd.ru/content/pr/os/Prostaya_formalnost_1994_BDRip_720p_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="863956",Пространство (2015)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="63639" tmdb-type="tv",Пространство (2015)
 https://s5.mvzd.ru/content/p3/d2/3x01_Bey_ili_begi_Fight_or_Flight__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="39259",Профессионал (1981)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1672",Профессионал (1981)
 https://s4.mvzd.ru/content/pr/of/Proffesional_1981_x264_BDRip_720p-kinozal_tv__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="419430",Прочь (2017)
@@ -3690,7 +3690,7 @@ https://s6.mvzd.ru/content/6p/11/Donne_Moi_des_Ailes_2019_BDRip_720p_seleZen_108
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="43132",Распутин и императрица (1932)
 https://s5.mvzd.ru/content/u6/xc/Rasputin_i_imperatrica_1932_Rus_Eng_DVDRip_by_Polinka_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="14031",Распутная императрица (1934)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="31527",Распутная императрица (1934)
 https://s5.mvzd.ru/content/23/qa/The_Scarlet_Empress_1934_1080p_WEB-DL_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="11199",Реальные кабаны (2007)
@@ -3699,7 +3699,7 @@ https://s5.mvzd.ru/content/a2/xa/Kabany_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="121824",Реальные парни (2012)
 https://s4.mvzd.ru/content/pa/rn/Parni_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="507140",Рейк (2010)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="34379" tmdb-type="tv",Рейк (2010)
 https://s5.mvzd.ru/content/ee/1p/1x01_-_R_vs_Murray_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="641",Реквием по мечте (2000)
@@ -3756,13 +3756,13 @@ https://s4.mvzd.ru/content/52/8j/Red_2010_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="146216",РЭД 2 (2013)
 https://s4.mvzd.ru/content/4r/pu/Red_2-1_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="277836",Рэйли: Король шпионов (1983)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="12026" tmdb-type="tv",Рэйли: Король шпионов (1983)
 https://s5.mvzd.ru/content/55/9x/01_An_Affair_With_A_Married_Woman_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="8168",Рэмбо 3 (1988)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1370",Рэмбо 3 (1988)
 https://s1.mvzd.ru/content/ra/mb/Rambo-III_1988_HD-DVD_1080p_VC-1_Rus_Eng_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="5942",Самолетом поездом машиной (1987)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="2609",Самолетом поездом машиной (1987)
 https://s4.mvzd.ru/content/kh/cn/Samoletom_poezdom_mashinoy_Planes_Trains_Automobiles_1987__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="9912",Самый быстрый Indian (2005)
@@ -3774,7 +3774,7 @@ https://s5.mvzd.ru/content/ps/10/Sanset_bulvar_1950_DivX_DVDRip_Kinozal_TV_1080p
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1220564",Секретный агент (2025)
 https://s5.mvzd.ru/content/44/qb/The_Secret_Agent_2025_1080p_WEB_H_264_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="809",Семейка Тененбаум (2001)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="9428",Семейка Тененбаум (2001)
 https://s4.mvzd.ru/content/th/er/The_Royal_Tenenbaums_2001_HDRip_XviD_1400mb_rip_by_Assassin_s_Creed__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1208348",Семья в аренду (2025)
@@ -3795,7 +3795,7 @@ https://s4.mvzd.ru/content/se/rp/Serpico_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="12573",Серьёзный человек (2009)
 https://s4.mvzd.ru/content/nk/ku/Serjoznyj_chelovek_2009_BDRip_1080p_envy__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="723959",Силиконовая долина (2014)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="60573" tmdb-type="tv",Силиконовая долина (2014)
 https://s5.mvzd.ru/content/6o/xo/01_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="231",Сириана (2005)
@@ -3807,7 +3807,7 @@ https://s5.mvzd.ru/content/32/jg/sissi-2_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="457",Сисси (1955)
 https://s5.mvzd.ru/content/k9/8q/sissi-1_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="68977",Сисси: Трудные годы императрицы (1957)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="459",Сисси: Трудные годы императрицы (1957)
 https://s5.mvzd.ru/content/kd/3y/sissi-3_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="110415",Сквозь снег (2013)
@@ -3873,7 +3873,7 @@ https://s4.mvzd.ru/content/na/ve/Navernoe_bogi_soshli_s_uma_1980_DivX_DVDRip_108
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="11937",Боги наверное сошли с ума 2 (1988)
 https://s4.mvzd.ru/content/bo/gi/Bogi_naveroe_soshli_s_uma_2_1989_x264_DVDRip_AVC_vasyok1970_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="4948870",Сплетение судеб (2023)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="989596",Сплетение судеб (2023)
 https://s4.mvzd.ru/content/th/eb/The_Braid_2023_BDRip_1080p_ExKinoRay_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="12822" tmdb-type="tv",Спрут (1984)
@@ -3930,7 +3930,7 @@ https://s4.mvzd.ru/content/ta/xi/taxi_5_hevc_1080p_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="1213",Талантливый мистер Рипли (1999)
 https://s4.mvzd.ru/content/ta/la/Talantlivyj_mister_Ripli_1999_RUS_BDRip_XviD_AC3_-HQCLUB_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="307885",Там, где цветет лимон (2006)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="393450",Там, где цветет лимон (2006)
 https://s4.mvzd.ru/content/gd/ec/Gde_cveta_limun_zut_2006__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="9618",Танго и Кэш (1989)
@@ -3996,7 +3996,7 @@ https://s6.mvzd.ru/content/a3/oq/Transformery_3_Temnaja_storona_Luny_2011_XviD_B
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="667538",Трансформеры: Восхождение Звероботов (2023)
 https://s6.mvzd.ru/content/7k/u6/Transformery_Voshozhdenie_Zverobotov_Transformers_Rise_of_the_Beasts_2_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="373391",Трансформеры: Месть падших (2009)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="8373",Трансформеры: Месть падших (2009)
 https://s6.mvzd.ru/content/hx/ug/Transformery_Mest_padshih_Transformers_Revenge_of_the_Fallen_2009__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="335988",Трансформеры: Последний рыцарь (2017)
@@ -4017,7 +4017,7 @@ https://s6.mvzd.ru/content/qs/r1/Tretiy_chelovek_film_1949__1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="315439",Трон (2015)
 https://s5.mvzd.ru/content/ij/7c/The_Throne_2015_BDRip_1080p_vedigo_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="3442",Троя (2004)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="652",Троя (2004)
 https://s4.mvzd.ru/content/tr/oy/Troy_Directors_2004_BDRip_1080p_Rus_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="153",Трудности перевода (2003)
@@ -4035,7 +4035,7 @@ https://s1.mvzd.ru/content/us/am/U_samogo_sinego_morya_torrents_ru__1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="800158",Убийца (2023)
 https://s1.mvzd.ru/content/th/ek/The_Killer_2023_1080p_NC_scarfilm_1__1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="357",Убить пересмешника (1962)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="595",Убить пересмешника (1962)
 https://s5.mvzd.ru/content/g1/1m/Ubit_peresmeshnika_1962_BDRip_Dub_Lem_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="46838",Убойные каникулы (2010)
@@ -4068,10 +4068,10 @@ https://s1.mvzd.ru/content/fa/nt/Fantastic_Beasts_The_Secrets_of_Dumbledore_2022
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="75258",Феи: Тайна зимнего леса (2012)
 https://s2.mvzd.ru/content/fe/it/Fei_tayna_zimnego_lesa_2012_D_BDRip_1080p_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="49174",Финк включает первую передачу (1999)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="64070",Финк включает первую передачу (1999)
 https://s6.mvzd.ru/content/e7/f0/FINK_FAHRT_AB_1998_DVD_-_Movie_1_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="289742" tmdb-type="tv",Формула 1 (2025)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="911430",Формула 1 (2025)
 https://s4.mvzd.ru/content/lk/nn/F1_The_Movie_2025_1080p_iT_WEB-DL_H_264-EniaHD_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="385687",Форсаж X (2023)
@@ -4098,7 +4098,7 @@ https://s5.mvzd.ru/content/je/1y/Solo_A_Star_Wars_Story_2018_bdriP_108Op_werecut
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="14537",Харакири (1962)
 https://s6.mvzd.ru/content/lm/hr/Harakiri_1962_DUAL_BDRip-AVC_AC3_-AngelOfTrue_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="49684",Ходячий замок (2004)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="4935",Ходячий замок (2004)
 https://s6.mvzd.ru/content/oo/c9/Hauru_no_Ugoku_Shiro_2004__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="13183",Хранители (2009)
@@ -4125,7 +4125,7 @@ https://s4.mvzd.ru/content/th/ec/The_Circus_1928_Criterion_BluRay_Remux_1080p_10
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="945937",Чарли-Пуля (2023)
 https://s2.mvzd.ru/content/fa/st/Fast_Charlie_2023_WEB-DL_1080p_seleZen_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="519",Человек дождя (1988)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="380",Человек дождя (1988)
 https://s4.mvzd.ru/content/ch/el/CHelovek_dozhdya_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="14674",Человек с запада (1958)
@@ -4137,7 +4137,7 @@ https://s4.mvzd.ru/content/ja/ws/Jaws_1975_HDRip_scarabey_org__1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="933419",Чемпионы (2022)
 https://s5.mvzd.ru/content/h7/23/Champions_2023_1080p_ot_New-Team_JNS82_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="5108878",Черногория: Разделённая страна (2021)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="708995",Черногория: Разделённая страна (2021)
 https://s4.mvzd.ru/content/mo/nt/Montenegro_-_A_Land_Divided_2021__1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="42009" tmdb-type="tv",Чёрное зеркало (2011)
@@ -4194,7 +4194,7 @@ https://s4.mvzd.ru/content/be/li/Beliy_Dom_Attak_2013_1080_CMEGRoup_1080p.m3u8
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="648878",Эддингтон (2025)
 https://s4.mvzd.ru/content/l3/02/Eddington_2025_1080p_AMZN_-_New-Team_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="463070",Экстрасенсы (2014)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="339527",Экстрасенсы (2014)
 https://s3.mvzd.ru/content/so/la/Solace_2015_D_BDRip_1080p_ExKinoRay_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="10436",Эпоха невинности (1993)
@@ -4218,7 +4218,7 @@ https://s4.mvzd.ru/content/pa/ri/Pariz_ya_lublyu_tebya_2006_x264_BDRip_1080p.m3u
 #EXTINF:-1 group-title="Movie: Фильмы",Вы уходите, я останусь! (2015)
 https://s4.mvzd.ru/content/33/vi/33-vi-idite-ja-necu-33-2015-sml_1080p.m3u8
 
-#EXTINF:-1 group-title="Movie: Фильмы" kp-id="10370",Ясон и аргонавты (1963)
+#EXTINF:-1 group-title="Movie: Фильмы" tmdb-id="11533",Ясон и аргонавты (1963)
 https://s5.mvzd.ru/content/f7/m6/Jason_i_Argonavty_1963_BDRip_MVO_DVO_1080p.m3u8
 
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="628770",Sons of Apollo - Live With The Plovdiv Psychotic Symphony (2019)
@@ -4401,7 +4401,7 @@ https://river-4-424.rtbcdn.ru/hls-vod/J-JMYpPHceauT2tnmsDcFw/1798895702/3298/0x5
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="1519332",Gary Numan – A Perfect Circle: Live (2025)
 https://river-4-456.rtbcdn.ru/hls-vod/IdghArTbKUy2itSPhkMu-Q/1798895704/3270/0x5000c500744761a5/5482a701125244c5a32a1c7ff2fcdd2a.mp4.m3u8?i=1920x1080_4038&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="125017",CSN - Crosby, Stills & Nash (2012)
+#EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="1279799",CSN - Crosby, Stills & Nash (2012)
 https://river-4-435.rtbcdn.ru/hls-vod/zgtE82F6-JtpLt4nBg0Dvw/1798895710/3320/0x5000c500e9ebbac1/e8549fe7813546c1845dbb03f314602c.mp4.m3u8?i=1920x1080_4255&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="605702",The Cure - Anniversary 1978-2018 Live in Hyde Park London (2018)
@@ -4413,7 +4413,7 @@ https://river-4-411.rtbcdn.ru/hls-vod/f1Qq3bTfJz3FJpt1LEqoGQ/1798895715/3256/0x5
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="684059",Ayreon - Electric Castle Live and Other Tales (2020)
 https://river-4-483.rtbcdn.ru/hls-vod/PIgQJUte3_yK88JHq1tRww/1798895717/2684/0x5000039ce839b4ed/d5b9bca57ebd410cb36d28676f331aba.mp4.m3u8?i=1920x1080_4631&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Концерт+Клипы" kp-id="643048",Return To Forever: Returns - Live At Montreux (2008)
+#EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="110294",Return To Forever: Returns - Live At Montreux (2008)
 https://river-4-484.rtbcdn.ru/hls-vod/DBWVDaiHUMwVItNq9BCt0w/1798895720/2205/0x5000c500e6573229/4f669ea26e8347e6a08bec8e52a804b4.mp4.m3u8?i=3840x2160_10539&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="113844",Velvet Underground: Velvet Redux Live MCMXCIII (1993)
@@ -4434,7 +4434,7 @@ https://river-4-425.rtbcdn.ru/hls-vod/Nc5XBBLXU6BjGDLPOw17aA/1798895735/3302/0x5
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="353186",DragonForce - «In the Line of Fire Larger Than Live (2014)
 https://river-4-438.rtbcdn.ru/hls-vod/Edpz2VwH66sWTfDHdxL0Kg/1798895737/2608/0x5000039ce83806fd/4eb088bb532a42fa88b2c6384cd64db3.mp4.m3u8?i=1920x1080_6193&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="69223",Caro Emerald - In Concert (2011)
+#EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="225781",Caro Emerald - In Concert (2011)
 https://river-4-480.rtbcdn.ru/hls-vod/f8FN5P0XjnDSuj9WRT7sjA/1798895746/3314/0x5000c500e9b63672/e8240b0fe8fd4794ae58766223c94bd5.mp4.m3u8?i=1920x1080_5785&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="1475390",James - Live at the Acropolis (2025)
@@ -4596,7 +4596,7 @@ https://river-4-411.rtbcdn.ru/hls-vod/-oWTm0d4u6MAsDoeutKAgg/1798895949/2564/0x5
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="1598066",Mariah Carey - Live The Town (2025)
 https://river-4-479.rtbcdn.ru/hls-vod/CKvSWL4s4-chZnnpLSZh0g/1798895951/2203/0x5000c5007446bbbb/21734c6ea0b2435c874fe93629dd783d.mp4.m3u8?i=3840x2160_16208&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Концерт+Клипы" kp-id="311727",Ricchi e Poveri (1970-1980)
+#EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="827598",Ricchi e Poveri (1970-1980)
 https://river-4-423.rtbcdn.ru/hls-vod/_nK_wLfI-jhyhymmHX5BGw/1798895953/2708/0x5000039ce8380695/e3a6c1e825664f18935bed1f33f1e1df.mp4.m3u8?i=1920x1080_5062&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Концерт+Клипы",Smokie - Golden Hits (1976-1978)
@@ -4632,7 +4632,7 @@ https://river-4-455.rtbcdn.ru/hls-vod/D0fcY3ooigPcJQoPtASTWw/1798895986/3308/0x5
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="315025",Paul McCartney - The McCartney Years (2007)
 https://river-4-422.rtbcdn.ru/hls-vod/PDPZLO0xIW9DZ-Rn9AXvaw/1798895986/2640/0x5000039ce8406335/b38cdb4d271047078dea9bc54cf44351.mp4.m3u8?i=848x480_1995&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Концерт+Клипы" kp-id="1366370",The Rolling Stones - Bridges to Bremen (2019)
+#EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="77900",The Rolling Stones - Bridges to Bremen (2019)
 https://river-4-457.rtbcdn.ru/hls-vod/UGbJ5ZGO3y2O4DJef_8fpQ/1798895994/2604/0x5000039ce861bca1/3cef96d7a16a43118eadd4c6b47456f6.mp4.m3u8?i=1920x1080_4494&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="505248",Bad Company - Live At Red Rock (2018)
@@ -4695,86 +4695,767 @@ https://river-4-440.rtbcdn.ru/hls-vod/OUF_rQgYiS93ESkLEpQwgg/1798896059/3554/0x5
 #EXTINF:-1 group-title="Movie: Концерт+Клипы" tmdb-id="18942",Nirvana - MTV Unplugged in New York (1993)
 https://river-4-475.rtbcdn.ru/hls-vod/IVjb9frqThENOgabCfsH1g/1798896060/3328/0x5000c500e9cf7741/6124b3eecd634eb8934c5f1afc1f5acc.mp4.m3u8?i=2840x2160_9519&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)",1.Правила жизни
+#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="213609" tmdb-type="tv",Жизнь на нашей планете (2023) e1 (Правила жизни)
 https://river-4-417.rtbcdn.ru/hls-vod/cQhkiaIMEFlwFwC7RzQZyg/1798896119/3490/0x5000c500faed7388/224adcb6d27a4fb6a98db3f026698253.mp4.m3u8?i=3840x2160_12685&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)",2.Первый рубеж
+#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="213609" tmdb-type="tv",Жизнь на нашей планете (2023) e2 (Первый рубеж)
 https://river-6-606.rtbcdn.ru/hls-vod/SrJyrXZR6n_A8KwkLrwYSQ/1798896120/2458/0x5000c500e883e3b0/e435390169b44505ab3a834536af3fb8.mp4.m3u8?i=3840x2160_9462&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="991610",3.Вторжение на землю
+#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="213609" tmdb-type="tv",Жизнь на нашей планете (2023) e3 (Вторжение на землю)
 https://river-4-452.rtbcdn.ru/hls-vod/fAnFuSRWSint79a7bcJpVw/1798896118/3482/0x5000c500faecdc18/d473dc176b594a59b0abff72e1e66a8a.mp4.m3u8?i=3840x2160_13436&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)",4.Хладнокровные
+#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="213609" tmdb-type="tv",Жизнь на нашей планете (2023) e4 (Хладнокровные)
 https://river-4-479.rtbcdn.ru/hls-vod/BIy5j5TJ_6DJDnZ27DO5Rw/1798896120/2658/0x5000039ce868f8e1/26e3ed549f244290a3b7b25ec59a5848.mp4.m3u8?i=3840x2160_13002&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)",5.В тени гигантов
+#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="213609" tmdb-type="tv",Жизнь на нашей планете (2023) e5 (В тени гигантов)
 https://river-4-427.rtbcdn.ru/hls-vod/IrJG9TP90acbO-NDMxG7gg/1798896123/2564/0x5000039ce81b9b51/f1fabfb1e4b4421796e6e258c40221b7.mp4.m3u8?i=3840x2160_11324&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)",6.Потерянный рай
+#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="213609" tmdb-type="tv",Жизнь на нашей планете (2023) e6 (Потерянный рай)
 https://river-6-606.rtbcdn.ru/hls-vod/HcY_ocsHqI0IS56EE-yjcg/1798896121/3510/0x5000c500fa916c1e/007beb0148e846fbb64901a132ea235c.mp4.m3u8?i=3840x2160_14555
 
-#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" kp-id="1261947",7.Земля в наследство
+#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="213609" tmdb-type="tv",Жизнь на нашей планете (2023) e7 (Земля в наследство)
 https://river-4-425.rtbcdn.ru/hls-vod/XdxQ7ZbblhQ5R3jhk-WcOg/1798896121/3258/0x5000c500e9ebf060/8bcf8b996c724ae2ba372c4e79c68c20.mp4.m3u8?i=3840x2160_16910&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)",8.Эпоха льда и огня
+#EXTINF:-1 group-title="Movie: Жизнь на нашей планете (2023)" tmdb-id="213609" tmdb-type="tv",Жизнь на нашей планете (2023) e8 (Эпоха льда и огня)
 https://river-4-478.rtbcdn.ru/hls-vod/z_YaENsZVJmOKpGLG81fTg/1798896123/1800/0x5000c500c818bb7f/24d75066edcd416f8341ce35aa9e2145.mp4.m3u8?i=3840x2160_12962&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения" kp-id="568837",«Мон-Сен-Мишель» s1e1
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s1e1 (Мон-Сен-Мишель)
 https://river-4-425.rtbcdn.ru/hls-vod/zwlztCTva5dDdsGAX93t5w/1798896088/2696/0x5000039ce8401755/0b294cd71f3c4fcaaeae279872570dcf.mp4.m3u8?i=1920x1080_4124&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Петра: Роза пустыни» s1e2
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s1e2 (Петра: Роза пустыни)
 https://river-4-472.rtbcdn.ru/hls-vod/AdWKozTYDd2QT3xWSz2ShA/1798896089/2692/0x5000039ce83bf45d/685d1e29035f4b49bef720819d6a62e9.mp4.m3u8?i=1920x1080_5146&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Великая Китайская стена» s1e3
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s1e3 (Великая Китайская стена)
 https://river-4-419.rtbcdn.ru/hls-vod/X_W3MWz-ePfmX8wlGor4Yw/1798896088/2608/0x5000039ce868aac1/786a26c3417341a3bdbb8eabc0a4893c.mp4.m3u8?i=1920x1080_4737&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Мачу-Пикчу» s1e4
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s1e4 (Мачу-Пикчу)
 https://river-4-480.rtbcdn.ru/hls-vod/YGTZTmUEiaotthM8s9A2mA/1798896090/2642/0x5000039ce868f16d/a06c2bbeb8944057bee37a0a3b717d8f.mp4.m3u8?i=1920x1080_6069&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Лувр» s2e1
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s2e1 (Лувр)
 https://river-4-417.rtbcdn.ru/hls-vod/EWv40kHdHCmLHbGPBa_ENg/1798896091/2694/0x5000039ce87075e9/081f208432024e61a42ceb8188aa0efd.mp4.m3u8?i=1920x1080_5992&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Ангкор-Ват» s2e2
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s2e2 (Ангкор-Ват)
 https://river-4-438.rtbcdn.ru/hls-vod/jnTgd0E8SR06DKWAOuX6SA/1798896091/2640/0x5000039ce86389b9/d6dd35ffa4444dc5aa56bbe09b99ee6b.mp4.m3u8?i=1920x1080_7145&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Айя-София» s2e3
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s2e3 (Айя-София)
 https://river-4-439.rtbcdn.ru/hls-vod/zybYDU-TV91qN40tn8SVhw/1798896092/2650/0x5000039ce818b2a5/c5a2a68615a34825bfe148db1385a4cb.mp4.m3u8?i=1920x1080_5698&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения" tmdb-id="99387" tmdb-type="tv",«Тадж-Махал» s2e4
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s2e4 (Тадж-Махал)
 https://river-4-440.rtbcdn.ru/hls-vod/hmNa_cikdJKNhFq4rAbu0w/1798896092/2183/0x5000c500e6f0b871/b6bad5ca35e14318b651218602dc89f0.mp4.m3u8?i=1920x1080_3992&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Гроб Господень» s3e1
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s3e1 (Гроб Господень)
 https://river-4-472.rtbcdn.ru/hls-vod/wvCpRM7tW5lKnKjF4lyy9w/1798896094/2650/0x5000039ce820380d/2e6cdf2e74174a759b9c6e8c09adba8c.mp4.m3u8?i=1920x1080_3228&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Великий Сфинкс» s3e2
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s3e2 (Великий Сфинкс)
 https://river-4-453.rtbcdn.ru/hls-vod/61j9WtoywNYI6OI2i6Qe9A/1798896097/2217/0x5000c500e74fad54/9db1a600f4134315bf91fb58087628c6.mp4.m3u8?i=1920x1080_3043&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Тикаль» s3e3
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s3e3 (Тикаль)
 https://river-6-603.rtbcdn.ru/hls-vod/sWFAAjiK74doOgqjJ0Ey9Q/1798896101/2714/0x5000039ce83a3175/ccce9993404f4507a11200700e86af7d.mp4.m3u8?i=1920x1080_3419&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Шамбор» s3e4
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s3e4 (Шамбор)
 https://river-4-481.rtbcdn.ru/hls-vod/q3NI9LPvkqkI--bPjDFYYg/1798896097/1859/0x5000c500e535592a/0a5e975183d147e2a4efd7eddac4d82b.mp4.m3u8?i=1920x1080_3059&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Чичен-Ица» s3e5
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s3e5 (Чичен-Ица)
 https://river-4-419.rtbcdn.ru/hls-vod/YCsdaJ9ncedP76EbUwMH8w/1798896099/2680/0x5000039ce8397b7d/37cb7b83ca1f46bf914b31ca2ec3c383.mp4.m3u8?i=1920x1080_3717&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Собор Парижской Богоматери» s3e6
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s3e6 (Собор Парижской Богоматери)
 https://river-4-427.rtbcdn.ru/hls-vod/VimWS9CYL4A1xTUWVboiOQ/1798896100/2516/0x5000039ce83925b9/c6e294c44d704a99846963879dc78e33.mp4.m3u8?i=1920x1080_3608&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Замок Пьерфон Франция» s4e1
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s4e1 (Замок Пьерфон Франция)
 https://river-4-435.rtbcdn.ru/hls-vod/uPR_8mSKgrSbx48wmODicA/1798896101/2199/0x5000c500e74e9f4a/de62bf6320704a81bb372a1fb0d2fb5e.mp4.m3u8?i=1920x1080_4440&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Акрополь Афин Греция» s4e2
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s4e2 (Акрополь Афин Греция)
 https://river-4-480.rtbcdn.ru/hls-vod/TxEsBucVnR9O4gJex-Ij-A/1798896101/2203/0x5000c50074469cff/70fa0471fb7d41028d4953f78b9cb179.mp4.m3u8?i=1920x1080_3990&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Нойшванштайн Германия» s4e3
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s4e3 (Нойшванштайн Германия)
 https://river-6-601.rtbcdn.ru/hls-vod/M87N-VKVwIIyKzCx93A7xQ/1798896103/3598/0x5000c500fa78617a/ba17c80ce7dd4a6495703f8eed1c8946.mp4.m3u8?i=1920x1080_5815&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Собор Святого Семейства Испания» s4e4
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s4e4 (Собор Святого Семейства Испания)
 https://river-4-419.rtbcdn.ru/hls-vod/y_88tbb6431H1zT8Yh4BGg/1798896103/3314/0x5000c50074476b33/c43afede0bd5481d8e118be476dc8d46.mp4.m3u8?i=1920x1080_5531&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения" tmdb-id="15990",«Кафедральный собор Аахена Германия» s4e5
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s4e5 (Кафедральный собор Аахена Германия)
 https://river-4-411.rtbcdn.ru/hls-vod/vKZkRibQjg4L2J1WqjjStw/1798896105/2574/0x5000039ce838d2f9/cbac260fef2242aeb426ed6a77fd40b9.mp4.m3u8?i=1920x1080_3940&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Древние суперстроения",«Средневековый город Каркассон Франция» s4e6
+#EXTINF:-1 group-title="Movie: Древние суперстроения",Древние суперстроения s4e6 (Средневековый город Каркассон Франция)
 https://river-4-453.rtbcdn.ru/hls-vod/wjrVNVcSvGWV-mwmf5TaoQ/1798896106/3546/0x5000c500fae9b2db/4cef6ce5ce59468fbed4c13968c21ab3.mp4.m3u8?i=1920x1080_5157&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Спецвыпуск Турбо s1e1
+https://river-4-456.rtbcdn.ru/hls-vod/auG4kqACAOmdd8KWU0ycLg/1798896494/3480/0x5000c500fadfd58e/02ef49734f8a4ac2af44cf9d5842849d.mp4.m3u8?i=1912x1080_3459
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Спецвыпуск Турбо s1e2
+https://river-4-436.rtbcdn.ru/hls-vod/h7MAB5Pw-SrN8TDQyZ7Cpw/1798896494/2698/0x5000039ce84047f9/0d8e10b2efe74ef9be6608093df2fe35.mp4.m3u8?i=1912x1080_4451&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Спецвыпуск Турбо s1e3
+https://river-4-421.rtbcdn.ru/hls-vod/mam6YAf0_he72BF5zKB2dA/1798896494/2518/0x5000039ce83a16e1/987ea59b476c48f0a6ceda453a16c4b1.mp4.m3u8?i=1912x1080_4043&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Спецвыпуск Турбо s1e4
+https://river-4-481.rtbcdn.ru/hls-vod/fmq4OO96dbumUe2Pg5TGOA/1798896496/3298/0x5000c500e9ec1087/5daf36efeeed47069289edfb94733c61.mp4.m3u8?i=1912x1080_4163&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Спецвыпуск Турбо s1e5
+https://river-4-435.rtbcdn.ru/hls-vod/YDUYxAKKMSkMqiH9i8c23A/1798896497/3486/0x5000c500faed285c/028e022397be4a29a7f1e758a176d149.mp4.m3u8?i=1912x1080_4059&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Спецвыпуск Турбо s1e6
+https://river-4-435.rtbcdn.ru/hls-vod/bWhkCi36oGl8haThhtyGtA/1798896498/2233/0x5000c5007446c73e/6ae2ee229af142e3997bef03001d7c97.mp4.m3u8?i=1912x1080_4611&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Спецвыпуск Турбо s1e7
+https://river-4-472.rtbcdn.ru/hls-vod/q81zJgpQmNquDkzFP4oHnQ/1798896499/3556/0x5000c500faece9e4/b4e35c4c86a84189a2211f033071f131.mp4.m3u8?i=1912x1080_3592&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e1
+https://river-4-483.rtbcdn.ru/hls-vod/QUDU4yZSF8tOCJz76ik3-Q/1798896500/3546/0x5000c500fad5fc8c/05777025dfb44747a02ed2a63a9f514c.mp4.m3u8?i=1912x1080_4045&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e2
+https://river-4-451.rtbcdn.ru/hls-vod/InaxEtGJjkdnnfuJR4xpeQ/1798896500/3490/0x5000c500fadfd6b0/2cd5ec3a0cb64beba0d67d7fbf8726aa.mp4.m3u8?i=1912x1080_5775
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e3
+https://river-4-454.rtbcdn.ru/hls-vod/AQt9WFM_mmwqKtqJ6oRIHQ/1798896503/3274/0x5000c500e9cf7430/ae3b19d2e29647d78e49f207061b1a11.mp4.m3u8?i=1912x1080_4315&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e4
+https://river-4-451.rtbcdn.ru/hls-vod/fryEa5-Btc712KtBuiCIzA/1798896503/3482/0x5000c500fad7ef14/a3dc64c004ca4b318d89940e21cecb56.mp4.m3u8?i=1912x1080_6468&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e5
+https://river-4-440.rtbcdn.ru/hls-vod/6iy9jfEabJzKxRrFJajbAQ/1798896504/3488/0x5000c500faecc61d/017fd803c9bf45a88f0ac1fecc269078.mp4.m3u8?i=1912x1080_5094&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e6
+https://river-6-604.rtbcdn.ru/hls-vod/a-H0rJOftXNlsYshjgr7mQ/1798896505/2738/0x5000039ce839b8ad/bac32718d66841878319d2210ffb2db4.mp4.m3u8?i=1912x1080_4368&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e7
+https://river-4-480.rtbcdn.ru/hls-vod/yAO7ISU4Ues-EHhCewgRUA/1798896507/3272/0x5000c500e9ed6363/4e68ac5372cd46b4857260c4d16e3e89.mp4.m3u8?i=1912x1080_4091&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e8
+https://river-4-403.rtbcdn.ru/hls-vod/y8qZXW7LL4LAx7EIquSxLg/1798896506/2564/0x5000039ce8686ec9/170ab33f201c4c7982540e7b7fb19b8e.mp4.m3u8?i=1912x1080_4812&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e9
+https://river-4-439.rtbcdn.ru/hls-vod/ImCTO9DAwjlU6ywjwoLiMw/1798896509/2578/0x5000039ce85b0075/c3b760e46f1f447bbe0e10ab0a7aeba1.mp4.m3u8?i=1912x1080_4474&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e10
+https://river-4-425.rtbcdn.ru/hls-vod/iBa4-lpqV_ki3QR_IBtiUA/1798896509/2566/0x5000039ce86a0995/0822199ccdad485f809e45189a8a7bf0.mp4.m3u8?i=1912x1080_4021&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e11
+https://river-6-602.rtbcdn.ru/hls-vod/6asAu0OLYhwhmdJ72brDTg/1798896509/2624/0x5000039ce833aaf9/9a6bf9becf124df9a3ce4a51fe0094ef.mp4.m3u8?i=1912x1080_5371&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e12
+https://river-4-422.rtbcdn.ru/hls-vod/HbpIdwJzUpQedj8AGLq84w/1798896513/3352/0x5000c500e9ebfb6c/0686f925b4e1416495093a4611f0c917.mp4.m3u8?i=1912x1080_5121&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e13
+https://river-4-435.rtbcdn.ru/hls-vod/Lykh1B08ExlQ4xVexdYNzA/1798896513/3560/0x5000c500fae07121/256f968024ac4424a08b78312a0a5bb0.mp4.m3u8?i=1912x1080_5380&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s3e14
+https://river-6-601.rtbcdn.ru/hls-vod/x9nVueRbEA5okiglx1TkBQ/1798896512/2590/0x5000039ce8635881/a2cff44bcfc84cb79189e6639c960468.mp4.m3u8?i=1912x1080_5734&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s4e1
+https://river-4-454.rtbcdn.ru/hls-vod/-Zsi4ao5s5EhC5douQlELA/1798896513/2698/0x5000039ce84025e1/4426c702ff8b413d83737e498d8ba04e.mp4.m3u8?i=1912x1080_5842&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s4e2
+https://river-4-441.rtbcdn.ru/hls-vod/1_zXddVAGMzlgmSYNszHoA/1798896514/2466/0x5000c500e883ca8e/49c857af7f4f40ba8ef723b84fab365d.mp4.m3u8?i=1912x1080_4952&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s4e3
+https://river-4-456.rtbcdn.ru/hls-vod/Q7_5REOnZ0Hs9TaVAXdNWA/1798896515/3344/0x5000c500e9cc1a56/258deac801554936a8dc5f72fbf31a74.mp4.m3u8?i=1912x1080_5505&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s4e4
+https://river-4-477.rtbcdn.ru/hls-vod/mZdaxwGoOKR3LizMNSd9bA/1798896515/2512/0x5000039ce869aca5/3260bdf246984d88b932c134be086992.mp4.m3u8?i=1912x1080_5372&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s4e5
+https://river-4-473.rtbcdn.ru/hls-vod/f9c9Wk5aJOzvzOPYl2w5YQ/1798896516/1905/0x5000c500e53964cb/c6825bf231f841c99a92b3ed30f7cd23.mp4.m3u8?i=1912x1080_4780&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s4e6
+https://river-4-441.rtbcdn.ru/hls-vod/dkWCoxeJlQMR6KwXdepJtQ/1798896517/2082/0x5000c500f1e56e18/f84d3a724fd748cbbcda0454f3954e4a.mp4.m3u8?i=1912x1080_3831&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e1
+https://river-4-424.rtbcdn.ru/hls-vod/arWzJ0IOKX8DCCO1bJO5bg/1798896516/3352/0x5000c500e9ec2736/16cff6a9960e416488b47d309371a743.mp4.m3u8?i=1912x1080_3464&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e2
+https://river-4-484.rtbcdn.ru/hls-vod/XymF1DImbui5WcGq-9VHuw/1798896518/3274/0x5000c500e9d37011/7ddcbfc9a5bc4ee2a391c461bd189e08.mp4.m3u8?i=1912x1080_3069&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e3
+https://river-4-457.rtbcdn.ru/hls-vod/Ch5xoGn783ZqAXNp3_0EmA/1798896520/3554/0x5000c500e9ee63c2/6af384671eaa4ca0bc461f11195c521d.mp4.m3u8?i=1912x1080_3574&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e4
+https://river-4-452.rtbcdn.ru/hls-vod/9IXt-QwdM-MrJYbDEcTvNw/1798896520/1778/0x5000c500e499ddcd/b46644ddb449413093646c5ef1d4c6c5.mp4.m3u8?i=1912x1080_3711&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e5
+https://river-4-481.rtbcdn.ru/hls-vod/jrTCOmEJXC4lqMOV10JSRQ/1798896520/3338/0x5000c500e9ebfccf/8d6f06e82aee4c61913d495c9f7d0598.mp4.m3u8?i=1912x1080_3182&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e6
+https://river-4-416.rtbcdn.ru/hls-vod/GNDIJDjGzVEXbKNyhE1hFA/1798896521/3344/0x5000c500e9cfc1b1/d0779bdf2451445a9c87376411806f69.mp4.m3u8?i=1912x1080_3132&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e7
+https://river-4-478.rtbcdn.ru/hls-vod/4QSCrWZxl2RlOmkWJt6QQA/1798896522/3316/0x5000c500e9eb68d0/52cdf08b6bd044a6b161469b23d18bb8.mp4.m3u8?i=1912x1080_3017&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e8
+https://river-4-439.rtbcdn.ru/hls-vod/EMhF9wKSGstBvqgxqVbmVA/1798896522/3546/0x5000c500fad5fc8c/a179e429fcc5416fad410e3158f28120.mp4.m3u8?i=1912x1080_3585&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e9
+https://river-4-419.rtbcdn.ru/hls-vod/RM2FlTyojYBp1lLfEbfa3g/1798896524/3476/0x5000c500fad6b2e2/f29f820e37f74ac3bab0efa7d2709563.mp4.m3u8?i=1912x1080_3568&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e10
+https://river-4-484.rtbcdn.ru/hls-vod/naex2tD9waivtVE5n8xFOA/1798896525/3324/0x5000c500e9edebb7/f2738b4dfd2c49d99178da4c6ae674a8.mp4.m3u8?i=1912x1080_3139&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e11
+https://river-4-436.rtbcdn.ru/hls-vod/I0Dy4o_7_snXkl17E9V57g/1798896525/2698/0x5000039ce84047f9/506e058dbc894d38a3b68abc3140e93e.mp4.m3u8?i=1912x1080_3355&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e12
+https://river-4-452.rtbcdn.ru/hls-vod/1G7z38W7uQ9T1lBl3LX1Lw/1798896526/2566/0x5000039ce83805b9/b79fe8b90c5547248a3fdd87db42a427.mp4.m3u8?i=1912x1080_2764&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e13
+https://river-4-475.rtbcdn.ru/hls-vod/1Yt33lYfax_f2zEC_Wwypw/1798896527/3336/0x5000c500e9ebef97/383abc2711a047bc86d78afaa8d89386.mp4.m3u8?i=1912x1080_4132&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e14
+https://river-4-421.rtbcdn.ru/hls-vod/UdAxYPJlRHMOgFHlDKUMcQ/1798896527/2211/0x5000c500e6871d2f/740a4ed314e44e73b7ee0a527ed1a5aa.mp4.m3u8?i=1912x1080_3385&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e15
+https://river-4-421.rtbcdn.ru/hls-vod/4BR2t5oIm4ZQ022moYZO3Q/1798896528/3546/0x5000c500faeda947/6fdc9d37f5894de2bbb3a93ebde3a3fe.mp4.m3u8?i=1912x1080_3389&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e16
+https://river-4-458.rtbcdn.ru/hls-vod/4pXqoR3pY2f0zXe6m-r-zg/1798896528/3318/0x5000c500e8e8958d/88536d6c599a4866b776cdae33d3fb44.mp4.m3u8?i=1912x1080_3622&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e17
+https://river-4-435.rtbcdn.ru/hls-vod/N0mwOgbtsKxhqWeW2gA3wg/1798896529/3300/0x5000c500e9d09f00/b590c31eeab442829ab6b35e447777eb.mp4.m3u8?i=1912x1080_3661&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e18
+https://river-4-425.rtbcdn.ru/hls-vod/grW2GAH0guGcOKOkQmqqIw/1798896530/3480/0x5000c500fabf72d1/15c8c67ec719418ab86cc6afd042bfc7.mp4.m3u8?i=1912x1080_4016&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e19
+https://river-4-475.rtbcdn.ru/hls-vod/YbbluCfkd2Eqzx67j4WJPg/1798896530/2518/0x5000039ce83bb269/2bca50fabcbf499b8c26999c04dd5b98.mp4.m3u8?i=1912x1080_4139&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s5e20
+https://river-4-475.rtbcdn.ru/hls-vod/sCP3mtM1uKB5Nz-b9J9CMw/1798896532/3274/0x5000c500e9d3864e/24e6b6fd2476484f9d3b38c1c63fe6f4.mp4.m3u8?i=1912x1080_3937&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e1
+https://river-4-417.rtbcdn.ru/hls-vod/b9voryBFZ30rWpfMMdiU4Q/1798896531/2082/0x5000c500f1e54cb9/34592a9a9c994e21b253339432e8482a.mp4.m3u8?i=1912x1080_4155&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e2
+https://river-4-453.rtbcdn.ru/hls-vod/eOr6VtBBTMGk9_iZIhF_vg/1798896531/2084/0x5000c500f1e5f32e/c12b2a7decc24565a3c74201900ba502.mp4.m3u8?i=1912x1080_4899&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e3
+https://river-4-436.rtbcdn.ru/hls-vod/5XHxzyjsBN-0EQPA4Ni1Pw/1798896533/2658/0x5000039ce868e835/14bceae779c548e5ab93707ec518ce9a.mp4.m3u8?i=1912x1080_3991&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e4
+https://river-4-403.rtbcdn.ru/hls-vod/jR9tx8VoFvE6jSLL7kgwGw/1798896533/3588/0x5000c500fad6b4b4/02ef75435d3b4faaa736ce31e003182f.mp4.m3u8?i=1912x1080_3791&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e5
+https://river-4-481.rtbcdn.ru/hls-vod/sARxraRfytMFZjSNdLZTsQ/1798896533/2512/0x5000039ce83a1129/e0fd630e3db846bdb2e13f53652816c0.mp4.m3u8?i=1912x1080_3296&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e6
+https://river-4-481.rtbcdn.ru/hls-vod/gT8oNgDUavx3PsI6ZhJAcQ/1798896535/3584/0x5000c500faed138c/3b29f56acb4248c48267f759b61af9ca.mp4.m3u8?i=1912x1080_3336&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e7
+https://river-4-478.rtbcdn.ru/hls-vod/XUzJ6OwBxWLIU6OR08hN6A/1798896535/3558/0x5000c500fae37542/98e8bf5f9a354e5f857dda6c660b7160.mp4.m3u8?i=1912x1080_4287&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e8
+https://river-6-606.rtbcdn.ru/hls-vod/xADXJcBoPCQJjf8jupHRLg/1798896535/2177/0x5000c500e72ad03d/f36e5939b3cf473f8169329abf784c7e.mp4.m3u8?i=1912x1080_3863&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e9
+https://river-4-419.rtbcdn.ru/hls-vod/INnnbgJCYCQPsjOWcALM_A/1798896536/1893/0x5000c500dc5c615e/bd493a495f3744c4895be7e8eb9618db.mp4.m3u8?i=1912x1080_4517&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e10
+https://river-6-602.rtbcdn.ru/hls-vod/fSU4XM7v3uBSMvHS8QvF0g/1798896537/3598/0x5000c500fa786ea1/3bec18b384a241949ad079a91408c6a8.mp4.m3u8?i=1912x1080_3711&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e11
+https://river-4-478.rtbcdn.ru/hls-vod/AA2iKxHp-K6h4aJg-L7bbQ/1798896536/2199/0x5000c500e6649bd8/05d18fc662c34afda046d4f59f7ea49c.mp4.m3u8?i=1912x1080_4613&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e12
+https://river-4-454.rtbcdn.ru/hls-vod/tQU5AXmJA8DTdqJhmAKGpg/1798896541/3488/0x5000c500faed6181/13b962d5741343c9abf9564f77c91c14.mp4.m3u8?i=1912x1080_3653&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e13
+https://river-4-452.rtbcdn.ru/hls-vod/iGwX2uhyVxhDXWS-YFlftg/1798896539/3328/0x5000c500e9ebbdaa/ab45e629070b4f0eb5cbbb33372cd4d8.mp4.m3u8?i=1912x1080_4279&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e14
+https://river-4-452.rtbcdn.ru/hls-vod/4nF39BN8CIoEaXNIEsjdtA/1798896539/2684/0x5000039ce8694c2d/5d9498d428e94bee9c6a8ab823ffa9c2.mp4.m3u8?i=1912x1080_4847&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e15
+https://river-6-603.rtbcdn.ru/hls-vod/5okzn6u2YghlVg-6cSt-iw/1798896540/3360/0x5000c500fa77967d/bf1d5f294a194871ac3cedb5c29761cb.mp4.m3u8?i=1912x1080_3789&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e16
+https://river-4-439.rtbcdn.ru/hls-vod/zC8k6o40nF77Dsw9zO7HzA/1798896541/2464/0x5000c500e883efb1/a4aa7f8d939f4170bfefa20642e9235c.mp4.m3u8?i=1912x1080_4578&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e17
+https://river-4-438.rtbcdn.ru/hls-vod/Lz_cUoGZs_hFRQJE0EMxWA/1798896542/3490/0x5000c500fadfd88a/fe99d2ba68db4c67b88eb330b4b32621.mp4.m3u8?i=1912x1080_3509&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e18
+https://river-4-451.rtbcdn.ru/hls-vod/8kL-ke-uPNQKk-go0K4L_A/1798896543/3332/0x5000c500e9ebf17d/cb76e6be77814504bbcca7d8c0b1aedf.mp4.m3u8?i=1912x1080_3584
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e19
+https://river-4-453.rtbcdn.ru/hls-vod/ICpPX0I1JuaJOTIaZmBhLA/1798896544/2704/0x5000039ce863f7d9/227d22d1e00e44f282f1ce13781a7d17.mp4.m3u8?i=1912x1080_4333&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s6e20
+https://river-4-422.rtbcdn.ru/hls-vod/8EgP5KlTmH1EEarFads7CA/1798896543/3484/0x5000c500fadef0cb/dfc3a4ca5eda4ce8a4ac737e81527e9a.mp4.m3u8?i=1912x1080_3957&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e1
+https://river-4-427.rtbcdn.ru/hls-vod/FCeQgyMJ-7_PHf33r5Q-3Q/1798896546/3486/0x5000c500fad6766b/6dfce005f3b84fab967cd48b6bfdcd6c.mp4.m3u8?i=1912x1080_4096&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e2
+https://river-4-454.rtbcdn.ru/hls-vod/CMJSFSYriQ-4T2egSjJmBA/1798896546/2700/0x5000039ce869409d/bd05c20bbe2d4cba8efa902dbffe39be.mp4.m3u8?i=1912x1080_4925&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e3
+https://river-4-472.rtbcdn.ru/hls-vod/jgJ3CnctV_IWDONgTWnhEg/1798896548/3584/0x5000c500faed34ec/ee2b4afe7e3d4871902b79d702b6b89b.mp4.m3u8?i=1912x1080_6736
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e4
+https://river-6-603.rtbcdn.ru/hls-vod/pNRRIAC0Wy0-jHuBmskh-Q/1798896548/3578/0x5000c500e9cf525c/959d8368ad3a4f9b9b38a6bef50cb461.mp4.m3u8?i=1912x1080_4686&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e5
+https://river-4-435.rtbcdn.ru/hls-vod/XJeGNpGv1dOSnRuxZ6lqpQ/1798896550/2476/0x5000c500e883b5fc/c1e2e443164547be9bffe210125b29d6.mp4.m3u8?i=1912x1080_4794&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e6
+https://river-4-473.rtbcdn.ru/hls-vod/Z2Ql48yRJlWkLTi6Ly3UVw/1798896552/2219/0x5000c500e83a7948/a29aa3dea2234c4db24a043513f3ff65.mp4.m3u8?i=1912x1080_5586&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e7
+https://river-4-411.rtbcdn.ru/hls-vod/sY1UrbrQX1cvFRrN1tDExQ/1798896553/3548/0x5000c500e9ed2216/549d7b94439a4519ab425b748c47c891.mp4.m3u8?i=1912x1080_4857&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e8
+https://river-4-473.rtbcdn.ru/hls-vod/K08hLI_KMYGe64CuEbDbdQ/1798896555/2502/0x5000039ce83800e1/437cbde50f3749a192efdc2f9102f1a6.mp4.m3u8?i=1912x1080_7307&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e9
+https://river-4-481.rtbcdn.ru/hls-vod/iexYZmS8wLIjSbTBsHhNoQ/1798896556/3260/0x5000c500e9cfb812/1b7c6b005c644d61b1fa066114928847.mp4.m3u8?i=1912x1080_5574&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e10
+https://river-4-477.rtbcdn.ru/hls-vod/BWj6hbgeEXMiIjjcspDTxw/1798896556/2602/0x5000039ce83bf44d/5afe64d00d374a52a36bd2fec6ed743e.mp4.m3u8?i=1912x1080_5497&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e11
+https://river-4-480.rtbcdn.ru/hls-vod/4Za287u51V3nzdaU2HHLPw/1798896557/3586/0x5000c500faeb8060/571ab826eda0421a98576ffacdf991da.mp4.m3u8?i=1912x1080_5390
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e12
+https://river-4-453.rtbcdn.ru/hls-vod/aO6CsKxRAaGLOpIbKfuSKQ/1798896558/3548/0x5000c500fad6b4d6/2afb5b2999de4063864c440fec403a85.mp4.m3u8?i=1912x1080_7023&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e13
+https://river-6-601.rtbcdn.ru/hls-vod/eF04NBjBfpe6Zv0PBG8fDw/1798896560/2458/0x5000c500e8834a4a/1b2d5d0e59a84edcbaf53dd88cb68913.mp4.m3u8?i=1912x1080_4268&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e14
+https://river-4-423.rtbcdn.ru/hls-vod/13wo9U0xeYTnMPVMkLDD0Q/1798896561/2654/0x5000039ce868ea15/6977863ec81342259de7fec0e50d058d.mp4.m3u8?i=1912x1080_5451&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e15
+https://river-4-423.rtbcdn.ru/hls-vod/DdbJr0gtTEDt8526KprBtw/1798896562/3548/0x5000c500fad7efb5/95def79778f74516ad6a2f540103cd1a.mp4.m3u8?i=1912x1080_5771&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e16
+https://river-4-411.rtbcdn.ru/hls-vod/YwyZNkaqDwnyKG-V6_B7jA/1798896562/3314/0x5000c50074475d45/b31297ddc215406b827f6c45bce26434.mp4.m3u8?i=1912x1080_5578&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e17
+https://river-4-437.rtbcdn.ru/hls-vod/j1y_F5ko7Ivsm1GWbatuAA/1798896564/3270/0x5000c500e9fdb5c4/225f8538eed049da96260ff3fadfaa27.mp4.m3u8?i=1912x1080_4660&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e18
+https://river-4-472.rtbcdn.ru/hls-vod/M7m-6LZzhgjR9BSIzS03cQ/1798896565/2504/0x5000039ce83838a1/ec770f8f535c439ba4924b212fa7aa1a.mp4.m3u8?i=1912x1080_6110&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e19
+https://river-4-477.rtbcdn.ru/hls-vod/-SV25QSJbOhdu2bNlCyyEQ/1798896566/3482/0x5000c500fadea60d/8818553e85de435095829c8af3c186d9.mp4.m3u8?i=1912x1080_5640&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s7e20
+https://river-6-606.rtbcdn.ru/hls-vod/P9RTKSf3hTSwQWlokPbYAw/1798896566/2185/0x5000c500e4fbc693/49c58822326d4869976bd8f0dbbc6a49.mp4.m3u8?i=1912x1080_5795&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e1
+https://river-4-422.rtbcdn.ru/hls-vod/hFMzc0f_BkNSl9PS5YIKXg/1798896569/2209/0x5000c5007446cc51/d64d580eedd2474f8b42a3ba5dd1420b.mp4.m3u8?i=1912x1080_4727&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e2
+https://river-4-427.rtbcdn.ru/hls-vod/q3Hw_6nzHjKKF8sXnb5m0g/1798896571/3482/0x5000c500fae06cf8/cfbb43181a15436e981feb1a884c2b32.mp4.m3u8?i=1912x1080_4316&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e3
+https://river-4-475.rtbcdn.ru/hls-vod/Yw9IlCKPS_imY1hxP6am8A/1798896570/2680/0x5000039ce8636935/e60839eb00c44a4a973abe8f1de58b79.mp4.m3u8?i=1912x1080_4185&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e4
+https://river-4-475.rtbcdn.ru/hls-vod/mgUpH6t0md7h-pT7CBMtZA/1798896572/3490/0x5000c500faeec063/ee43db6caa31416d8c3d33d234173eeb.mp4.m3u8?i=1912x1080_6867&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e5
+https://river-4-472.rtbcdn.ru/hls-vod/fZpXkUF2EXzwVlcgSkJRLw/1798896575/2476/0x5000c500e883c2a7/86a39a24c18349f4b920f157ec63edd2.mp4.m3u8?i=1912x1080_4279&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e6
+https://river-4-454.rtbcdn.ru/hls-vod/CYlkSSaP1rKs9jTD5FdZkg/1798896574/2696/0x5000039ce8636b1d/8f4162c0ec7b4d22aa0e51c30505510a.mp4.m3u8?i=1912x1080_5373&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e7
+https://river-4-457.rtbcdn.ru/hls-vod/x6J_sYqIpSHWa9Px5HrL2g/1798896575/3486/0x5000c500fad315fa/01abd2041ab344ab90479b9d5a55e833.mp4.m3u8?i=1912x1080_4555&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e8
+https://river-6-603.rtbcdn.ru/hls-vod/6nl2_F9PXA_wOD9OiNiyDw/1798896576/2592/0x5000039ce83bba31/ae8dcd98b51b436292dfe197605010b1.mp4.m3u8?i=1912x1080_4476&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e9
+https://river-4-422.rtbcdn.ru/hls-vod/Dxi24NE0kq3ItinNHAWHAg/1798896578/2682/0x5000039ce833ae09/bc0e8c7700a945d5a7b5e2dd551cf83d.mp4.m3u8?i=1912x1080_5038&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e10
+https://river-4-475.rtbcdn.ru/hls-vod/1VXo6G3-mOY2ouM_elet3g/1798896577/2082/0x5000c500f1e527ab/e77fbddc441040f4af2a53698d603c57.mp4.m3u8?i=1912x1080_3797&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e11
+https://river-4-479.rtbcdn.ru/hls-vod/6Js3LuckCLHZUPyZrrZmug/1798896579/2074/0x5000c500f1e54dd9/7b789f7b894b4954934437788f38187f.mp4.m3u8?i=1912x1080_5122&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e12
+https://river-4-438.rtbcdn.ru/hls-vod/QTn6KsTZB5NqKifO1p-yoA/1798896581/3264/0x5000c500e9edea60/568ef279dbe546beb53ee5b2f6d87605.mp4.m3u8?i=1912x1080_4675&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e13
+https://river-4-477.rtbcdn.ru/hls-vod/hau2CoH1M1aSQOPPmzc1Dw/1798896580/3492/0x5000c500fae07747/0fcbdc5bd54c4639839e55d1bd2229a7.mp4.m3u8?i=1912x1080_4852&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e14
+https://river-4-455.rtbcdn.ru/hls-vod/9bkat6QJljZjwApqqNA0mQ/1798896581/3354/0x5000c500e9cf1f9e/9f2f66e75f6f4092bdcf974336e73c66.mp4.m3u8?i=1912x1080_4803&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e15
+https://river-4-453.rtbcdn.ru/hls-vod/aBeTEg2IdCLFxAPH63vhgw/1798896585/3486/0x5000c500faecdd6e/49868141ef35449ebdc9f630a8febf6b.mp4.m3u8?i=1912x1080_4238&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e16
+https://river-4-481.rtbcdn.ru/hls-vod/19OmnHwzW3Q-XWMv6Tq68Q/1798896585/3548/0x5000c500fade8d28/23bdbba958ea4bd8975f20193e4abdbf.mp4.m3u8?i=1912x1080_3982&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e17
+https://river-4-483.rtbcdn.ru/hls-vod/Lu9yGsFnUwhgukjt1ksjAw/1798896586/3544/0x5000c500fae07160/eb0bfa2a307d4060bc8c0a48b8d5d6e0.mp4.m3u8?i=1912x1080_4822&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e18
+https://river-4-411.rtbcdn.ru/hls-vod/FLixUIxd0oNYjk9TevCYgw/1798896586/2235/0x5000c5007446d3cc/e96e7d11a05749c3bbc28ab478a29f6d.mp4.m3u8?i=1912x1080_3797&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e19
+https://river-4-423.rtbcdn.ru/hls-vod/9wBrnadQnUgz1J7KoFHvlA/1798896587/2227/0x5000c5007446b2c6/62f07b77785444589705b742264ec670.mp4.m3u8?i=1912x1080_4262&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s8e20
+https://river-4-455.rtbcdn.ru/hls-vod/IK8MGPM_sRVCPBqwyNRQew/1798896588/2518/0x5000039ce83ac501/37ac624ef20841f2bafdeda38095ce73.mp4.m3u8?i=1912x1080_4394&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e1
+https://river-4-424.rtbcdn.ru/hls-vod/mtca11IwaoPjSRNLYPgyqw/1798896589/2572/0x5000039ce8397509/9fe5087bfcd343a5acb894bb6fb6a52a.mp4.m3u8?i=1912x1080_4383&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e2
+https://river-4-477.rtbcdn.ru/hls-vod/bIdRT_3oo80FVaCMu0MB7g/1798896590/3584/0x5000c500fada29c6/f9ad566f26c4419abffd325470b08632.mp4.m3u8?i=1912x1080_4245&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e3
+https://river-4-480.rtbcdn.ru/hls-vod/8L4V6QW_vLubpigF4syu3g/1798896590/2201/0x5000c5007446d3dc/fc7da7cb995e4741b4bb8b0b945c5b80.mp4.m3u8?i=1912x1080_4957&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e4
+https://river-4-454.rtbcdn.ru/hls-vod/gtx0ZSI_2_t7viBKpb0Cog/1798896591/2642/0x5000039ce868f299/f5aec252476a4338a9b29c40284345a0.mp4.m3u8?i=1912x1080_4237&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e5
+https://river-4-424.rtbcdn.ru/hls-vod/l6e-XKpvs1pVAhV4Ts7hfw/1798896592/3324/0x5000c500e9ebd90e/4c6b940a2a26417e850bd65fe9f51c1f.mp4.m3u8?i=1912x1080_4900&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e6
+https://river-4-435.rtbcdn.ru/hls-vod/9eUScrPNgFGOo8jFLMkXDw/1798896592/2644/0x5000039ce838d1b9/462edfee5e554d8497c42533f5e0a70b.mp4.m3u8?i=1912x1080_4013&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e7
+https://river-4-478.rtbcdn.ru/hls-vod/d_7Oo4lgX8IrsPZ4IkfeWA/1798896593/2074/0x5000c500f1e55beb/6028a35c41a74b94bdd3d53a4a3ec262.mp4.m3u8?i=1912x1080_4388&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e8
+https://river-4-481.rtbcdn.ru/hls-vod/lUB4BAbiS_eSmqRGw8xeXg/1798896593/2648/0x5000039ce83b9fad/6db8fef41eb848a0b671409a6cb067f7.mp4.m3u8?i=1912x1080_4487&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e9
+https://river-4-438.rtbcdn.ru/hls-vod/8GvtreknHzD8tMuCzELmEw/1798896594/3544/0x5000c500fae414d9/53aeaa1182a94aa98b5e970f8205165c.mp4.m3u8?i=1912x1080_3617&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e10
+https://river-4-435.rtbcdn.ru/hls-vod/SFp-sKw0D09hEidoA8hLJQ/1798896595/3486/0x5000c500faece860/d5eed5361a354e9f9cd0304960b29d2e.mp4.m3u8?i=1912x1080_4342&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e11
+https://river-4-473.rtbcdn.ru/hls-vod/HALj4BWaGrCMHMZdAGF0-g/1798896597/3274/0x5000c500e9daa3ff/8c0738dc441e4e49b3cb97827270a9e7.mp4.m3u8?i=1912x1080_4459&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e12
+https://river-4-452.rtbcdn.ru/hls-vod/mODrpst313nGPxzJxdiuwQ/1798896597/3492/0x5000c500fad9db7b/c7acd0aeeb0b404cbb4b10ad5a716de8.mp4.m3u8?i=1912x1080_4258&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e13
+https://river-4-478.rtbcdn.ru/hls-vod/jFxlVOsIv_Be6bc9PTuWJQ/1798896599/2694/0x5000039ce87038f9/1417755591ea4519b1a9a69e9a5c982a.mp4.m3u8?i=1912x1080_3671&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e14
+https://river-4-438.rtbcdn.ru/hls-vod/9uCSflEkWcgvghIEfeiXYA/1798896601/3478/0x5000c500fadfd02d/38aa83f9acac45f68c699d3328a92a10.mp4.m3u8?i=1912x1080_3883&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e15
+https://river-4-484.rtbcdn.ru/hls-vod/8jVMeL76rMAVOZffiHSSaQ/1798896600/3480/0x5000c500fadfb242/2f243e41bfe745fa87177be271fe9414.mp4.m3u8?i=1912x1080_3984&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e16
+https://river-4-439.rtbcdn.ru/hls-vod/9AVnxiNtrnYktJqxqgypVw/1798896601/3322/0x5000c500e9cf2b28/5ad0236853414f50b99696a8d6c123b6.mp4.m3u8?i=1912x1080_4108&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e17
+https://river-4-424.rtbcdn.ru/hls-vod/8lg3dLmNrliztwClS1VvYQ/1798896602/2996/0x5000c500e9ce289c/21e69f529b404392a32a83a4262a6ccf.mp4.m3u8?i=1912x1080_4141&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e18
+https://river-4-451.rtbcdn.ru/hls-vod/uaAIgchVyw0VM4xaZV7tfQ/1798896602/2223/0x5000c500e74ea6c5/4a154b1de9f245ed9da513944b4cadf7.mp4.m3u8?i=1912x1080_3883&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e19
+https://river-4-483.rtbcdn.ru/hls-vod/bCEgY65wkwyxaOoBDiT_Sw/1798896602/3350/0x5000c500fa6e7e72/52ac07cd10de4268a8eecc7562b7a6b9.mp4.m3u8?i=1912x1080_3670&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s9e20
+https://river-4-421.rtbcdn.ru/hls-vod/Um4y3P0Mjw3i26HpGOlMMw/1798896604/2464/0x5000c500e883f3df/d3cc03ab17ba4843b499def540a3cf9c.mp4.m3u8?i=1912x1080_4324&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e1
+https://river-4-456.rtbcdn.ru/hls-vod/fbs7pGK2tHawtW4lXEI_eA/1798896604/2614/0x5000039ce83ad421/c1109e9dbd45419cb98f5c39f5210f6d.mp4.m3u8?i=1912x1080_4895&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e2
+https://river-4-416.rtbcdn.ru/hls-vod/obUHDifQYTHqPDXUeJLLlw/1798896604/3476/0x5000c500fae0aad0/112edad87d0f46be82ddbde4f749918c.mp4.m3u8?i=1912x1080_5798&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e3
+https://river-4-456.rtbcdn.ru/hls-vod/kBtHBaaBNKAf_pfFxoiYpA/1798896606/1889/0x5000c500e4c99024/15981f6e9d9c4ff08897dfb9c7695891.mp4.m3u8?i=1912x1080_5629&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e4
+https://river-4-480.rtbcdn.ru/hls-vod/7UxOqCxzbIYGMZIpWeOj2Q/1798896606/2082/0x5000c500f1db521c/2a4de2e16673483bb1e62dbfb7d937b3.mp4.m3u8?i=1912x1080_7107&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e5
+https://river-4-480.rtbcdn.ru/hls-vod/SpC7nZ0ZzQIZhgt111gYyw/1798896607/2462/0x5000c500e8833acc/dc8117dabd204c0dba215e2057cfff57.mp4.m3u8?i=1912x1080_5765&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e6
+https://river-4-479.rtbcdn.ru/hls-vod/e1cSuPlkA1d6Q38or8ThTw/1798896608/3352/0x5000c500e9ebb653/5a4e5e9ec79342d9a0a7c2a0c478f34a.mp4.m3u8?i=1912x1080_6210&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e7
+https://river-4-427.rtbcdn.ru/hls-vod/Cfbh-Na69-FI22gKsXa3KA/1798896609/3588/0x5000c500fad826fa/b940cd8a1ed242d1a6b78701b5566bfc.mp4.m3u8?i=1912x1080_4692&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e8
+https://river-4-403.rtbcdn.ru/hls-vod/fYrtb7-0DDfxW2ki3NdoIg/1798896608/3586/0x5000c500fad8da56/d71a62188d6a4387a1d273aecc8dff07.mp4.m3u8?i=1912x1080_6825&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e9
+https://river-4-435.rtbcdn.ru/hls-vod/_LRAVVGrE7FeRo8R5FWzPw/1798896615/3542/0x5000c500faeb8dc0/33b182d6de6946d485c549c0ae74ca42.mp4.m3u8?i=1912x1080_4911&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e10
+https://river-4-421.rtbcdn.ru/hls-vod/hqFItFIJjJ-oLctGg99nmQ/1798896614/3478/0x5000c500faece78e/f8f75a62efbc427cacb16e5959555f77.mp4.m3u8?i=1912x1080_4645&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e11
+https://river-4-423.rtbcdn.ru/hls-vod/SCwTH-hYEhfsRWzNJhyBig/1798896621/3584/0x5000c500faece80b/cac82842790b452e98ad6f241063b999.mp4.m3u8?i=1912x1080_5538&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e12
+https://river-4-458.rtbcdn.ru/hls-vod/I-Z1EzCq8LDNJbhXq61BsA/1798896618/3476/0x5000c500fadee99e/3e0eec05a5c04a14a6baadef8d8d786a.mp4.m3u8?i=1912x1080_5466&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e13
+https://river-4-456.rtbcdn.ru/hls-vod/-mjnbNHxeyUew3Mx8Ohrsw/1798896617/2692/0x5000039ce83aa521/e9110f21d7074c25869665b9f66603a0.mp4.m3u8?i=1912x1080_5171&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e14
+https://river-4-455.rtbcdn.ru/hls-vod/8OvdLYUocKIJDVx_KPodhQ/1798896619/3490/0x5000c500fadecd83/0512c96a106747b4a23d0e29e92442c5.mp4.m3u8?i=1912x1080_5031&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e15
+https://river-4-479.rtbcdn.ru/hls-vod/lYfmZ53-701cMfym3PHZ6g/1798896621/3554/0x5000c500fad9544b/023763b3727749d7b1da8c1503a3462a.mp4.m3u8?i=1912x1080_5376&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e16
+https://river-4-458.rtbcdn.ru/hls-vod/0cKIAGiYaMZTtNOaYlRKPQ/1798896621/3550/0x5000c500fae7be3c/43b3883b1c3a47fba556275175120de7.mp4.m3u8?i=1912x1080_4636&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e17
+https://river-4-473.rtbcdn.ru/hls-vod/DcjigbzvlayoGEKPE68ERg/1798896623/3586/0x5000c500fae03dd7/da439f07560147a5ba2842bd17871ab4.mp4.m3u8?i=1912x1080_5005&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e18
+https://river-4-453.rtbcdn.ru/hls-vod/5p6wBb7ujKVwLH7yAMxvxA/1798896623/3270/0x5000c500dbee091a/e4ac5993e335436db5e0522ea0241300.mp4.m3u8?i=1912x1080_5378&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e19
+https://river-4-419.rtbcdn.ru/hls-vod/Fb9UcVITPxfF_qpO-rFX_A/1798896623/3542/0x5000c500faece7b4/7c19f77897de46c684dbdc5fd7dd690f.mp4.m3u8?i=1912x1080_5640&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s10e20
+https://river-4-484.rtbcdn.ru/hls-vod/1-dCf6gc5UC-ZLp7rgwuJQ/1798896625/2201/0x5000c50074465536/0c34bc5a05ab4db2b0ba99a625ef5b1a.mp4.m3u8?i=1912x1080_6097&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e1
+https://river-4-435.rtbcdn.ru/hls-vod/OE2szCbN9FxL0nGpC7cL2g/1798896625/3588/0x5000c500fad7622f/86307de73d0f4f2cb8851e449f56f953.mp4.m3u8?i=1912x1080_4626&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e2
+https://river-4-440.rtbcdn.ru/hls-vod/ZtVK4OeDsuuILth9s5cr-A/1798896629/3554/0x5000c500fad7d158/b64bccc178e34db5b79c05b3eb71fb77.mp4.m3u8?i=1912x1080_5967&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e3
+https://river-4-424.rtbcdn.ru/hls-vod/FKGgAYXjhErJ2w-Bp8zv_g/1798896634/1889/0x5000c500e4dcacf6/8b679bb3d6304f2b807da07c5bc5638f.mp4.m3u8?i=1912x1080_6609&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e4
+https://river-4-479.rtbcdn.ru/hls-vod/WnPE3u1BBck4b7Hjptqylg/1798896631/3484/0x5000c500fadcd482/b0586099ddc140d69f35ae5e4fe51ffe.mp4.m3u8?i=1912x1080_5687&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e5
+https://river-4-438.rtbcdn.ru/hls-vod/7_ZvVdjSoWMYthius9FqkQ/1798896634/3350/0x5000c500e9ebc96d/8303bc17747949c594e48f1d8031df93.mp4.m3u8?i=1912x1080_4354&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e6
+https://river-4-483.rtbcdn.ru/hls-vod/rLMztqKPNnvrO9TX9TOnRQ/1798896634/3482/0x5000c500fad8ef6f/66954ea688474ad4b0085a99c9b2ca89.mp4.m3u8?i=1912x1080_4803&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e7
+https://river-4-452.rtbcdn.ru/hls-vod/Bl3coRDM9i4r6VO4TDpnqw/1798896636/3272/0x5000c500e9ebfdf1/300b69e440dd450d8595e2e53284d7cc.mp4.m3u8?i=1912x1080_5629&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e8
+https://river-4-484.rtbcdn.ru/hls-vod/G5iGpNiJXPufuaS2V66eTA/1798896635/2476/0x5000c500e883b02d/1077f928e54e41bda3c09fb713e86be6.mp4.m3u8?i=1912x1080_6880&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e9
+https://river-4-455.rtbcdn.ru/hls-vod/ontkLs-3v5oOESzAshTEzw/1798896636/2229/0x5000c500e74ea141/e26381079c1f4d859a916b9ac935a8eb.mp4.m3u8?i=1912x1080_5469&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e10
+https://river-4-428.rtbcdn.ru/hls-vod/orhaZ3NeJW3zsgBcNqNPTw/1798896637/2476/0x5000c500e882ac06/7e1439eba1784d5b920b4ea4cdf01f3e.mp4.m3u8?i=1912x1080_5766&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e11
+https://river-4-423.rtbcdn.ru/hls-vod/P-LaPxWNUERkFYLHXTGDPA/1798896637/3482/0x5000c500fadea60d/e58f198912424834888bacd2d5ab29a5.mp4.m3u8?i=1912x1080_5230&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e12
+https://river-4-477.rtbcdn.ru/hls-vod/9bhgTqpD9fbf0Hgd8wr2Ng/1798896638/3296/0x5000c500e9d380e7/15bb64d23f9144f0a8290650f262d5fc.mp4.m3u8?i=1912x1080_4886&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e13
+https://river-4-436.rtbcdn.ru/hls-vod/SELEcReAFiJU103M0GnAcg/1798896645/2082/0x5000c500f1dd7a71/eb0263b029f14419889ba4a175e506dc.mp4.m3u8?i=1912x1080_5639&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e14
+https://river-4-472.rtbcdn.ru/hls-vod/0n0c1MNGZacwLyOFxnJCLA/1798896642/3272/0x5000c500e9e376b6/99ecbb9680de441392501b05a52d1225.mp4.m3u8?i=1912x1080_4924&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e15
+https://river-4-456.rtbcdn.ru/hls-vod/smk_qmhPGiFJzz0Javi6iw/1798896643/2654/0x5000039ce830587d/1d4d88d6ebb74f59ad07a98f3460419d.mp4.m3u8?i=1912x1080_4936&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e16
+https://river-4-451.rtbcdn.ru/hls-vod/RXOd2UPlj5HbzTPA5UCTyA/1798896644/3478/0x5000c500fae0adda/960cf8137df74e139eea584ae471d334.mp4.m3u8?i=1912x1080_4557&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e17
+https://river-4-480.rtbcdn.ru/hls-vod/tGCtipBhq_2yLPe0r5YmVg/1798896645/3590/0x5000c500faeb80da/801c791b1cf546f783e5eea8c9d09eaf.mp4.m3u8?i=1912x1080_4805&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e18
+https://river-4-477.rtbcdn.ru/hls-vod/TZ-iNPJbCXEEnHlfMlwWug/1798896646/3302/0x5000c500e9d37f60/46c0c3d1bd404b239bedfa0c2291869f.mp4.m3u8?i=1912x1080_5046&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e19
+https://river-4-428.rtbcdn.ru/hls-vod/LCcGmju4IVqT8WFjrhZiFg/1798896647/3482/0x5000c500faec9552/ac136969099c4a0787c9f0ee730f53b7.mp4.m3u8?i=1912x1080_5033&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s11e20
+https://river-4-452.rtbcdn.ru/hls-vod/SJ1TkBRBoClJ-ESg1MEy2A/1798896647/3548/0x5000c500fae37160/5a3547ab42ee465ab378cf2f59ad9d15.mp4.m3u8?i=1912x1080_5526&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e1
+https://river-4-424.rtbcdn.ru/hls-vod/8SRBR6kIKQTOKQZ7BsbaOQ/1798896648/2608/0x5000039ce83803f1/4abc084422944997a3c14201cf4db006.mp4.m3u8?i=1912x1080_5699&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e2
+https://river-4-478.rtbcdn.ru/hls-vod/lHF8l4Px3YPxgdfvCVVfvQ/1798896649/3480/0x5000c500fabf72d1/7468bec3496a4765bd2faf57f166f06d.mp4.m3u8?i=1912x1080_5478&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e3
+https://river-4-441.rtbcdn.ru/hls-vod/94jUAEUXwk6I-VXyR_v6UQ/1798896650/2476/0x5000c500e883c2a7/07e07ea6c7b24e3390b7f73348ac8c11.mp4.m3u8?i=1912x1080_4739&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e4
+https://river-4-419.rtbcdn.ru/hls-vod/Uv9N9ceipP0odkvixTnTXQ/1798896650/3588/0x5000c500faed339c/216eba0864d4491bb3b65c473307dc40.mp4.m3u8?i=1912x1080_6844&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e5
+https://river-4-439.rtbcdn.ru/hls-vod/587vrSmPZPaPtVxklMxIww/1798896651/2520/0x5000039ce838288d/efbaeb0c93d64d1287de14c5b9829fe5.mp4.m3u8?i=1912x1080_4857&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e6
+https://river-4-483.rtbcdn.ru/hls-vod/TxlTj7tWICGYTLOZGCg30g/1798896651/2690/0x5000039ce860d5c5/90850c73738640d784c38d382447c5e9.mp4.m3u8?i=1912x1080_4984&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e7
+https://river-4-440.rtbcdn.ru/hls-vod/cHFkrPj6f7gC8V15xFYOzQ/1798896652/3484/0x5000c500fadcd482/50d6de4b2adc47ebade785a1918e6ea9.mp4.m3u8?i=1912x1080_5404&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e8
+https://river-4-427.rtbcdn.ru/hls-vod/A0wn4a_fdMfVLnabn5Epqw/1798896652/3550/0x5000c500faed3200/02bdd9ad4c3043ce885d7df74aeea1e5.mp4.m3u8?i=1912x1080_4697&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e9
+https://river-4-478.rtbcdn.ru/hls-vod/nX9JrwfIEtdSEY6miCxzrQ/1798896653/3266/0x5000c500e9ee11e8/227a5691bd0348b5a15cc495fc264a07.mp4.m3u8?i=1912x1080_4724&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e10
+https://river-6-606.rtbcdn.ru/hls-vod/5Uhrk6Wzj-eEnxjH11sklA/1798896653/2592/0x5000039ce8694d69/bba7dd70cf8d4765a787e7d1719e1567.mp4.m3u8?i=1912x1080_5084&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e11
+https://river-4-475.rtbcdn.ru/hls-vod/qPVGS2KGVDUrVyZzrJ5PMQ/1798896655/2502/0x5000039ce8703c2d/fbc6aa7b6991430fadcd4e387cfa1bb7.mp4.m3u8?i=1912x1080_6486&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e12
+https://river-4-439.rtbcdn.ru/hls-vod/RuqvMz71Z5BjS2CbWbjPcw/1798896656/2518/0x5000039ce868e7e5/f6d835455a3e4090baf352c87209d740.mp4.m3u8?i=1912x1080_4940&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e13
+https://river-4-452.rtbcdn.ru/hls-vod/3qVeqAcu_CU8PUZQVrt4vQ/1798896656/3560/0x5000c500fad9dba7/ecdaa772859942b9879590a178721a38.mp4.m3u8?i=1912x1080_5703&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e14
+https://river-4-419.rtbcdn.ru/hls-vod/lNwon5mwsr1GTXa3RJkqXw/1798896658/2614/0x5000039ce8635f79/f79e1491505a47f8a9f897d5bf05bfb6.mp4.m3u8?i=1912x1080_5253&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e15
+https://river-4-440.rtbcdn.ru/hls-vod/hlZAMtk5NHBLN0ocVE9zXA/1798896658/3482/0x5000c500faeceaca/950e1c81a496420ebe73e8198f24cb0e.mp4.m3u8?i=1912x1080_5107&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e16
+https://river-4-437.rtbcdn.ru/hls-vod/t3i5UHCMHH6ooCGqhk5pLQ/1798896660/3590/0x5000c500faec9879/d6447e9d62194f96a7cb3677aa85e38c.mp4.m3u8?i=1912x1080_5904&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e17
+https://river-4-477.rtbcdn.ru/hls-vod/FSuMyUoF6MOG-RM3Ao1Uhw/1798896660/3550/0x5000c500fae03cdb/b2280c7c38fa4e81bb337cbe1d2d8eac.mp4.m3u8?i=1912x1080_5422&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e18
+https://river-4-457.rtbcdn.ru/hls-vod/i6bldNa0NU70MSJDqMXGFg/1798896660/2474/0x5000c500e8841305/5cfd61e3857547f1a9a429dd25460ac5.mp4.m3u8?i=1912x1080_5604&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e19
+https://river-4-425.rtbcdn.ru/hls-vod/nNaCI8mw576V_xHt2tnRLQ/1798896661/3482/0x5000c500faed32d7/0dc6194d7ace416cb3e9e4ed8f13b40d.mp4.m3u8?i=1912x1080_5584&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s12e20
+https://river-4-481.rtbcdn.ru/hls-vod/mIJI2arvMvc1OAOiZF0nfg/1798896661/2074/0x5000c500f1e55beb/afc06f6bf9ab4a25b90d613500451178.mp4.m3u8?i=1912x1080_5296&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e1
+https://river-4-472.rtbcdn.ru/hls-vod/1c5mPOxx_7LuUKpcPiowuA/1798896661/3270/0x5000c500744757e8/c36f83c0ef68454484623db2b6b33e0e.mp4.m3u8?i=1912x1080_4468&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e2
+https://river-4-422.rtbcdn.ru/hls-vod/hlMob3Bg9vBofUftK6aVqA/1798896663/1899/0x5000c500dc5aeead/7720ce6ae7844a2d8747bd030158c959.mp4.m3u8?i=1912x1080_6098&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e3
+https://river-6-602.rtbcdn.ru/hls-vod/pKCN_2Uvq4lVUf7567q_zg/1798896663/2586/0x5000039ce818d965/aedab1b68e6141719ec8f5fe01f90552.mp4.m3u8?i=1912x1080_4669&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e4
+https://river-4-472.rtbcdn.ru/hls-vod/ImZ8t4cOZV43kaBtubDGwg/1798896663/3296/0x5000c500e9cf557b/d61af73fd0ed4fca8b933545055e0618.mp4.m3u8?i=1912x1080_4677&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e5
+https://river-4-456.rtbcdn.ru/hls-vod/xVTjDi0n1P0kzQsafMH2bg/1798896664/3588/0x5000c500faed339c/40d9250d47844c30b835f4af86551666.mp4.m3u8?i=1912x1080_4334&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e6
+https://river-4-478.rtbcdn.ru/hls-vod/ietHP_Y2OFM0yFs31SFPzg/1798896664/3492/0x5000c500fad999ee/af4fd794605444fab78245dbceefba2e.mp4.m3u8?i=1912x1080_4109&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e7
+https://river-4-427.rtbcdn.ru/hls-vod/AEZOCBLmtwJZq2uxuwhidA/1798896664/3554/0x5000c500fad70092/86f7e1c7748f4ebca5d206924de93f2a.mp4.m3u8?i=1912x1080_5598&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e8
+https://river-4-478.rtbcdn.ru/hls-vod/0W6Bs8DqEEWxw-YPCS0LTg/1798896665/2654/0x5000039ce8305729/1061f67eef38499b874c179b546206c9.mp4.m3u8?i=1912x1080_4864&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e9
+https://river-4-411.rtbcdn.ru/hls-vod/qnAqnEiyCPCrIDtIQLfLmA/1798896665/3544/0x5000c500fad6b5d0/8d91b29147fd4965a78f1c23cd3e71bd.mp4.m3u8?i=1912x1080_5154&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e10
+https://river-4-483.rtbcdn.ru/hls-vod/u-_dG1IQfDgS4w4DlxUUCg/1798896666/3328/0x5000c500e9ebfbcf/2f0d05256daa49368be0fd9671d3acd8.mp4.m3u8?i=1912x1080_5678&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e11
+https://river-4-425.rtbcdn.ru/hls-vod/yFP-gwjvI2P5Ho9VcPt5fQ/1798896667/3586/0x5000c500fae0abe7/17862a1b628644b2815d3410c526753d.mp4.m3u8?i=1912x1080_5748&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e12
+https://river-4-425.rtbcdn.ru/hls-vod/B-0U9Gc32j2S_GciESkd8g/1798896667/2504/0x5000039ce86943b5/e05be491ab68498c88fcd1c0c6a70923.mp4.m3u8?i=1920x1080_4553&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e13
+https://river-4-427.rtbcdn.ru/hls-vod/1ol_9uDEG9zV2D45YEPH6Q/1798896668/3490/0x5000c500faeec7be/f802d19165414492a7dbcc76d01ef5de.mp4.m3u8?i=1912x1080_5092&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e14
+https://river-4-417.rtbcdn.ru/hls-vod/72FaL0TwvR7ZPQlXTrb7PA/1798896668/2646/0x5000039ce83bf4a1/6a4843b33edc4cc38d531391ea6b6644.mp4.m3u8?i=1912x1080_4995&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e15
+https://river-6-602.rtbcdn.ru/hls-vod/LyTytZsfJVOJiJf-KXVFbw/1798896670/3284/0x5000c500fa6e7c2b/1dd62757662347428d8b60bcc86f81bc.mp4.m3u8?i=1912x1080_4516&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e16
+https://river-4-425.rtbcdn.ru/hls-vod/bKTb2apJMOiua13GwDTHAA/1798896671/3480/0x5000c500faded40a/22a811093aec4daaadc3ccddc94e7547.mp4.m3u8?i=1912x1080_5617&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e17
+https://river-4-422.rtbcdn.ru/hls-vod/yVJ0d58PVhfdNb7oT7ooow/1798896672/3272/0x5000c500e9cf227d/053a937faa464d2da121c62566091b2b.mp4.m3u8?i=1912x1080_4973&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e18
+https://river-4-439.rtbcdn.ru/hls-vod/O7_Bqban51SRQzJyW9VPkw/1798896673/3492/0x5000c500fada60d3/8a9d8f52ba3449a683980376cd3e2b38.mp4.m3u8?i=1912x1080_4911&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e19
+https://river-4-421.rtbcdn.ru/hls-vod/6sZPTwfwK2s1Z0ahCwNa3Q/1798896673/2608/0x5000039ce8383041/d73fdcc42e54447b85c808ca75baeff9.mp4.m3u8?i=1912x1080_4636&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s13e20
+https://river-4-480.rtbcdn.ru/hls-vod/ZOPhCXmILGl6ztWnhaIYrA/1798896674/3542/0x5000c500faece62b/8643056694f9457ba26dcb00d007b589.mp4.m3u8?i=1912x1080_5128&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e1
+https://river-4-435.rtbcdn.ru/hls-vod/7ULWovKr-GxnM9ffB4Q_Cw/1798896674/3298/0x5000c500e9ebf921/e877bf6375c449a6843025cd05fc877b.mp4.m3u8?i=1912x1080_4319&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e2
+https://river-4-428.rtbcdn.ru/hls-vod/2ZBovD-TNlri7hqfuNPgdA/1798896674/2225/0x5000c500f7c1e3a8/bf59f9a10c6143f0aeeadfcce2158ab4.mp4.m3u8?i=1912x1080_4367&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e3
+https://river-4-419.rtbcdn.ru/hls-vod/hMnjQptIq1wt6qSVBS5SCw/1798896675/2476/0x5000c500e8839d14/ef6dd7a2b9334ff8be5a7414e12f349c.mp4.m3u8?i=1912x1080_3984&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e4
+https://river-4-456.rtbcdn.ru/hls-vod/Ahgw-W5tTimlmc-6hRzmBg/1798896676/2648/0x5000039ce83b9de5/eb0f3de941954e6d90f3010016166fe9.mp4.m3u8?i=1920x1080_4306&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e5
+https://river-4-422.rtbcdn.ru/hls-vod/eJyJ2R-qN95mXDhI2csF1g/1798896677/2078/0x5000c500f1dd8166/3270250da30442c399175d263826b337.mp4.m3u8?i=1912x1080_4145&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e6
+https://river-4-481.rtbcdn.ru/hls-vod/RdM7EdGCGQIbPG0Ofu5_0g/1798896678/2512/0x5000039ce83a07dd/3bc2bf453b8345bb8ee6ddf771a2269e.mp4.m3u8?i=1912x1080_4257&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e7
+https://river-4-419.rtbcdn.ru/hls-vod/gYnRvM9dSFu02OLaOEy-xw/1798896678/3582/0x5000c500fae0b395/b0801ef1803e4af98a49becfdfb2364e.mp4.m3u8?i=1912x1080_4698&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e8
+https://river-4-452.rtbcdn.ru/hls-vod/xrmzZWBKXYN_6wSNE4YPDQ/1798896678/2704/0x5000039ce8602229/835c51d4ff82455c84a7a913762aaa30.mp4.m3u8?i=1912x1080_3666&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e9
+https://river-4-424.rtbcdn.ru/hls-vod/tUZbmb3wQ2Q7MgKKDZsPhg/1798896680/2082/0x5000c500f1dd7a71/9901dcbb42be4d728d0f1e9bf1bf8c0e.mp4.m3u8?i=1912x1080_4003&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e10
+https://river-4-419.rtbcdn.ru/hls-vod/NLK5ujRas8Z8IA_rF64kDA/1798896679/2472/0x5000c500e883c721/63a5f5e9580a44c880b7da1fc7b08014.mp4.m3u8?i=1912x1080_4598&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e11
+https://river-4-473.rtbcdn.ru/hls-vod/a1ISikvHJfgx86KH1oV3XA/1798896680/2568/0x5000039ce83a7b51/bd343853f75e451ab0a727c461e78805.mp4.m3u8?i=1912x1080_4716&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e12
+https://river-4-453.rtbcdn.ru/hls-vod/s8UBlfUlvIJNalEAzPJGyw/1798896680/2704/0x5000039ce85b692d/9c8a973278b6420faeaf11857eca0fb9.mp4.m3u8?i=1912x1080_3816&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e13
+https://river-4-421.rtbcdn.ru/hls-vod/1OK7xO38uRsJL9tJeV12xw/1798896682/3342/0x5000c500e9ee0628/2d586e3e7ff7422bb5dee09aeb5c2cb2.mp4.m3u8?i=1912x1080_4201&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e14
+https://river-4-423.rtbcdn.ru/hls-vod/pfHY_nzr3s6oPc4IcfBg6g/1798896683/2700/0x5000039ce86983fd/c9fbc1eaac5045b7b2510b4fa4f5a11e.mp4.m3u8?i=1920x1080_4193&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e15
+https://river-4-403.rtbcdn.ru/hls-vod/W629Vv8_A8tEC8jwxG7V5A/1798896683/1903/0x5000c500e539a3e9/d4a7e8057b6a4ddda58b43ad85778a97.mp4.m3u8?i=1912x1080_5474&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e16
+https://river-4-480.rtbcdn.ru/hls-vod/ZrR4uIOen_nESRe23N8kOA/1798896685/2082/0x5000c500f1e3a5f7/8999219c4e174e0a92ee326bea78e24e.mp4.m3u8?i=1920x1080_4082&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e17
+https://river-4-453.rtbcdn.ru/hls-vod/iiG_mK6ZBYaRkGe-_EiKSg/1798896685/1895/0x5000c500e538c5b7/f70d63e12a5648569ff9257160b961fe.mp4.m3u8?i=1920x1080_4273&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e18
+https://river-4-481.rtbcdn.ru/hls-vod/ZjnO2xf_Wkn2CKcpGf92aQ/1798896686/3486/0x5000c500fae03d40/5702e24f303a4bacbfda55d54a7b4dc6.mp4.m3u8?i=1912x1080_4270&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e19
+https://river-4-451.rtbcdn.ru/hls-vod/h1moAstHmZxHDxuBA2VzOA/1798896704/3478/0x5000c500fae43250/0d6050415e7f4188969b6a40e4db7446.mp4.m3u8?i=1912x1080_3869&streams=v1a1
+
+#EXTINF:-1 group-title="Movie: Как это сделано" tmdb-id="1292" tmdb-type="tv",Как это сделано s14e20
+https://river-4-478.rtbcdn.ru/hls-vod/Rg6JAvF0mVDRF2uWRJ-elA/1798896687/2650/0x5000039ce863ef19/f0b67ef51abc45d68eeedfcc09dd9b87.mp4.m3u8?i=1912x1080_4657&streams=v1a1
