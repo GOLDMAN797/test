@@ -51,10 +51,10 @@ https://river-3-346.rtbcdn.ru/hls-vod/qg78MpbqQoLCMdKy-_c3Zw/1798913810/3548/0x5
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1389765",Бэтмен: Падение рыцаря Часть вторая (2026)
 https://river-3-360.rtbcdn.ru/hls-vod/nVBBXGTXy-z7UVxcwCy_Zw/1798913816/3368/0x5000c500fa6e45ba/ac7aa14da2b94845a62da1c46772e315.mp4.m3u8?i=1920x1080_2155&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино",Зима в Вандерлейнс (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1773195",Зима в Вандерлейнс (2026)
 https://river-4-475.rtbcdn.ru/hls-vod/nVcPpBHWmKV5A_rpYGRIGg/1798913815/2562/0x5000039ce87088bd/f9db516b05af48d095d99d6880117c48.mp4.m3u8?i=1920x1080_3891&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино",Операция Вечная мерзлота (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1625106",Операция Вечная мерзлота (2026)
 https://river-3-342.rtbcdn.ru/hls-vod/q_JuREFV8EZdXCr-4se9dw/1798913822/2600/0x5000039ce869f6dd/ea9af96350554a46b43e68f23589a5c1.mp4.m3u8?i=1920x1080_3607&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1015887",Красный снег (2026)
@@ -198,7 +198,7 @@ https://salam-smf-crel-d133.rtbcdn.ru/dive/river-3-344.rtbcdn.ru/SL_Zw-StGucBr7X
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1577911",Вечеринка одноклассников 4: Друзья на всю жизнь (2026)
 https://river-4-425.rtbcdn.ru/hls-vod/XeQTKOfGS8mhPUHOpI_6rw/1798913862/3476/0x5000c500fae0b10b/42ddad24580c4ebc864d13ec6b2bebfb.mp4.m3u8?i=848x352_786&streams=v1a1
 
-#EXTINF:-1 group-title="Movie: Новинки кино",Терапия Камино: Найди свой путь (2026)
+#EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1404604",Терапия Камино: Найди свой путь (2026)
 https://river-4-473.rtbcdn.ru/hls-vod/2acEAgHa1KMAh9FuGBeLtQ/1798913864/2608/0x5000039ce8382ead/85706ff721b7419dab9f7ed056ca3966.mp4.m3u8?i=848x476_885&streams=v1a1
 
 #EXTINF:-1 group-title="Movie: Новинки кино" tmdb-id="1153576",Уличный боец (2026)
