@@ -150,9 +150,6 @@ http://cdntv.online/hls/49yuvb73c6/520.m3u8
 #EXTINF:-1 group-title="Fashion", Fashion TV
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8?checkedby:iptvcat.net
 
-#EXTINF:-1 group-title="Fashion", Fashion TV
-https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
-
 #EXTINF:-1 group-title="Main" tvg-id="225",Санкт-Петербург
 https://cdntv.online/hls/49yuvb73c6/225.m3u8
 
